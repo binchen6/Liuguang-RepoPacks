@@ -1,0 +1,370 @@
+{
+  "id": "y456y",
+  "name": "摸鱼 (y456y) 专属适配包",
+  "version": "1.0.0",
+  "description": "为 www.y456y.com 提供有声听书、无损音乐、短剧、少儿、体育、影视、网盘及桌面提示等专属适配规则（原生/通用已覆盖站点自动优先使用本体实现）。",
+  "matchHosts": [
+    "www.y456y.com",
+    "y456y.com"
+  ],
+  "matchSiteApis": [
+    "csp_FishCloud",
+    "csp_PianDan",
+    "csp_FishConfig",
+    "csp_TingBookJinXia"
+  ],
+  "sites": [
+    {
+      "api": "csp_TingBookJinXia",
+      "kind": "js",
+      "overrideUniversal": true,
+      "scriptFile": "scripts/ting15.js"
+    },
+    {
+      "api": "csp_PanWebShare123",
+      "kind": "js",
+      "overrideUniversal": true,
+      "scriptFile": "scripts/pan123fx.js"
+    },
+    {
+      "api": "csp_AppRJ",
+      "key": "Rebo",
+      "kind": "alias",
+      "overrideUniversal": true,
+      "aliasApi": "csp_AppTT"
+    },
+    {
+      "api": "csp_HonHon",
+      "kind": "alias",
+      "overrideUniversal": true,
+      "aliasApi": "csp_ShortDrama"
+    },
+    {
+      "api": "csp_FishHxq",
+      "kind": "alias",
+      "aliasApi": "csp_Hanquan"
+    },
+    {
+      "api": "csp_FishPs",
+      "kind": "alias",
+      "aliasApi": "csp_PanSearch"
+    },
+    {
+      "api": "csp_FishDrive",
+      "kind": "alias",
+      "aliasApi": "csp_MyDrive"
+    },
+    {
+      "api": "csp_QiutongTY",
+      "kind": "alias",
+      "aliasApi": "csp_Kanqiu"
+    },
+    {
+      "api": "csp_GuaziTY",
+      "kind": "alias",
+      "aliasApi": "csp_Kanqiu"
+    },
+    {
+      "api": "csp_C919TY",
+      "kind": "alias",
+      "aliasApi": "csp_Kanqiu"
+    },
+    {
+      "api": "csp_Music24bit",
+      "kind": "bili-preset",
+      "defaultKeyword": "无损 现场 Hi-Res",
+      "categories": [
+        { "id": "周杰伦 演唱会 4K", "name": "周杰伦" },
+        { "id": "林俊杰 现场 无损", "name": "林俊杰" },
+        { "id": "陈奕迅 演唱会 4K", "name": "陈奕迅" },
+        { "id": "邓紫棋 现场 无损", "name": "邓紫棋" },
+        { "id": "薛之谦 演唱会", "name": "薛之谦" },
+        { "id": "Hi-Res 无损音乐 合集", "name": "Hi-Res 精选" },
+        { "id": "经典粤语金曲 现场", "name": "粤语金曲" }
+      ]
+    },
+    {
+      "api": "csp_Buguyy",
+      "kind": "bili-preset",
+      "defaultKeyword": "高清 MV 音乐",
+      "categories": [
+        { "id": "华语流行音乐 热门 MV", "name": "华语热歌" },
+        { "id": "欧美经典流行 MV 4K", "name": "欧美金曲" },
+        { "id": "日韩热门音乐现场", "name": "日韩音乐" },
+        { "id": "轻音乐 纯音乐 放松", "name": "轻音乐" },
+        { "id": "古风 国风 音乐合集", "name": "国风" }
+      ]
+    },
+    {
+      "api": "csp_ChuXin",
+      "kind": "bili-preset",
+      "defaultKeyword": "经典 歌曲 现场",
+      "categories": [
+        { "id": "华语经典老歌 4K 现场", "name": "经典老歌" },
+        { "id": "民谣 现场 吉他弹唱", "name": "民谣精选" },
+        { "id": "流行新歌 2026", "name": "热播新歌" },
+        { "id": "影视原声带 OST 合集", "name": "影视原声" }
+      ]
+    },
+    {
+      "api": "csp_AiTingMusic",
+      "kind": "bili-preset",
+      "defaultKeyword": "演唱会 音乐现场",
+      "categories": [
+        { "id": "4K 演唱会 全场", "name": "4K 演唱会" },
+        { "id": "车载 DJ 串烧 无损", "name": "车载热歌" },
+        { "id": "助眠 钢琴曲 轻音乐", "name": "助眠纯音" },
+        { "id": "爵士 古典 交响乐 现场", "name": "古典爵士" }
+      ]
+    },
+    {
+      "api": "csp_BeiLeHu",
+      "kind": "bili-preset",
+      "defaultKeyword": "儿歌 动画",
+      "categories": [
+        { "id": "贝乐虎儿歌 全集", "name": "贝乐虎儿歌" },
+        { "id": "贝乐虎 睡前故事", "name": "贝乐虎故事" },
+        { "id": "宝宝巴士 启蒙动画", "name": "启蒙动画" },
+        { "id": "儿童英语 启蒙儿歌", "name": "英语启蒙" },
+        { "id": "儿童国学 古诗 动画", "name": "国学古诗" }
+      ]
+    },
+    {
+      "api": "csp_TingBook",
+      "kind": "bili-preset",
+      "overrideUniversal": true,
+      "defaultKeyword": "有声书 全集",
+      "categories": [
+        { "id": "有声小说 玄幻修仙 全集", "name": "玄幻修仙" },
+        { "id": "悬疑 盗墓 有声小说 全集", "name": "悬疑推理" },
+        { "id": "单田芳 经典评书 全集", "name": "经典评书" },
+        { "id": "郭德纲 相声 精选", "name": "相声小品" },
+        { "id": "历史 人文 讲书 有声", "name": "历史人文" }
+      ]
+    },
+    {
+      "api": "csp_TingYou",
+      "kind": "bili-preset",
+      "defaultKeyword": "有声小说 听书",
+      "categories": [
+        { "id": "精品有声小说 完整版", "name": "精品有声" },
+        { "id": "都市 职场 有声书", "name": "都市职场" },
+        { "id": "科幻 末世 有声小说", "name": "科幻末世" },
+        { "id": "睡前 治愈 助眠 听书", "name": "睡前助眠" }
+      ]
+    },
+    {
+      "api": "csp_Duboku",
+      "kind": "cms",
+      "endpoint": "https://360zy.com/api.php/provide/vod",
+      "typeFilter": "13",
+      "categories": [
+        { "id": "13", "name": "国产剧" },
+        { "id": "14", "name": "香港剧" },
+        { "id": "15", "name": "韩国剧" },
+        { "id": "16", "name": "欧美剧" },
+        { "id": "20", "name": "台湾剧" },
+        { "id": "21", "name": "日本剧" },
+        { "id": "22", "name": "海外剧" }
+      ]
+    },
+    {
+      "api": "csp_TvDy",
+      "kind": "cms",
+      "endpoint": "https://360zy.com/api.php/provide/vod",
+      "typeFilter": "6",
+      "categories": [
+        { "id": "6", "name": "动作片" },
+        { "id": "7", "name": "喜剧片" },
+        { "id": "8", "name": "爱情片" },
+        { "id": "9", "name": "科幻片" },
+        { "id": "10", "name": "恐怖片" },
+        { "id": "11", "name": "剧情片" },
+        { "id": "12", "name": "战争片" }
+      ]
+    },
+    {
+      "api": "csp_XgAnime",
+      "kind": "cms",
+      "endpoint": "https://360zy.com/api.php/provide/vod",
+      "typeFilter": "31",
+      "categories": [
+        { "id": "31", "name": "国产动漫" },
+        { "id": "32", "name": "日韩动漫" },
+        { "id": "33", "name": "欧美动漫" },
+        { "id": "34", "name": "港台动漫" },
+        { "id": "35", "name": "海外动漫" }
+      ]
+    },
+    {
+      "api": "csp_ShuangXing",
+      "kind": "alias",
+      "aliasApi": "csp_Wogg"
+    },
+    {
+      "api": "csp_DianYingYunJi",
+      "kind": "cms",
+      "endpoint": "https://cj.lziapi.com/api.php/provide/vod/",
+      "typeFilter": "6",
+      "categories": [
+        { "id": "6", "name": "动作片" },
+        { "id": "7", "name": "喜剧片" },
+        { "id": "9", "name": "科幻片" },
+        { "id": "11", "name": "剧情片" },
+        { "id": "13", "name": "国产剧" },
+        { "id": "16", "name": "欧美剧" }
+      ]
+    },
+    {
+      "api": "csp_VideoX",
+      "kind": "cms",
+      "endpoint": "https://cj.lziapi.com/api.php/provide/vod/",
+      "typeFilter": "13",
+      "categories": [
+        { "id": "13", "name": "国产剧" },
+        { "id": "15", "name": "韩国剧" },
+        { "id": "16", "name": "欧美剧" },
+        { "id": "25", "name": "大陆综艺" },
+        { "id": "29", "name": "国产动漫" },
+        { "id": "30", "name": "日韩动漫" }
+      ]
+    },
+    {
+      "api": "csp_KZN",
+      "kind": "alias",
+      "aliasApi": "csp_Auete"
+    },
+    {
+      "api": "csp_Yidong4K",
+      "kind": "alias",
+      "aliasApi": "csp_Bttwoo"
+    },
+    {
+      "api": "csp_KanJu",
+      "kind": "alias",
+      "overrideUniversal": true,
+      "aliasApi": "csp_Auete"
+    },
+    {
+      "api": "csp_FishConfig",
+      "kind": "info",
+      "title": "桌面端设置中心说明",
+      "message": "该条目为 Android TVBox 摸鱼内置设置入口。在流光影院桌面端，请直接点击左侧导航栏底部的「设置」管理网盘登录、片源仓库、DNS、弹幕与外观。"
+    },
+    {
+      "api": "csp_Wallpaper",
+      "kind": "info",
+      "title": "桌面端外观与壁纸说明",
+      "message": "流光影院内置暗室素墨与素白画廊两套光学磨砂主题，可在左侧「设置 → 外观与内容」自由切换。"
+    },
+    {
+      "api": "csp_App88",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "此站点在原仓库中的接口地址使用闭源 Android ARM 动态库（FishGuard.so）加密，流光影院不破解闭源保护；请直接切换至本仓库中已原生/通用/资源包适配的 4K 与秒播站点（如玩偶、多多、虎斑、傻样、厂长、文才、瓜子、立播、热播、三六、B站等）。"
+    },
+    {
+      "api": "csp_NiuLai",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "此站点配置参数经 Android ARM 动态库加密，无法在 Windows 桌面直接解密；请切换至本仓库其他已完美适配的 4K / 秒播站点。"
+    },
+    {
+      "api": "csp_AppUn",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "此站点配置参数经 Android ARM 动态库加密，无法在 Windows 桌面直接解密；请切换至本仓库其他已完美适配的 4K / 秒播站点。"
+    },
+    {
+      "api": "csp_AppGet",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "当 csp_AppGet 的 ext 为明文地址时流光影院会自动通用适配；本条目的 ext 经 Android ARM 动态库加密，无法在桌面解密，请切换至其他动漫站点（如西瓜动漫、B站、厂长、文才等）。"
+    },
+    {
+      "api": "csp_KaiFan",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "此站点配置经 Android ARM 动态库加密，桌面端暂不支持解密，请切换至本仓库其他已适配的 4K 站点。"
+    },
+    {
+      "api": "csp_XieHui",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "此站点配置经 Android ARM 动态库加密，桌面端暂不支持解密，请切换至本仓库其他已适配的 4K 站点。"
+    },
+    {
+      "api": "csp_ShangTou",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "此站点配置经 Android ARM 动态库加密，桌面端暂不支持解密，请切换至本仓库其他已适配的 4K 站点。"
+    },
+    {
+      "api": "csp_FaDai",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "此站点配置经 Android ARM 动态库加密，桌面端暂不支持解密，请切换至本仓库其他已适配的 4K 站点。"
+    },
+    {
+      "api": "csp_HuangYou",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "此站点配置经 Android ARM 动态库加密，桌面端暂不支持解密，请切换至本仓库其他已适配的 4K 站点。"
+    },
+    {
+      "api": "csp_SuiYuan",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "此站点配置经 Android ARM 动态库加密，桌面端暂不支持解密，请切换至本仓库其他已适配的 4K 站点。"
+    },
+    {
+      "api": "csp_TangPing",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "此站点配置经 Android ARM 动态库加密，桌面端暂不支持解密，请切换至本仓库其他已适配的 4K 站点。"
+    },
+    {
+      "api": "csp_LaiChuang",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "此站点配置经 Android ARM 动态库加密，桌面端暂不支持解密，请切换至本仓库其他已适配的 4K 站点。"
+    },
+    {
+      "api": "csp_BanDeng",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "此站点配置经 Android ARM 动态库加密，桌面端暂不支持解密，请切换至本仓库其他已适配的 4K 站点。"
+    },
+    {
+      "api": "csp_DengFeng",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "此站点配置经 Android ARM 动态库加密，桌面端暂不支持解密，请切换至本仓库其他已适配的 4K 站点。"
+    },
+    {
+      "api": "csp_AppGhg",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "此动漫站点配置经 Android ARM 动态库加密，桌面端暂不支持解密，请切换至西瓜动漫、B站或文才等站点。"
+    },
+    {
+      "api": "csp_DaDun",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "此动漫站点配置经 Android ARM 动态库加密，桌面端暂不支持解密，请切换至西瓜动漫、B站或文才等站点。"
+    },
+    {
+      "api": "csp_XingHui",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "此动漫站点配置经 Android ARM 动态库加密，桌面端暂不支持解密，请切换至西瓜动漫、B站或文才等站点。"
+    },
+    {
+      "api": "csp_FanShu",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "此动漫站点配置经 Android ARM 动态库加密，桌面端暂不支持解密，请切换至西瓜动漫、B站或文才等站点。"
+    }
+  ],
+  "lives": []
+}
