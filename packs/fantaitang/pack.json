@@ -1,0 +1,59 @@
+{
+  "id": "fantaitang",
+  "name": "饭太硬桌面适配包",
+  "version": "1.0.0",
+  "description": "用于旧版饭太硬仓库迁移及手动启用。提供仓库专属说明和受限站点的兼容提示，无需安装原生库。",
+  "restrictToRepository": true,
+  "matchHosts": ["饭太硬.cc", "饭太硬.net", "fty.888484.xyz"],
+  "sites": [
+    {
+      "key": "cc",
+      "api": "csp_XPathGuard",
+      "kind": "info",
+      "title": "饭太硬仓库公告",
+      "message": "此项是仓库公告。请从站点菜单选择点播或搜索服务。"
+    },
+    {
+      "key": "粤迷",
+      "api": "csp_MaiDuiDuiGuard",
+      "kind": "info",
+      "title": "粤迷",
+      "message": "此条目依赖 Android 客户端提供的接口。仓库维护者可添加站方授权的 desktopApi，客户端将使用该接口加载目录、搜索和播放。"
+    },
+    {
+      "key": "光影",
+      "api": "csp_T4Guard",
+      "kind": "info",
+      "title": "光影",
+      "message": "当前配置只提供 Android 使用的加密参数。仓库维护者可添加公开的 HTTPS T4 接口或 desktopApi。"
+    },
+    {
+      "key": "花生",
+      "api": "csp_HuashuGuard",
+      "kind": "info",
+      "title": "花生",
+      "message": "当前仓库没有为此条目提供桌面接口。站方可通过 desktopApi 提供同源目录、搜索和播放。"
+    },
+    {
+      "key": "奶酪",
+      "api": "csp_T4Guard",
+      "kind": "info",
+      "title": "奶酪",
+      "message": "当前配置只提供 Android 使用的加密参数。仓库维护者可添加公开的 HTTPS T4 接口或 desktopApi。"
+    },
+    {
+      "key": "风云",
+      "api": "csp_FyGuard",
+      "kind": "info",
+      "title": "风云",
+      "message": "此条目当前只有 Android 接口标识。站方提供 desktopApi 后，目录、搜索和播放将沿用原站。"
+    },
+    {
+      "key": "荐片",
+      "api": "csp_JPJGuard",
+      "kind": "info",
+      "title": "荐片",
+      "message": "原有桌面接口当前未返回可用内容。可由仓库维护者配置新的 HTTPS 桌面接口。返回 magnet: 链接的线路支持播放和下载。"
+    }
+  ]
+}
