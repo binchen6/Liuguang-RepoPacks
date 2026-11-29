@@ -1,0 +1,36 @@
+name: 🎯 站点适配请求
+description: 提供仓库地址，请求制作（或修复）对应的仓库资源包
+title: "[适配请求] <仓库地址或名称>"
+labels: ["adaptation-request"]
+body:
+  - type: input
+    id: repository
+    attributes:
+      label: 仓库地址
+      description: TVBox 片源仓库地址；多仓配置请给出入口地址并注明子仓名称
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem-sites
+    attributes:
+      label: 期望适配的站点
+      description: 站点名称或 key（不确定可留空，说明"全部"即可）；如有客户端报错截图请一并附上
+    validations:
+      required: true
+
+  - type: textarea
+    id: current-behavior
+    attributes:
+      label: 当前表现
+      description: 空白、报错文字、仅部分环节不可用等实际现象，以及使用的客户端版本
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: 确认事项
+      options:
+        - label: 我知道不破解闭源 DRM / Android ARM 加密 `.so` 站点，此类站点只会得到说明卡
+        - label: 我了解资源包只在差异局限于该仓库时制作，通用缺陷会在客户端通用层修复

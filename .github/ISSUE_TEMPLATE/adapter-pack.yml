@@ -1,0 +1,78 @@
+name: 📦 资源包提交
+description: 提交已完成自检的资源包（ZIP 与 pack.json），等待维护者审核入库
+title: "[适配包] <包 id> v<版本> - <适配仓库>"
+labels: ["adapter-pack"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请确认已按 [README 规范](https://github.com/binchen6/Liuguang-RepoPacks#-资源包规范) 完成自检：
+        ZIP 根目录含 `pack.json`、只含 `.json`/`.js`/`.md`/`.txt`、每个 `js` 规则的 `scriptFile` 真实存在、版本号已递增。
+
+  - type: input
+    id: repository
+    attributes:
+      label: 目标仓库地址
+      description: 用户导入的 TVBox 片源仓库地址（多仓请列出子仓地址）
+      placeholder: http://www.example.com/config/sources.json
+    validations:
+      required: true
+
+  - type: input
+    id: pack-id
+    attributes:
+      label: 资源包 ID 与版本
+      placeholder: example-archive v1.0.0
+    validations:
+      required: true
+
+  - type: textarea
+    id: pack-json
+    attributes:
+      label: pack.json 全文
+      description: 粘贴包定义全文（ZIP 根目录那份）
+      render: json
+    validations:
+      required: true
+
+  - type: textarea
+    id: site-scope
+    attributes:
+      label: 站点命中范围
+      description: 每条规则的 key / api / kind 摘要；已适配项与 info 说明项分开列出
+      placeholder: |
+        已适配：
+        - key=Rebo api=csp_AppRJ kind=alias→csp_AppTT
+        - api=csp_TingBookJinXia kind=js scripts/ting15.js
+        info 说明卡：
+        - api=csp_App88（FishGuard.so 加密，桌面受限）
+    validations:
+      required: true
+
+  - type: textarea
+    id: zip-info
+    attributes:
+      label: ZIP 附件与校验值
+      description: 直接把 ZIP 拖入本议题作为附件，并附 SHA-256 与字节数
+      placeholder: |
+        附件：example-archive-v1.0.0.zip
+        SHA-256: …（64 位十六进制）
+        字节数: …
+    validations:
+      required: true
+
+  - type: textarea
+    id: verification
+    attributes:
+      label: 验收情况
+      description: 已实测环节（导入、自动匹配、首页/分类/搜索/详情/播放）与待验证项、测试环境（Windows 版本、客户端版本）
+    validations:
+      required: true
+
+  - type: textarea
+    id: provenance
+    attributes:
+      label: 上游出处与变更说明
+      description: 新增包说明规则依据（CMS 接口来源、alias 同构依据、脚本上游）；升级包说明与本版差异
+    validations:
+      required: false
