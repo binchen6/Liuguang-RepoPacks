@@ -64,3 +64,5 @@ $env:TV_REPO_REFERENCE_ROOT='C:\Users\binchen\Desktop\接口解密'
 新旧客户端兼容核验使用两个独立客户端构建及数据目录：四个仓库 ZIP 均可导入；针对同一 HBAppQi 扩展，旧版实际选中 info，新版实际选中 alias。回归还覆盖摘要、版本冲突、失败回滚、未知能力回退、离线包安装、跨包择优复用、不同配置隔离、备用地址切换及未知新域名识别。
 
 最终构建：0 警告、0 错误。专项检查含四套真实本地包共 45 项通过，完整发布回归 453 项通过。四个发布 ZIP 的结构、字节数、SHA-256 与索引一致；旧客户端与新客户端分别导入四包，并检查 HBAppQi 的两条规则在旧版为 info、新版为 alias。测试记录分别在 artifacts/qa-repo-release-final、artifacts/qa-warehouse-final-full、artifacts/qa-warehouse-packs-legacy、artifacts/qa-warehouse-packs-current。
+
+四个仓库包已发布：https://github.com/binchen6/Liuguang-RepoPacks/releases/tag/reference-repositories-v1.0.0 。发布前已核对 GitHub 实际附件摘要、附件大小、本地 ZIP 与清单的一致性。
