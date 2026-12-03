@@ -1,0 +1,1941 @@
+{
+  "id": "moyu-desktop",
+  "name": "摸鱼仓库适配包",
+  "version": "1.0.0",
+  "description": "按仓库独立导入；按仓库身份兼容备用网址，重复规则比较并复用。包含受限说明，不代表全站可播放。",
+  "restrictToRepository": true,
+  "matchHosts": [
+    "www.y456y.com"
+  ],
+  "matchRepositoryUrls": [
+    "http://www.y456y.com/"
+  ],
+  "repositoryFingerprints": [
+    "615f58339a08aa49a399cb3604313cb22ca3421a9e56084cca69cc2e6628190a"
+  ],
+  "repositorySignature": [
+    "919ty\tcsp_c919ty",
+    "aiting\tcsp_aitingmusic",
+    "alllive\tcsp_alllive",
+    "appghg_ghg\tcsp_appghg",
+    "bandeng\tcsp_bandeng",
+    "beilehu\tcsp_beilehu",
+    "bili\tcsp_bili",
+    "biligequ\tcsp_bili",
+    "biliheji\tcsp_bili",
+    "bl\tcsp_app88",
+    "buguyy\tcsp_buguyy",
+    "chuxin\tcsp_chuxin",
+    "cz\tcsp_cz",
+    "dadun\tcsp_dadun",
+    "dianyingyunji\tcsp_dianyingyunji",
+    "djhub\tcsp_djhub",
+    "douban\tcsp_piandan",
+    "duboku\tcsp_duboku",
+    "fadai\tcsp_fadai",
+    "fanshu\tcsp_fanshu",
+    "fishconfig\tcsp_fishconfig",
+    "fishdrive\tcsp_fishdrive",
+    "fishduoduo\tcsp_fishcloud",
+    "fishgege\tcsp_fishcloud",
+    "fishhuajuan\tcsp_fishcloud",
+    "fishhuban\tcsp_fishcloud",
+    "fishhxq\tcsp_fishhxq",
+    "fishmuou\tcsp_fishcloud",
+    "fishps\tcsp_fishps",
+    "fishshayang\tcsp_fishcloud",
+    "guazi\tcsp_guazi",
+    "guazity\tcsp_guazity",
+    "gugu\tcsp_appget",
+    "gying\tcsp_gying",
+    "honhon\tcsp_honhon",
+    "huangyou\tcsp_huangyou",
+    "hy\tcsp_app88",
+    "jianpian\tcsp_jianpian",
+    "jso\tcsp_jso",
+    "jz\tcsp_app88",
+    "kaifan\tcsp_kaifan",
+    "kan360\tcsp_kan360",
+    "kanju\tcsp_kanju",
+    "kanqiu\tcsp_kanqiu",
+    "kzn\tcsp_kzn",
+    "laichuang\tcsp_laichuang",
+    "libvio\tcsp_libvio",
+    "local\tcsp_local",
+    "manbo\tcsp_appget",
+    "market\tcsp_market",
+    "music24bit\tcsp_music24bit",
+    "panwebshare123\tcsp_panwebshare123",
+    "panwebshareguangya\tcsp_panwebshareguangya",
+    "push_agent\tcsp_push",
+    "qiutongty\tcsp_qiutongty",
+    "qiwei\tcsp_qiwei",
+    "rebo\tcsp_apprj",
+    "saohuo\tcsp_saohuo",
+    "seedhub\tcsp_seedhub",
+    "shangtou\tcsp_shangtou",
+    "shuangxing\tcsp_shuangxing",
+    "sir88\tcsp_sir88",
+    "suiyuan\tcsp_suiyuan",
+    "tangping\tcsp_tangping",
+    "tingbook\tcsp_tingbook",
+    "tingbookjinxia\tcsp_tingbookjinxia",
+    "tingyou\tcsp_tingyou",
+    "tiu6\tcsp_tiu6",
+    "tuxiaobei\tcsp_tuxiaobei",
+    "tvdy\tcsp_tvdy",
+    "videox\tcsp_videox",
+    "wallpaper\tcsp_wallpaper",
+    "wencai\tcsp_wencai",
+    "wogg\tcsp_wogg",
+    "woniu\tcsp_woniu",
+    "wwys\tcsp_wwys",
+    "xb6v\tcsp_xb6v",
+    "xganime\tcsp_xganime",
+    "xiaozuo\tcsp_dengfeng",
+    "xiehui\tcsp_xiehui",
+    "xinghui\tcsp_xinghui",
+    "ygp\tcsp_ygp",
+    "yidong4k\tcsp_yidong4k",
+    "云岫\tcsp_niulai",
+    "兰芷\tcsp_appun",
+    "凝光\tcsp_niulai",
+    "初中课堂\tcsp_bili",
+    "南枝\tcsp_appun",
+    "嗑剧\tcsp_niulai",
+    "夜猫\tcsp_app88",
+    "孟葭\tcsp_appun",
+    "小学课堂\tcsp_bili",
+    "少儿教育\tcsp_bili",
+    "拼图\tcsp_niulai",
+    "枕霜\tcsp_appun",
+    "沐辞\tcsp_appun",
+    "玉阶\tcsp_niulai",
+    "疏影\tcsp_appun",
+    "竹隐\tcsp_niulai",
+    "素笺\tcsp_niulai",
+    "观澜\tcsp_appun",
+    "长泽\tcsp_app88",
+    "香篆\tcsp_niulai",
+    "高中教育\tcsp_bili"
+  ],
+  "sites": [
+    {
+      "key": "Douban",
+      "api": "csp_PianDan",
+      "kind": "info",
+      "title": "🌕️┆片单┆精选",
+      "message": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "YGP",
+      "api": "csp_YGP",
+      "kind": "info",
+      "title": "🔔┆新片┆预告",
+      "message": "客户端现有路由：YgpVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "api": "csp_FishConfig",
+      "kind": "info",
+      "title": "桌面端设置中心说明",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "FishConfig"
+    },
+    {
+      "key": "Local",
+      "api": "csp_Local",
+      "kind": "info",
+      "title": "📁┆文件┆浏览",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "ALLLive",
+      "api": "csp_ALLLive",
+      "kind": "info",
+      "title": "🌟┆星河┆共影",
+      "message": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "api": "csp_HonHon",
+      "kind": "alias",
+      "overrideUniversal": true,
+      "aliasApi": "csp_ShortDrama",
+      "key": "HonHon"
+    },
+    {
+      "key": "bili",
+      "api": "csp_Bili",
+      "kind": "info",
+      "title": "🎨┆笔触┆琉璃",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "api": "csp_FishPs",
+      "kind": "alias",
+      "aliasApi": "csp_PanSearch",
+      "key": "FishPs"
+    },
+    {
+      "key": "Wogg",
+      "api": "csp_Wogg",
+      "kind": "info",
+      "title": "👽️┆玩偶┆4K",
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "FishMuou",
+      "api": "csp_FishCloud",
+      "kind": "info",
+      "title": "🪵┆木偶┆4K",
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    },
+    {
+      "api": "csp_App88",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "bl"
+    },
+    {
+      "api": "csp_App88",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "jz"
+    },
+    {
+      "api": "csp_App88",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "hy"
+    },
+    {
+      "api": "csp_KaiFan",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "KaiFan"
+    },
+    {
+      "api": "csp_XieHui",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "XieHui"
+    },
+    {
+      "api": "csp_ShangTou",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "shangtou"
+    },
+    {
+      "api": "csp_FaDai",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "FaDai"
+    },
+    {
+      "api": "csp_HuangYou",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "HuangYou"
+    },
+    {
+      "api": "csp_SuiYuan",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "SuiYuan"
+    },
+    {
+      "api": "csp_TangPing",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "TangPing"
+    },
+    {
+      "api": "csp_LaiChuang",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "LaiChuang"
+    },
+    {
+      "api": "csp_BanDeng",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "bandeng"
+    },
+    {
+      "api": "csp_DengFeng",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "xiaozuo"
+    },
+    {
+      "api": "csp_KanJu",
+      "kind": "alias",
+      "overrideUniversal": true,
+      "aliasApi": "csp_Auete",
+      "key": "KanJu"
+    },
+    {
+      "api": "csp_App88",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "夜猫"
+    },
+    {
+      "api": "csp_NiuLai",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "拼图"
+    },
+    {
+      "api": "csp_NiuLai",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "嗑剧"
+    },
+    {
+      "api": "csp_NiuLai",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "凝光"
+    },
+    {
+      "api": "csp_NiuLai",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "素笺"
+    },
+    {
+      "api": "csp_App88",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "长泽"
+    },
+    {
+      "api": "csp_NiuLai",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "云岫"
+    },
+    {
+      "api": "csp_FishHxq",
+      "kind": "alias",
+      "aliasApi": "csp_Hanquan",
+      "key": "fishhxq"
+    },
+    {
+      "key": "Kan360",
+      "api": "csp_Kan360",
+      "kind": "info",
+      "title": "🫐┆三六┆影视",
+      "message": "客户端现有路由：UniversalProtocolVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "api": "csp_AppRJ",
+      "key": "Rebo",
+      "kind": "alias",
+      "overrideUniversal": true,
+      "aliasApi": "csp_AppTT"
+    },
+    {
+      "api": "csp_NiuLai",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "竹隐"
+    },
+    {
+      "api": "csp_NiuLai",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "玉阶"
+    },
+    {
+      "api": "csp_NiuLai",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "香篆"
+    },
+    {
+      "api": "csp_AppUn",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "兰芷"
+    },
+    {
+      "api": "csp_AppUn",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "疏影"
+    },
+    {
+      "api": "csp_AppUn",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "枕霜"
+    },
+    {
+      "api": "csp_AppUn",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "观澜"
+    },
+    {
+      "api": "csp_AppUn",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "孟葭"
+    },
+    {
+      "api": "csp_AppUn",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "南枝"
+    },
+    {
+      "api": "csp_AppUn",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "沐辞"
+    },
+    {
+      "key": "Libvio",
+      "api": "csp_Libvio",
+      "kind": "info",
+      "title": "📺┆立播┆4K",
+      "message": "客户端现有路由：LibvioVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "api": "csp_KZN",
+      "kind": "alias",
+      "aliasApi": "csp_Auete",
+      "key": "KZN"
+    },
+    {
+      "key": "SeedHub",
+      "api": "csp_SeedHub",
+      "kind": "info",
+      "title": "🌱┆Seed┆4K",
+      "message": "客户端现有路由：SeedhubVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "api": "csp_PanWebShare123",
+      "kind": "js",
+      "overrideUniversal": true,
+      "scriptFile": "scripts/pan123fx.js",
+      "key": "PanWebShare123"
+    },
+    {
+      "key": "PanWebShareGuangYa",
+      "api": "csp_PanWebShareGuangYa",
+      "kind": "info",
+      "title": "😉┆光鸭┆4K",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "api": "csp_Yidong4K",
+      "kind": "alias",
+      "aliasApi": "csp_Bttwoo",
+      "key": "Yidong4K"
+    },
+    {
+      "key": "WoNiu",
+      "api": "csp_WoNiu",
+      "kind": "info",
+      "title": "🐌┆蜗牛┆4K",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "Qiwei",
+      "api": "csp_Qiwei",
+      "kind": "info",
+      "title": "🌈┆七味┆4K",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "gying",
+      "api": "csp_Gying",
+      "kind": "info",
+      "title": "👀┆观影┆4K",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "FishDuoduo",
+      "api": "csp_FishCloud",
+      "kind": "info",
+      "title": "🍀┆多多┆4K",
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "Fishhuajuan",
+      "api": "csp_FishCloud",
+      "kind": "info",
+      "title": "🌸┆花卷┆4K",
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "FishHuban",
+      "api": "csp_FishCloud",
+      "kind": "info",
+      "title": "🐅┆虎斑┆4K",
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "Fishshayang",
+      "api": "csp_FishCloud",
+      "kind": "info",
+      "title": "🤭┆傻样┆4K",
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "Fishgege",
+      "api": "csp_FishCloud",
+      "kind": "info",
+      "title": "💫┆八零┆4K",
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    },
+    {
+      "api": "csp_ShuangXing",
+      "kind": "alias",
+      "aliasApi": "csp_Wogg",
+      "key": "ShuangXing"
+    },
+    {
+      "api": "csp_DianYingYunJi",
+      "kind": "cms",
+      "endpoint": "https://cj.lziapi.com/api.php/provide/vod/",
+      "typeFilter": "6",
+      "categories": [
+        {
+          "id": "6",
+          "name": "动作片"
+        },
+        {
+          "id": "7",
+          "name": "喜剧片"
+        },
+        {
+          "id": "9",
+          "name": "科幻片"
+        },
+        {
+          "id": "11",
+          "name": "剧情片"
+        },
+        {
+          "id": "13",
+          "name": "国产剧"
+        },
+        {
+          "id": "16",
+          "name": "欧美剧"
+        }
+      ],
+      "key": "DianYingYunJi"
+    },
+    {
+      "api": "csp_VideoX",
+      "kind": "cms",
+      "endpoint": "https://cj.lziapi.com/api.php/provide/vod/",
+      "typeFilter": "13",
+      "categories": [
+        {
+          "id": "13",
+          "name": "国产剧"
+        },
+        {
+          "id": "15",
+          "name": "韩国剧"
+        },
+        {
+          "id": "16",
+          "name": "欧美剧"
+        },
+        {
+          "id": "25",
+          "name": "大陆综艺"
+        },
+        {
+          "id": "29",
+          "name": "国产动漫"
+        },
+        {
+          "id": "30",
+          "name": "日韩动漫"
+        }
+      ],
+      "key": "VideoX"
+    },
+    {
+      "key": "Wwys",
+      "api": "csp_Wwys",
+      "kind": "info",
+      "title": "🍙┆糯米┆影视",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "CZ",
+      "api": "csp_CZ",
+      "kind": "info",
+      "title": "🏭┆厂长┆影视",
+      "message": "客户端现有路由：ChangZhangVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "wencai",
+      "api": "csp_WenCai",
+      "kind": "info",
+      "title": "✏️┆文才┆影视",
+      "message": "客户端现有路由：JpysVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "Guazi",
+      "api": "csp_Guazi",
+      "kind": "info",
+      "title": "🍉┆瓜子┆影视",
+      "message": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "api": "csp_TvDy",
+      "kind": "cms",
+      "endpoint": "https://360zy.com/api.php/provide/vod",
+      "typeFilter": "6",
+      "categories": [
+        {
+          "id": "6",
+          "name": "动作片"
+        },
+        {
+          "id": "7",
+          "name": "喜剧片"
+        },
+        {
+          "id": "8",
+          "name": "爱情片"
+        },
+        {
+          "id": "9",
+          "name": "科幻片"
+        },
+        {
+          "id": "10",
+          "name": "恐怖片"
+        },
+        {
+          "id": "11",
+          "name": "剧情片"
+        },
+        {
+          "id": "12",
+          "name": "战争片"
+        }
+      ],
+      "key": "TvDy"
+    },
+    {
+      "key": "SaoHuo",
+      "api": "csp_SaoHuo",
+      "kind": "info",
+      "title": "🌶️┆骚火┆影视",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "api": "csp_Duboku",
+      "kind": "cms",
+      "endpoint": "https://360zy.com/api.php/provide/vod",
+      "typeFilter": "13",
+      "categories": [
+        {
+          "id": "13",
+          "name": "国产剧"
+        },
+        {
+          "id": "14",
+          "name": "香港剧"
+        },
+        {
+          "id": "15",
+          "name": "韩国剧"
+        },
+        {
+          "id": "16",
+          "name": "欧美剧"
+        },
+        {
+          "id": "20",
+          "name": "台湾剧"
+        },
+        {
+          "id": "21",
+          "name": "日本剧"
+        },
+        {
+          "id": "22",
+          "name": "海外剧"
+        }
+      ],
+      "key": "Duboku"
+    },
+    {
+      "key": "DJHub",
+      "api": "csp_DJHub",
+      "kind": "info",
+      "title": "🎭┆短剧┆聚合",
+      "message": "客户端现有路由：ShortDramaVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "api": "csp_AppGhg",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "AppGhg_ghg"
+    },
+    {
+      "api": "csp_DaDun",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "dadun"
+    },
+    {
+      "api": "csp_XingHui",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "XingHui"
+    },
+    {
+      "api": "csp_FanShu",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "FanShu"
+    },
+    {
+      "api": "csp_XgAnime",
+      "kind": "cms",
+      "endpoint": "https://360zy.com/api.php/provide/vod",
+      "typeFilter": "31",
+      "categories": [
+        {
+          "id": "31",
+          "name": "国产动漫"
+        },
+        {
+          "id": "32",
+          "name": "日韩动漫"
+        },
+        {
+          "id": "33",
+          "name": "欧美动漫"
+        },
+        {
+          "id": "34",
+          "name": "港台动漫"
+        },
+        {
+          "id": "35",
+          "name": "海外动漫"
+        }
+      ],
+      "key": "XgAnime"
+    },
+    {
+      "api": "csp_AppGet",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "Manbo"
+    },
+    {
+      "api": "csp_AppGet",
+      "kind": "info",
+      "title": "需 Android ARM 原生加密库（FishGuard.so）",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "Gugu"
+    },
+    {
+      "key": "Jianpian",
+      "api": "csp_Jianpian",
+      "kind": "info",
+      "title": "🧲┆荐片┆磁力",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Xb6v",
+      "api": "csp_Xb6v",
+      "kind": "info",
+      "title": "🔋┆6V┆磁力",
+      "message": "客户端现有路由：Xb6vVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "JSo",
+      "api": "csp_JSo",
+      "kind": "info",
+      "title": "🐾┆珈珈┆搜索",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "Tiu6",
+      "api": "csp_Tiu6",
+      "kind": "info",
+      "title": "🍭┆Tiu6┆搜索",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "api": "csp_Buguyy",
+      "kind": "bili-preset",
+      "defaultKeyword": "高清 MV 音乐",
+      "categories": [
+        {
+          "id": "华语流行音乐 热门 MV",
+          "name": "华语热歌"
+        },
+        {
+          "id": "欧美经典流行 MV 4K",
+          "name": "欧美金曲"
+        },
+        {
+          "id": "日韩热门音乐现场",
+          "name": "日韩音乐"
+        },
+        {
+          "id": "轻音乐 纯音乐 放松",
+          "name": "轻音乐"
+        },
+        {
+          "id": "古风 国风 音乐合集",
+          "name": "国风"
+        }
+      ],
+      "key": "Buguyy"
+    },
+    {
+      "api": "csp_ChuXin",
+      "kind": "bili-preset",
+      "defaultKeyword": "经典 歌曲 现场",
+      "categories": [
+        {
+          "id": "华语经典老歌 4K 现场",
+          "name": "经典老歌"
+        },
+        {
+          "id": "民谣 现场 吉他弹唱",
+          "name": "民谣精选"
+        },
+        {
+          "id": "流行新歌 2026",
+          "name": "热播新歌"
+        },
+        {
+          "id": "影视原声带 OST 合集",
+          "name": "影视原声"
+        }
+      ],
+      "key": "ChuXin"
+    },
+    {
+      "api": "csp_AiTingMusic",
+      "kind": "bili-preset",
+      "defaultKeyword": "演唱会 音乐现场",
+      "categories": [
+        {
+          "id": "4K 演唱会 全场",
+          "name": "4K 演唱会"
+        },
+        {
+          "id": "车载 DJ 串烧 无损",
+          "name": "车载热歌"
+        },
+        {
+          "id": "助眠 钢琴曲 轻音乐",
+          "name": "助眠纯音"
+        },
+        {
+          "id": "爵士 古典 交响乐 现场",
+          "name": "古典爵士"
+        }
+      ],
+      "key": "aiting"
+    },
+    {
+      "api": "csp_Music24bit",
+      "kind": "bili-preset",
+      "defaultKeyword": "无损 现场 Hi-Res",
+      "categories": [
+        {
+          "id": "周杰伦 演唱会 4K",
+          "name": "周杰伦"
+        },
+        {
+          "id": "林俊杰 现场 无损",
+          "name": "林俊杰"
+        },
+        {
+          "id": "陈奕迅 演唱会 4K",
+          "name": "陈奕迅"
+        },
+        {
+          "id": "邓紫棋 现场 无损",
+          "name": "邓紫棋"
+        },
+        {
+          "id": "薛之谦 演唱会",
+          "name": "薛之谦"
+        },
+        {
+          "id": "Hi-Res 无损音乐 合集",
+          "name": "Hi-Res 精选"
+        },
+        {
+          "id": "经典粤语金曲 现场",
+          "name": "粤语金曲"
+        }
+      ],
+      "key": "Music24bit"
+    },
+    {
+      "key": "TuXiaoBei",
+      "api": "csp_TuXiaoBei",
+      "kind": "info",
+      "title": "🐰┆小兔┆少儿",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "api": "csp_BeiLeHu",
+      "kind": "bili-preset",
+      "defaultKeyword": "儿歌 动画",
+      "categories": [
+        {
+          "id": "贝乐虎儿歌 全集",
+          "name": "贝乐虎儿歌"
+        },
+        {
+          "id": "贝乐虎 睡前故事",
+          "name": "贝乐虎故事"
+        },
+        {
+          "id": "宝宝巴士 启蒙动画",
+          "name": "启蒙动画"
+        },
+        {
+          "id": "儿童英语 启蒙儿歌",
+          "name": "英语启蒙"
+        },
+        {
+          "id": "儿童国学 古诗 动画",
+          "name": "国学古诗"
+        }
+      ],
+      "key": "BeiLeHu"
+    },
+    {
+      "key": "少儿教育",
+      "api": "csp_Bili",
+      "kind": "info",
+      "title": "🧒┆少儿┆教育",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "小学课堂",
+      "api": "csp_Bili",
+      "kind": "info",
+      "title": "📚┆小学┆课堂",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "初中课堂",
+      "api": "csp_Bili",
+      "kind": "info",
+      "title": "📐┆初中┆课堂",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "高中教育",
+      "api": "csp_Bili",
+      "kind": "info",
+      "title": "🎓┆高中┆课堂",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "BiliHeji",
+      "api": "csp_Bili",
+      "kind": "info",
+      "title": "🎉┆笔璃┆合集",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "BiliGequ",
+      "api": "csp_Bili",
+      "kind": "info",
+      "title": "🎉┆笔璃┆歌曲",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "Kanqiu",
+      "api": "csp_Kanqiu",
+      "kind": "info",
+      "title": "⚽┆看球┆体育",
+      "message": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "Sir88",
+      "api": "csp_Sir88",
+      "kind": "info",
+      "title": "🏟️┆超全┆体育",
+      "message": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "api": "csp_QiutongTY",
+      "kind": "alias",
+      "aliasApi": "csp_Kanqiu",
+      "key": "QiutongTY"
+    },
+    {
+      "api": "csp_GuaziTY",
+      "kind": "alias",
+      "aliasApi": "csp_Kanqiu",
+      "key": "GuaziTY"
+    },
+    {
+      "api": "csp_C919TY",
+      "kind": "alias",
+      "aliasApi": "csp_Kanqiu",
+      "key": "919TY"
+    },
+    {
+      "api": "csp_TingBook",
+      "kind": "bili-preset",
+      "overrideUniversal": true,
+      "defaultKeyword": "有声书 全集",
+      "categories": [
+        {
+          "id": "有声小说 玄幻修仙 全集",
+          "name": "玄幻修仙"
+        },
+        {
+          "id": "悬疑 盗墓 有声小说 全集",
+          "name": "悬疑推理"
+        },
+        {
+          "id": "单田芳 经典评书 全集",
+          "name": "经典评书"
+        },
+        {
+          "id": "郭德纲 相声 精选",
+          "name": "相声小品"
+        },
+        {
+          "id": "历史 人文 讲书 有声",
+          "name": "历史人文"
+        }
+      ],
+      "key": "TingBook"
+    },
+    {
+      "api": "csp_TingBookJinXia",
+      "kind": "js",
+      "overrideUniversal": true,
+      "scriptFile": "scripts/ting15.js",
+      "key": "TingBookJinXia"
+    },
+    {
+      "api": "csp_TingYou",
+      "kind": "bili-preset",
+      "defaultKeyword": "有声小说 听书",
+      "categories": [
+        {
+          "id": "精品有声小说 完整版",
+          "name": "精品有声"
+        },
+        {
+          "id": "都市 职场 有声书",
+          "name": "都市职场"
+        },
+        {
+          "id": "科幻 末世 有声小说",
+          "name": "科幻末世"
+        },
+        {
+          "id": "睡前 治愈 助眠 听书",
+          "name": "睡前助眠"
+        }
+      ],
+      "key": "TingYou"
+    },
+    {
+      "key": "Market",
+      "api": "csp_Market",
+      "kind": "info",
+      "title": "🛒┆网盘┆市场",
+      "message": "客户端现有路由：UniversalProtocolVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "push_agent",
+      "api": "csp_Push",
+      "kind": "info",
+      "title": "💌┆推送┆接收",
+      "message": "客户端现有路由：PushVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "api": "csp_FishDrive",
+      "kind": "alias",
+      "aliasApi": "csp_MyDrive",
+      "key": "Fishdrive"
+    },
+    {
+      "api": "csp_Wallpaper",
+      "kind": "info",
+      "title": "桌面端外观与壁纸说明",
+      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
+      "key": "Wallpaper"
+    }
+  ],
+  "extensions": {
+    "schemaVersion": 1,
+    "sites": [
+      {
+        "api": "csp_HonHon",
+        "kind": "alias",
+        "overrideUniversal": true,
+        "aliasApi": "csp_ShortDrama",
+        "key": "HonHon",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "9aa9182bba9e159c5c686ccb3d4346cf3e66e767c7ede5765812981a6f191aed"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_FishPs",
+        "kind": "alias",
+        "aliasApi": "csp_PanSearch",
+        "key": "FishPs",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "a73384f340579efb5e927c05ef93fb9126dcfd612a848da4102deaa63342eb81"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_KanJu",
+        "kind": "alias",
+        "overrideUniversal": true,
+        "aliasApi": "csp_Auete",
+        "key": "KanJu",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "62302efd40e478fc95a87168669e3060977cf98a7c180beaa7fce6fcef66eba5"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_FishHxq",
+        "kind": "alias",
+        "aliasApi": "csp_Hanquan",
+        "key": "fishhxq",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "f29599a8467df39c6a87ffdb6deffb6eda48a5744e3d17f7ebff02f556426c2b"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_AppRJ",
+        "key": "Rebo",
+        "kind": "alias",
+        "overrideUniversal": true,
+        "aliasApi": "csp_AppTT",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "9c0abc0180995b490b8fb37e7fea5973540bf81c03803b5ca17bd7ea84e6a6da"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_KZN",
+        "kind": "alias",
+        "aliasApi": "csp_Auete",
+        "key": "KZN",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "346239481e2847b463aaa38bacbd19462492007d21d26d52e59a0e8cc9f28ce7"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_PanWebShare123",
+        "kind": "js",
+        "overrideUniversal": true,
+        "scriptFile": "scripts/pan123fx.js",
+        "key": "PanWebShare123",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "5e8ec3505214c03787b6b7fbf20dd9ea7e243bb425abcdadf989fa2cf6f5f8af"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_Yidong4K",
+        "kind": "alias",
+        "aliasApi": "csp_Bttwoo",
+        "key": "Yidong4K",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "502da085245a51d80ebd4ae3a514a2256940fb87ea328c55a97b0ab286179403"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_ShuangXing",
+        "kind": "alias",
+        "aliasApi": "csp_Wogg",
+        "key": "ShuangXing",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "96ad1c8c583adcecfa9852640207b646d33517644e02502c8488fe122204d92e"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_DianYingYunJi",
+        "kind": "cms",
+        "endpoint": "https://cj.lziapi.com/api.php/provide/vod/",
+        "typeFilter": "6",
+        "categories": [
+          {
+            "id": "6",
+            "name": "动作片"
+          },
+          {
+            "id": "7",
+            "name": "喜剧片"
+          },
+          {
+            "id": "9",
+            "name": "科幻片"
+          },
+          {
+            "id": "11",
+            "name": "剧情片"
+          },
+          {
+            "id": "13",
+            "name": "国产剧"
+          },
+          {
+            "id": "16",
+            "name": "欧美剧"
+          }
+        ],
+        "key": "DianYingYunJi",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "fca9f1bf894d26146ee0317f861f1c670382e8a678b47c039989bc73cca2986c"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_VideoX",
+        "kind": "cms",
+        "endpoint": "https://cj.lziapi.com/api.php/provide/vod/",
+        "typeFilter": "13",
+        "categories": [
+          {
+            "id": "13",
+            "name": "国产剧"
+          },
+          {
+            "id": "15",
+            "name": "韩国剧"
+          },
+          {
+            "id": "16",
+            "name": "欧美剧"
+          },
+          {
+            "id": "25",
+            "name": "大陆综艺"
+          },
+          {
+            "id": "29",
+            "name": "国产动漫"
+          },
+          {
+            "id": "30",
+            "name": "日韩动漫"
+          }
+        ],
+        "key": "VideoX",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "97ea6e7029761be6324e592adc00afa3413f03c4caf57c6f1d0b57973cc678a7"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_TvDy",
+        "kind": "cms",
+        "endpoint": "https://360zy.com/api.php/provide/vod",
+        "typeFilter": "6",
+        "categories": [
+          {
+            "id": "6",
+            "name": "动作片"
+          },
+          {
+            "id": "7",
+            "name": "喜剧片"
+          },
+          {
+            "id": "8",
+            "name": "爱情片"
+          },
+          {
+            "id": "9",
+            "name": "科幻片"
+          },
+          {
+            "id": "10",
+            "name": "恐怖片"
+          },
+          {
+            "id": "11",
+            "name": "剧情片"
+          },
+          {
+            "id": "12",
+            "name": "战争片"
+          }
+        ],
+        "key": "TvDy",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "6935253ebb54f16a8afbffa5ae749e262d3f3e04e20e9905ab3e33028ec957ac"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_Duboku",
+        "kind": "cms",
+        "endpoint": "https://360zy.com/api.php/provide/vod",
+        "typeFilter": "13",
+        "categories": [
+          {
+            "id": "13",
+            "name": "国产剧"
+          },
+          {
+            "id": "14",
+            "name": "香港剧"
+          },
+          {
+            "id": "15",
+            "name": "韩国剧"
+          },
+          {
+            "id": "16",
+            "name": "欧美剧"
+          },
+          {
+            "id": "20",
+            "name": "台湾剧"
+          },
+          {
+            "id": "21",
+            "name": "日本剧"
+          },
+          {
+            "id": "22",
+            "name": "海外剧"
+          }
+        ],
+        "key": "Duboku",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "263911ff4608a7332b63363b5bbf3cfa3367b56fb77d933ccf94a9548324a377"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_XgAnime",
+        "kind": "cms",
+        "endpoint": "https://360zy.com/api.php/provide/vod",
+        "typeFilter": "31",
+        "categories": [
+          {
+            "id": "31",
+            "name": "国产动漫"
+          },
+          {
+            "id": "32",
+            "name": "日韩动漫"
+          },
+          {
+            "id": "33",
+            "name": "欧美动漫"
+          },
+          {
+            "id": "34",
+            "name": "港台动漫"
+          },
+          {
+            "id": "35",
+            "name": "海外动漫"
+          }
+        ],
+        "key": "XgAnime",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "676b763ddd2168f6747770e2c1dd125b5a133a657fd225d6b87147fd5e0a4962"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_Buguyy",
+        "kind": "bili-preset",
+        "defaultKeyword": "高清 MV 音乐",
+        "categories": [
+          {
+            "id": "华语流行音乐 热门 MV",
+            "name": "华语热歌"
+          },
+          {
+            "id": "欧美经典流行 MV 4K",
+            "name": "欧美金曲"
+          },
+          {
+            "id": "日韩热门音乐现场",
+            "name": "日韩音乐"
+          },
+          {
+            "id": "轻音乐 纯音乐 放松",
+            "name": "轻音乐"
+          },
+          {
+            "id": "古风 国风 音乐合集",
+            "name": "国风"
+          }
+        ],
+        "key": "Buguyy",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "dc9567429f73a6e85fe59425d6e2fad70d8a3a487db7e22fd4b0d7b94ebdc2e0"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_ChuXin",
+        "kind": "bili-preset",
+        "defaultKeyword": "经典 歌曲 现场",
+        "categories": [
+          {
+            "id": "华语经典老歌 4K 现场",
+            "name": "经典老歌"
+          },
+          {
+            "id": "民谣 现场 吉他弹唱",
+            "name": "民谣精选"
+          },
+          {
+            "id": "流行新歌 2026",
+            "name": "热播新歌"
+          },
+          {
+            "id": "影视原声带 OST 合集",
+            "name": "影视原声"
+          }
+        ],
+        "key": "ChuXin",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "d8b79df0e270c75f43cfe741e5686a343945ee38fd7fade1027d1d4e40b32e4a"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_AiTingMusic",
+        "kind": "bili-preset",
+        "defaultKeyword": "演唱会 音乐现场",
+        "categories": [
+          {
+            "id": "4K 演唱会 全场",
+            "name": "4K 演唱会"
+          },
+          {
+            "id": "车载 DJ 串烧 无损",
+            "name": "车载热歌"
+          },
+          {
+            "id": "助眠 钢琴曲 轻音乐",
+            "name": "助眠纯音"
+          },
+          {
+            "id": "爵士 古典 交响乐 现场",
+            "name": "古典爵士"
+          }
+        ],
+        "key": "aiting",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "93a833446bd1b57ab6ce940a77d1bc0d6dd2206d1504e18928645f859bb0279b"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_Music24bit",
+        "kind": "bili-preset",
+        "defaultKeyword": "无损 现场 Hi-Res",
+        "categories": [
+          {
+            "id": "周杰伦 演唱会 4K",
+            "name": "周杰伦"
+          },
+          {
+            "id": "林俊杰 现场 无损",
+            "name": "林俊杰"
+          },
+          {
+            "id": "陈奕迅 演唱会 4K",
+            "name": "陈奕迅"
+          },
+          {
+            "id": "邓紫棋 现场 无损",
+            "name": "邓紫棋"
+          },
+          {
+            "id": "薛之谦 演唱会",
+            "name": "薛之谦"
+          },
+          {
+            "id": "Hi-Res 无损音乐 合集",
+            "name": "Hi-Res 精选"
+          },
+          {
+            "id": "经典粤语金曲 现场",
+            "name": "粤语金曲"
+          }
+        ],
+        "key": "Music24bit",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "a7107f1f6e14936809f8cef065e36f0e46cca749349376fb8b632da7b96ded75"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_BeiLeHu",
+        "kind": "bili-preset",
+        "defaultKeyword": "儿歌 动画",
+        "categories": [
+          {
+            "id": "贝乐虎儿歌 全集",
+            "name": "贝乐虎儿歌"
+          },
+          {
+            "id": "贝乐虎 睡前故事",
+            "name": "贝乐虎故事"
+          },
+          {
+            "id": "宝宝巴士 启蒙动画",
+            "name": "启蒙动画"
+          },
+          {
+            "id": "儿童英语 启蒙儿歌",
+            "name": "英语启蒙"
+          },
+          {
+            "id": "儿童国学 古诗 动画",
+            "name": "国学古诗"
+          }
+        ],
+        "key": "BeiLeHu",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "77b882f261cb77a3950baa18f9c99abb83af3463a4d444fb5812111cfc3914dd"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_QiutongTY",
+        "kind": "alias",
+        "aliasApi": "csp_Kanqiu",
+        "key": "QiutongTY",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "b01e6a1d4d4cceb0568584a717e6d15f310acb70907249ecc0538788c84bf015"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_GuaziTY",
+        "kind": "alias",
+        "aliasApi": "csp_Kanqiu",
+        "key": "GuaziTY",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "3ea05b459ff4235ca29b1a8be3596642eef14aa098a028da57465e18ef998de6"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_C919TY",
+        "kind": "alias",
+        "aliasApi": "csp_Kanqiu",
+        "key": "919TY",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "87d7b5b347eca50308c13eb93485d1ea8c23a56781bf4b7ff4ad2f523512d6f8"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_TingBook",
+        "kind": "bili-preset",
+        "overrideUniversal": true,
+        "defaultKeyword": "有声书 全集",
+        "categories": [
+          {
+            "id": "有声小说 玄幻修仙 全集",
+            "name": "玄幻修仙"
+          },
+          {
+            "id": "悬疑 盗墓 有声小说 全集",
+            "name": "悬疑推理"
+          },
+          {
+            "id": "单田芳 经典评书 全集",
+            "name": "经典评书"
+          },
+          {
+            "id": "郭德纲 相声 精选",
+            "name": "相声小品"
+          },
+          {
+            "id": "历史 人文 讲书 有声",
+            "name": "历史人文"
+          }
+        ],
+        "key": "TingBook",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "d4578a8bdf22530d34b6ec3169ab1b6650ae7642ca43487e985d08fa4af2e769"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_TingBookJinXia",
+        "kind": "js",
+        "overrideUniversal": true,
+        "scriptFile": "scripts/ting15.js",
+        "key": "TingBookJinXia",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "0a1bd733733c28e65a184ea76d4376f9ccfc1f7fd5417a3281f17ea6867afebf"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_TingYou",
+        "kind": "bili-preset",
+        "defaultKeyword": "有声小说 听书",
+        "categories": [
+          {
+            "id": "精品有声小说 完整版",
+            "name": "精品有声"
+          },
+          {
+            "id": "都市 职场 有声书",
+            "name": "都市职场"
+          },
+          {
+            "id": "科幻 末世 有声小说",
+            "name": "科幻末世"
+          },
+          {
+            "id": "睡前 治愈 助眠 听书",
+            "name": "睡前助眠"
+          }
+        ],
+        "key": "TingYou",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "996a32c14764bcb02ba380b4ddf2688cb004675d6d6dc228be4cd12ea9cfb742"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "api": "csp_FishDrive",
+        "kind": "alias",
+        "aliasApi": "csp_MyDrive",
+        "key": "Fishdrive",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "d85f8a69192a47487d94344c15e55ff932c538b329e9db1ded78efcf85a78484"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      }
+    ]
+  }
+}

@@ -62,7 +62,7 @@ class Report:
         return 0
 
 
-def check_pack_json(pack_json: dict, source: str, report: Report) -> str:
+def check_pack_json(pack_json: dict, source: str, report: Report, advanced: bool = False) -> str:
     pack_id = str(pack_json.get("id") or "")
     if not ID_PATTERN.match(pack_id):
         report.error(f"{source}: id 「{pack_id}」不合法（1-64 个 ASCII 字母/数字/连字符/下划线）")
@@ -74,7 +74,7 @@ def check_pack_json(pack_json: dict, source: str, report: Report) -> str:
 
     restrict = bool(pack_json.get("restrictToRepository"))
     hosts = pack_json.get("matchHosts") or []
-    if restrict and not hosts:
+    if restrict and not (hosts or pack_json.get("repositoryFingerprints") or pack_json.get("matchRepositoryUrls")):
         report.error(f"{source}: restrictToRepository=true 但未声明 matchHosts")
 
     sites = pack_json.get("sites") or []
@@ -91,9 +91,15 @@ def check_pack_json(pack_json: dict, source: str, report: Report) -> str:
             else:
                 seen_keys[key] = str(index)
         kind = str(rule.get("kind") or "").lower()
-        if kind not in KINDS:
+        if kind not in KINDS | ({"protocol"} if advanced else set()):
             report.error(f"{where}: kind 「{rule.get('kind')}」不受支持（可选 {sorted(KINDS)}）")
             continue
+        if advanced and (not rule.get("requires") or not all(isinstance(c, str) for c in rule["requires"])):
+            report.error(f"{where}: 扩展规则必须声明非空 requires 能力列表")
+        if rule.get("reuseIdentities") and ("rule-reuse-v1" not in rule.get("requires", []) or not all(SHA_PATTERN.fullmatch(s) for s in rule["reuseIdentities"])):
+            report.error(f"{where}: 共享规则必须声明 rule-reuse-v1 和有效的 SHA-256 站点身份")
+        if kind == "protocol" and ("http-json-v1" not in rule.get("requires", []) or not isinstance(rule.get("protocol", {}).get("requests"), dict)):
+            report.error(f"{where}: 声明式协议缺少 http-json-v1 能力或 requests")
         if kind == "js":
             script = str(rule.get("scriptFile") or "")
             if not script:
@@ -111,6 +117,9 @@ def check_pack_json(pack_json: dict, source: str, report: Report) -> str:
                 report.warn(f"{where}: info 规则建议填写 message")
         if rule.get("overrideUniversal"):
             report.warn(f"{where}: overrideUniversal=true，请确认已在包说明中附通用层误判的复现与验证结果")
+    extension = pack_json.get("extensions")
+    if extension and extension.get("schemaVersion") == 1 and not advanced:
+        check_pack_json({**pack_json, "sites": extension.get("sites", []), "extensions": None}, source + " extensions", report, True)
     return pack_id
 
 
@@ -243,7 +252,7 @@ def check_manifest(manifest_path: Path, report: Report) -> list[dict]:
 
 
 def hosts_or_keywords(entry: dict) -> bool:
-    return bool(entry.get("matchHosts") or entry.get("matchUrlKeywords") or entry.get("matchSiteApis"))
+    return bool(entry.get("matchHosts") or entry.get("matchUrlKeywords") or entry.get("matchSiteApis") or entry.get("repositoryFingerprints") or entry.get("matchRepositoryUrls"))
 
 
 def cross_check(entries: list[dict], pack_dirs: dict[str, Path], report: Report) -> None:

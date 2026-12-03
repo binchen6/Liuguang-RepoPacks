@@ -1,0 +1,1641 @@
+{
+  "id": "xiaohuban-desktop",
+  "name": "小虎斑仓库适配包",
+  "version": "1.0.0",
+  "description": "按仓库独立导入；按仓库身份兼容备用网址，重复规则比较并复用。包含受限说明，不代表全站可播放。",
+  "restrictToRepository": true,
+  "matchHosts": [
+    "hb.小虎斑.site"
+  ],
+  "matchRepositoryUrls": [
+    "http://hb.小虎斑.site:25252/仅供测试/"
+  ],
+  "repositoryFingerprints": [
+    "e17b34c0de923205698ae419ed0c91b05ff3988194d60fe87422e664a7812676"
+  ],
+  "repositorySignature": [
+    "234xbpq\tcsp_hbpqcat",
+    "360\tcsp_hbcms10cat",
+    "4kav\tcsp_hb4kavcat",
+    "acfun\tcsp_hbacfuncat",
+    "aki\tcsp_hbakianimecat",
+    "appv7dsx\tcsp_hbappv7cat",
+    "appv7fz\tcsp_hbappv7cat",
+    "appv7llq\tcsp_hbappv7cat",
+    "appv7mtq\tcsp_hbappv7cat",
+    "appv7xhr\tcsp_hbappv7cat",
+    "appv7xyz\tcsp_hbappv7cat",
+    "appv7zjdr\tcsp_hbappv7cat",
+    "banri\tcsp_hbapp99cat",
+    "bili\tcsp_bilicat",
+    "biliys\tcsp_hbbiliyscat",
+    "bubu\tcsp_hbyunduocat",
+    "changzhang\tcsp_changzhangcat",
+    "d'd\tcsp_hbpqcat",
+    "dj111\tcsp_hbdj111cat",
+    "dmmiku\tcsp_ysjcat",
+    "dongpian\tcsp_hbdongpiancat",
+    "douyu\tcsp_hbottlivecat",
+    "drpy_js_豆瓣\tcsp_doubancat",
+    "dubei\tcsp_hbdubkcat",
+    "dyg\tcsp_hbdianyinggcat",
+    "erge_baobao\tcsp_hbergecat",
+    "erge_beiwa\tcsp_hbergecat",
+    "erge_tutu\tcsp_hbergecat",
+    "fanqie\tcsp_hbfanqiecat",
+    "feiqiu\tcsp_hbsportaicat",
+    "firstaid\tcsp_firstaidcat",
+    "giri\tcsp_hbanimegiricat",
+    "guazi\tcsp_hbsportaicat",
+    "hanjudada\tcsp_hbhanjudacat",
+    "hanquan\tcsp_hbhanquancat",
+    "haokan\tcsp_hbhaokancat",
+    "hb36dj\tcsp_hb36djcat",
+    "hbbaohuo\tcsp_hbbaohuocat",
+    "hbdyyz\tcsp_hbdyyzcat",
+    "hbfivedm\tcsp_hbfivedmcat",
+    "hbguazi\tcsp_hbguazicat",
+    "hbjudao\tcsp_hbjudaocat",
+    "hbmaitian\tcsp_hbmaitiancat",
+    "hbxingkong4k\tcsp_hbtangdoucat",
+    "hbyiqi\tcsp_hbyiqicat",
+    "hema\tcsp_hbhemacat",
+    "hemabook\tcsp_hbaudiobookcat",
+    "hetun\tcsp_hbappdramacat",
+    "hongguo\tcsp_hbhongguocat",
+    "huayi\tcsp_hbappdramacat",
+    "huazi\tcsp_hbanimehuazicat",
+    "huya\tcsp_hbottlivecat",
+    "jarcai\tcsp_wcaicat",
+    "jcy\tcsp_hbjcycat",
+    "jianpian\tcsp_jianpiancat",
+    "juquan\tcsp_hbapp99cat",
+    "juxiafan\tcsp_hbjxfcat",
+    "juzhi\tcsp_hbappdramacat",
+    "juzi\tcsp_hbjuzhicat",
+    "kafei\tcsp_hbsportaicat",
+    "kaixin\tcsp_hbzhenlangcat",
+    "kanju\tcsp_hbkanjuaicat",
+    "kkk\tcsp_hb4kanimecat",
+    "kqt\tcsp_hbsportaicat",
+    "lanniao\tcsp_hbappqicat",
+    "lanying\tcsp_hbappqicat",
+    "livebili\tcsp_hbliveaicat",
+    "livedouyu\tcsp_hbliveaicat",
+    "livehuya\tcsp_hbliveaicat",
+    "luoxue\tcsp_hbluoxuecat",
+    "mahu\tcsp_hbapp3qcat",
+    "mangmang\tscript-or-http",
+    "manguo\tcsp_hbanimeghgcat",
+    "manju\tcsp_hbmanjucat",
+    "maoyan\tcsp_hbcms10cat",
+    "meijumi\tcsp_hbmeijumicat",
+    "miaokan\tcsp_hbmiaokancat",
+    "mino\tcsp_hbminocat",
+    "nangua\tcsp_hblanlancat",
+    "nfgc\tcsp_hbnfgccat",
+    "ou多\tcsp_moggcat",
+    "p123\tcsp_moggcat",
+    "pansou\tscript-or-http",
+    "pingguo\tcsp_hbappdramacat",
+    "push_agent\tcsp_pushcat",
+    "qimao\tcsp_hbqimaocat",
+    "qiqi\tscript-or-http",
+    "qiwei\tcsp_hbqiweicat",
+    "rjtv\tcsp_hbrejutvcat",
+    "saohuo\tcsp_hbsaohuocat",
+    "seesee\tcsp_hbseeseecat",
+    "shangyue\tcsp_hbanimetsukimicat",
+    "shixiong\tcsp_hbshixiongcat",
+    "sikv\tcsp_hb4kmoviecat",
+    "tenteng\tscript-or-http",
+    "tiantang\tcsp_hbappdramacat",
+    "wbbb\tcsp_hbwabibabucat",
+    "weiguan\tcsp_hbweiguancat",
+    "weilai\tcsp_hbappwlcat",
+    "xifan\tcsp_hbxifancat",
+    "xingya\tcsp_hbmengyacat",
+    "xingying\tcsp_hbxingyingcat",
+    "xinyun\tcsp_hbxinyuncat",
+    "xsx\tcsp_hbxinshixuncat",
+    "youyou\tscript-or-http",
+    "yuemi\tcsp_hbmaiduiduicat",
+    "yueting\tcsp_hbyoutingcat",
+    "yunbo\tcsp_hbappybcat",
+    "yy\tcsp_hbottlivecat",
+    "三九\tcsp_hbpqcat",
+    "三四\tcsp_hbpqcat",
+    "专用\tcsp_hbxlei8cat",
+    "二小\tcsp_moggcat",
+    "体育\tcsp_kanqiucat",
+    "傻样\tcsp_moggcat",
+    "全网\tscript-or-http",
+    "八零\tcsp_moggcat",
+    "土豆\tcsp_hbtdoucat",
+    "多多\tcsp_moggcat",
+    "天堂采集\tcsp_hbcms10cat",
+    "天天\tcsp_hbtiantianv3cat",
+    "如意\tcsp_hbcms10cat",
+    "小猫\tcsp_hbcms10cat",
+    "巴士\tcsp_dm84cat",
+    "我的网盘\tcsp_mycloudcat",
+    "提醒\tcsp_douban2",
+    "旺旺\tcsp_hbwwggcat",
+    "暴风\tcsp_hbcms10cat",
+    "永乐\tcsp_hbpqcat",
+    "测试\tcsp_marketcat",
+    "灵虎\tcsp_hbgetappcat",
+    "独播\tcsp_dubokucat",
+    "王子\tcsp_hbgetappcat",
+    "玩偶哥哥\tcsp_woggcat",
+    "磁力\tcsp_xb6vcat",
+    "网盘虎斑\tcsp_moggcat",
+    "茉莉get\tcsp_hbgetappcat",
+    "葵花\tcsp_hbguazicat",
+    "蜡笔\tcsp_moggcat",
+    "设置\tcsp_configcat",
+    "追追\tcsp_wcaicat",
+    "雪糕\tcsp_hbpqcat",
+    "雷静\tcsp_hbleijingcat",
+    "静月\tscript-or-http",
+    "馆源\tcsp_hb360cat",
+    "鼻涕\tcsp_wexbttwocat"
+  ],
+  "sites": [
+    {
+      "key": "drpy_js_豆瓣",
+      "api": "csp_DoubanCAT",
+      "kind": "info",
+      "title": "导航|万事顺遂",
+      "message": "仓库类名映射到 csp_Douban；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "提醒",
+      "api": "csp_Douban2",
+      "kind": "info",
+      "title": "仅用作学习交流使用，请于24小时之内进行清除",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "测试",
+      "api": "csp_MarketCAT",
+      "kind": "info",
+      "title": "应用|更新",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "设置",
+      "api": "csp_ConfigCAT",
+      "kind": "info",
+      "title": "网弹|设置",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "我的网盘",
+      "api": "csp_MyCloudCAT",
+      "kind": "info",
+      "title": "我的|网盘",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "pansou",
+      "kind": "info",
+      "title": "盘搜|集合",
+      "message": "客户端现有路由：HttpSpiderProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "biliys",
+      "api": "csp_HBBiliYSCAT",
+      "kind": "info",
+      "title": "B站|影视",
+      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "bili",
+      "api": "csp_BiliCAT",
+      "kind": "info",
+      "title": "B站|点播",
+      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "acfun",
+      "api": "csp_HBACFunCAT",
+      "kind": "info",
+      "title": "A站|点播",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "livehuya",
+      "api": "csp_HBLiveAiCAT",
+      "kind": "info",
+      "title": "虎牙|直播",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "livedouyu",
+      "api": "csp_HBLiveAiCAT",
+      "kind": "info",
+      "title": "斗鱼|直播",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "livebili",
+      "api": "csp_HBLiveAiCAT",
+      "kind": "info",
+      "title": "哔哩|直播",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "huya",
+      "api": "csp_HBOttLiveCAT",
+      "kind": "info",
+      "title": "虎丫|直播",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "douyu",
+      "api": "csp_HBOttLiveCAT",
+      "kind": "info",
+      "title": "逗鱼|直播",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "yy",
+      "api": "csp_HBOttLiveCAT",
+      "kind": "info",
+      "title": "YY|直播",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "网盘虎斑",
+      "api": "csp_MoggCAT",
+      "kind": "info",
+      "title": "虎斑|4k网盘",
+      "message": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "傻样",
+      "api": "csp_MoggCAT",
+      "kind": "info",
+      "title": "傻样|4k网盘",
+      "message": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "玩偶哥哥",
+      "api": "csp_WoggCAT",
+      "kind": "info",
+      "title": "玩偶|4k网盘",
+      "message": "仓库类名映射到 csp_Wogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "P123",
+      "api": "csp_MoggCAT",
+      "kind": "info",
+      "title": "木偶|4k网盘",
+      "message": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "蜡笔",
+      "api": "csp_MoggCAT",
+      "kind": "info",
+      "title": "蜡笔|4k网盘",
+      "message": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "多多",
+      "api": "csp_MoggCAT",
+      "kind": "info",
+      "title": "多多|4k网盘",
+      "message": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "ou多",
+      "api": "csp_MoggCAT",
+      "kind": "info",
+      "title": "讴歌|4k网盘",
+      "message": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "八零",
+      "api": "csp_MoggCAT",
+      "kind": "info",
+      "title": "八零|4k网盘",
+      "message": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "二小",
+      "api": "csp_MoggCAT",
+      "kind": "info",
+      "title": "二小|4k网盘",
+      "message": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "yuemi",
+      "api": "csp_HBMaiDuiDuiCAT",
+      "kind": "info",
+      "title": "粤迷|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "miaokan",
+      "api": "csp_HBmiaoKanCAT",
+      "kind": "info",
+      "title": "秒看|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "mahu",
+      "api": "csp_HBApp3QCAT",
+      "kind": "info",
+      "title": "马猴|软件",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "bubu",
+      "api": "csp_HBYunDuoCAT",
+      "kind": "info",
+      "title": "布布|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "tiantang",
+      "api": "csp_HBAppDramaCAT",
+      "kind": "info",
+      "title": "天堂|软件",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "pingguo",
+      "api": "csp_HBAppDramaCAT",
+      "kind": "info",
+      "title": "苹果|软件",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "huayi",
+      "api": "csp_HBAppDramaCAT",
+      "kind": "info",
+      "title": "华谊|软件",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "juzhi",
+      "api": "csp_HBAppDramaCAT",
+      "kind": "info",
+      "title": "橘汁|软件",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "lanying",
+      "api": "csp_HBAppQiCAT",
+      "kind": "info",
+      "title": "蓝鹰|软件",
+      "message": "仓库类名映射到 csp_AppQi；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "lanniao",
+      "api": "csp_HBAppQiCAT",
+      "kind": "info",
+      "title": "蓝鸟|软件",
+      "message": "仓库类名映射到 csp_AppQi；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "hanquan",
+      "api": "csp_HBHanQuanCAT",
+      "kind": "info",
+      "title": "韩圈|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "juquan",
+      "api": "csp_HBApp99CAT",
+      "kind": "info",
+      "title": "剧圈|软件",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "banri",
+      "api": "csp_HBApp99CAT",
+      "kind": "info",
+      "title": "半日|软件",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "hema",
+      "api": "csp_HBHeMaCAT",
+      "kind": "info",
+      "title": "河马|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "juzi",
+      "api": "csp_HBJuZhiCAT",
+      "kind": "info",
+      "title": "橘子|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "luoxue",
+      "api": "csp_HBLuoXueCAT",
+      "kind": "info",
+      "title": "落雪|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "HBJuDao",
+      "api": "csp_HBJuDaoCAT",
+      "kind": "info",
+      "title": "东厂|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "HBBaoHuo",
+      "api": "csp_HBBaoHuoCAT",
+      "kind": "info",
+      "title": "火火|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "shixiong",
+      "api": "csp_HBShiXiongCAT",
+      "kind": "info",
+      "title": "师兄|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "HBYiQi",
+      "api": "csp_HBYiQiCAT",
+      "kind": "info",
+      "title": "一起|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "独播",
+      "api": "csp_DubokuCAT",
+      "kind": "info",
+      "title": "独播|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "HBGuaZi",
+      "api": "csp_HBGuaZiCAT",
+      "kind": "info",
+      "title": "瓜子|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "葵花",
+      "api": "csp_HBGuaZiCAT",
+      "kind": "info",
+      "title": "葵花|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "灵虎",
+      "api": "csp_HBgetappCAT",
+      "kind": "info",
+      "title": "灵虎|软件",
+      "message": "仓库类名映射到 csp_AppGet；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "天天",
+      "api": "csp_HBtiantianv3CAT",
+      "kind": "info",
+      "title": "天天|软件",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "fanqie",
+      "api": "csp_HBFanQieCAT",
+      "kind": "info",
+      "title": "番茄|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "juxiafan",
+      "api": "csp_HBJXFCAT",
+      "kind": "info",
+      "title": "剧下|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "nangua",
+      "api": "csp_HBLanLanCAT",
+      "kind": "info",
+      "title": "南瓜|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "jianpian",
+      "api": "csp_JianpianCAT",
+      "kind": "info",
+      "title": "荐片|软件",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "xingying",
+      "api": "csp_HBXingYingCAT",
+      "kind": "info",
+      "title": "星影|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "xsx",
+      "api": "csp_HBXinShiXunCAT",
+      "kind": "info",
+      "title": "视讯|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "mino",
+      "api": "csp_HBMiNOCAT",
+      "kind": "info",
+      "title": "秒播|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "dongpian",
+      "api": "csp_HBDongPianCAT",
+      "kind": "info",
+      "title": "懂片|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "dubei",
+      "api": "csp_HBDubkCAT",
+      "kind": "info",
+      "title": "杜北|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "hetun",
+      "api": "csp_HBAppDramaCAT",
+      "kind": "info",
+      "title": "河豚|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "kanju",
+      "api": "csp_HBKanJuAICAT",
+      "kind": "info",
+      "title": "看剧|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "xinyun",
+      "api": "csp_HBXinYunCAT",
+      "kind": "info",
+      "title": "新云|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "yunbo",
+      "api": "csp_HBAppYBCAT",
+      "kind": "info",
+      "title": "云播|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "weilai",
+      "api": "csp_HBAppWLCAT",
+      "kind": "info",
+      "title": "未来|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "appv7dsx",
+      "api": "csp_HBAppV7CAT",
+      "kind": "info",
+      "title": "大师|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "appv7fz",
+      "api": "csp_HBAppV7CAT",
+      "kind": "info",
+      "title": "粉猪|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "appv7zjdr",
+      "api": "csp_HBAppV7CAT",
+      "kind": "info",
+      "title": "追剧|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "appv7xyz",
+      "api": "csp_HBAppV7CAT",
+      "kind": "info",
+      "title": "柚子|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "appv7mtq",
+      "api": "csp_HBAppV7CAT",
+      "kind": "info",
+      "title": "太奇|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "appv7llq",
+      "api": "csp_HBAppV7CAT",
+      "kind": "info",
+      "title": "零七|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "appv7xhr",
+      "api": "csp_HBAppV7CAT",
+      "kind": "info",
+      "title": "黄人|软件",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "王子",
+      "api": "csp_HBgetappCAT",
+      "kind": "info",
+      "title": "王子|软件",
+      "message": "仓库类名映射到 csp_AppGet；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "茉莉Get",
+      "api": "csp_HBgetappCAT",
+      "kind": "info",
+      "title": "茉莉|软件",
+      "message": "仓库类名映射到 csp_AppGet；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "hemabook",
+      "api": "csp_HBAudioBookCAT",
+      "kind": "info",
+      "title": "河马|听书",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "hongguo",
+      "api": "csp_HBHongGuoCAT",
+      "kind": "info",
+      "title": "红果|听书",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "yueting",
+      "api": "csp_HBYouTingCAT",
+      "kind": "info",
+      "title": "悦听|听书",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "sikv",
+      "api": "csp_HB4KMovieCAT",
+      "kind": "info",
+      "title": "四K|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "seesee",
+      "api": "csp_HBseeSeeCAT",
+      "kind": "info",
+      "title": "看客|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "changzhang",
+      "api": "csp_ChangZhangCAT",
+      "kind": "info",
+      "title": "厂长|网站",
+      "message": "仓库类名映射到 csp_Czsapp；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "HBMaiTian",
+      "api": "csp_HBMaiTianCAT",
+      "kind": "info",
+      "title": "美美|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "HBDYYZ",
+      "api": "csp_HBDYYZCAT",
+      "kind": "info",
+      "title": "驿站|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "鼻涕",
+      "api": "csp_WexbttwoCAT",
+      "kind": "info",
+      "title": "大鼻涕|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "d'd",
+      "api": "csp_HBPQCAT",
+      "kind": "info",
+      "title": "修罗|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "旺旺",
+      "api": "csp_HBwwggCAT",
+      "kind": "info",
+      "title": "旺旺|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "4Kav",
+      "api": "csp_HB4kavCAT",
+      "kind": "info",
+      "title": "4Kav|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "jarcai",
+      "api": "csp_WcaiCAT",
+      "kind": "info",
+      "title": "文才|网站",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "追追",
+      "api": "csp_WcaiCAT",
+      "kind": "info",
+      "title": "追追|网站",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "360",
+      "api": "csp_HBcms10CAT",
+      "kind": "info",
+      "title": "360|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "暴风",
+      "api": "csp_HBcms10CAT",
+      "kind": "info",
+      "title": "暴风|网站",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "maoyan",
+      "api": "csp_HBcms10CAT",
+      "kind": "info",
+      "title": "摩崖|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "天堂采集",
+      "api": "csp_HBcms10CAT",
+      "kind": "info",
+      "title": "天堂采集|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "234XBPQ",
+      "api": "csp_HBPQCAT",
+      "kind": "info",
+      "title": "234|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "三九",
+      "api": "csp_HBPQCAT",
+      "kind": "info",
+      "title": "三九|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "三四",
+      "api": "csp_HBPQCAT",
+      "kind": "info",
+      "title": "三四|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "雪糕",
+      "api": "csp_HBPQCAT",
+      "kind": "info",
+      "title": "雪糕|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "永乐",
+      "api": "csp_HBPQCAT",
+      "kind": "info",
+      "title": "永乐|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "hanjudada",
+      "api": "csp_HBHanJuDaCAT",
+      "kind": "info",
+      "title": "韩剧|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "雷静",
+      "api": "csp_HBleiJingCAT",
+      "kind": "info",
+      "title": "雷静|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "小猫",
+      "api": "csp_HBcms10CAT",
+      "kind": "info",
+      "title": "小猫|网站",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "tenteng",
+      "kind": "info",
+      "title": "落日|网站",
+      "message": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+    },
+    {
+      "key": "youyou",
+      "kind": "info",
+      "title": "日出|网站",
+      "message": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+    },
+    {
+      "key": "qiqi",
+      "kind": "info",
+      "title": "晚霞|网站",
+      "message": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+    },
+    {
+      "key": "mangmang",
+      "kind": "info",
+      "title": "朝阳|网站",
+      "message": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+    },
+    {
+      "key": "馆源",
+      "api": "csp_HB360CAT",
+      "kind": "info",
+      "title": "馆源|网站",
+      "message": "仓库类名映射到 csp_Kan360；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "kaixin",
+      "api": "csp_HBZhenLangCAT",
+      "kind": "info",
+      "title": "开心|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "土豆",
+      "api": "csp_HBtdouCAT",
+      "kind": "info",
+      "title": "土豆|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "体育",
+      "api": "csp_KanqiuCAT",
+      "kind": "info",
+      "title": "体育|网站",
+      "message": "仓库类名映射到 csp_Kanqiu；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "HBXingKong4K",
+      "api": "csp_HBTangDouCAT",
+      "kind": "info",
+      "title": "糖豆|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "静月",
+      "kind": "info",
+      "title": "养生|网站",
+      "message": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+    },
+    {
+      "key": "firstaid",
+      "api": "csp_FirstAidCAT",
+      "kind": "info",
+      "title": "急救|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "如意",
+      "api": "csp_HBcms10CAT",
+      "kind": "info",
+      "title": "如意|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "shangyue",
+      "api": "csp_HBAnimeTsukimiCAT",
+      "kind": "info",
+      "title": "赏月|动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "xifan",
+      "api": "csp_HBxifanCAT",
+      "kind": "info",
+      "title": "稀饭|动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "dmmiku",
+      "api": "csp_YsjCAT",
+      "kind": "info",
+      "title": "异世界|动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "huazi",
+      "api": "csp_HBAnimeHuaziCAT",
+      "kind": "info",
+      "title": "花子|动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "giri",
+      "api": "csp_HBAnimeGiriCAT",
+      "kind": "info",
+      "title": "吉里|动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "HBFiveDm",
+      "api": "csp_HBFiveDmCAT",
+      "kind": "info",
+      "title": "五漫|动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "巴士",
+      "api": "csp_Dm84CAT",
+      "kind": "info",
+      "title": "巴士|动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "jcy",
+      "api": "csp_HBJCYCAT",
+      "kind": "info",
+      "title": "囧次|动漫",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "aki",
+      "api": "csp_HBAkiAnimeCAT",
+      "kind": "info",
+      "title": "Aki动漫|动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "kkk",
+      "api": "csp_HB4KAnimeCAT",
+      "kind": "info",
+      "title": "KKK|动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "manguo",
+      "api": "csp_HBAnimeGHGCAT",
+      "kind": "info",
+      "title": "漫国|动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "rjtv",
+      "api": "csp_HBReJuTVCAT",
+      "kind": "info",
+      "title": "热剧|日韩",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "qiwei",
+      "api": "csp_HBQiWeiCAT",
+      "kind": "info",
+      "title": "七味|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "wbbb",
+      "api": "csp_HBWaBiBaBuCAT",
+      "kind": "info",
+      "title": "歪比|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "nfgc",
+      "api": "csp_HBNfgcCAT",
+      "kind": "info",
+      "title": "奈飞|网站",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "saohuo",
+      "api": "csp_HBSaoHuoCAT",
+      "kind": "info",
+      "title": "骚火|网站",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "磁力",
+      "api": "csp_Xb6vCAT",
+      "kind": "info",
+      "title": "6V|磁力",
+      "message": "仓库类名映射到 csp_Xb6v；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "meijumi",
+      "api": "csp_HBMeijuMiCAT",
+      "kind": "info",
+      "title": "美剧|磁力",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "dyg",
+      "api": "csp_HBDianYingGCAT",
+      "kind": "info",
+      "title": "电影港|磁力",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "kqt",
+      "api": "csp_HBSportAiCAT",
+      "kind": "info",
+      "title": "看球通|体育",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "kafei",
+      "api": "csp_HBSportAiCAT",
+      "kind": "info",
+      "title": "咖啡|体育",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "guazi",
+      "api": "csp_HBSportAiCAT",
+      "kind": "info",
+      "title": "瓜子|体育",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "feiqiu",
+      "api": "csp_HBSportAiCAT",
+      "kind": "info",
+      "title": "飞球|体育",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "xingya",
+      "api": "csp_HBmengyaCAT",
+      "kind": "info",
+      "title": "星芽|短剧",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "haokan",
+      "api": "csp_HBhaokanCAT",
+      "kind": "info",
+      "title": "好看|短剧",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "全网",
+      "kind": "info",
+      "title": "全网|短剧",
+      "message": "客户端现有路由：HttpSpiderProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "qimao",
+      "api": "csp_HBQimaoCAT",
+      "kind": "info",
+      "title": "七猫|短剧",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "weiguan",
+      "api": "csp_HBWeiguanCAT",
+      "kind": "info",
+      "title": "围观|短剧",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "manju",
+      "api": "csp_HBManJuCAT",
+      "kind": "info",
+      "title": "七猫漫|短剧",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "erge_baobao",
+      "api": "csp_HBErGeCAT",
+      "kind": "info",
+      "title": "宝宝|儿歌",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "erge_beiwa",
+      "api": "csp_HBErGeCAT",
+      "kind": "info",
+      "title": "贝贝|儿歌",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "erge_tutu",
+      "api": "csp_HBErGeCAT",
+      "kind": "info",
+      "title": "兔兔|儿歌",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "HB36DJ",
+      "api": "csp_HB36DJCAT",
+      "kind": "info",
+      "title": "摇滚|歌曲",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "dj111",
+      "api": "csp_HBDJ111CAT",
+      "kind": "info",
+      "title": "歌曲|歌曲",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "push_agent",
+      "api": "csp_PushCAT",
+      "kind": "info",
+      "title": "手机|推送",
+      "message": "仓库类名映射到 csp_Push；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "专用",
+      "api": "csp_HBxLei8CAT",
+      "kind": "info",
+      "title": "测试|测试",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    }
+  ],
+  "extensions": {
+    "schemaVersion": 1,
+    "sites": [
+      {
+        "key": "drpy_js_豆瓣",
+        "api": "csp_DoubanCAT",
+        "kind": "alias",
+        "aliasApi": "csp_Douban",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "5b17b1e796b3dd9f2ed6fe04763ede9757b2afd8839292414ca952420ed0266e"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "biliys",
+        "api": "csp_HBBiliYSCAT",
+        "kind": "alias",
+        "aliasApi": "csp_Bili",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "ac2b4b262c8a59431d4d2a397cd8537af5a2eb12cd9e78829e915c8d55b975b8"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "bili",
+        "api": "csp_BiliCAT",
+        "kind": "alias",
+        "aliasApi": "csp_Bili",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "91ad262465c6f6557f13d2f277969c12ecc2bd8598ccd69fe188475991551b53"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "网盘虎斑",
+        "api": "csp_MoggCAT",
+        "kind": "alias",
+        "aliasApi": "csp_Mogg",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "9630fae7a821cf2c76b4e3e672bae5b5572ea5527b3dda2e2e3f661ffe61afaf"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "傻样",
+        "api": "csp_MoggCAT",
+        "kind": "alias",
+        "aliasApi": "csp_Mogg",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "b1613cb3afabd07ae794fdce2f60895eb6febe85c396a2cd1322890b23aa15e0"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "玩偶哥哥",
+        "api": "csp_WoggCAT",
+        "kind": "alias",
+        "aliasApi": "csp_Wogg",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "9aa7168b885a02045fe87154818511938b53a1fc7802a6bcdbd91488c5687263"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "P123",
+        "api": "csp_MoggCAT",
+        "kind": "alias",
+        "aliasApi": "csp_Mogg",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "a8d592c5c6b44d0c41f08d530ff3bd96ebc4e5660bb22742e16ddbb7f4217261"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "蜡笔",
+        "api": "csp_MoggCAT",
+        "kind": "alias",
+        "aliasApi": "csp_Mogg",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "e46cdfcbb65573f276636cb74c7bb956ab62753f8bb51cbe6d974b59936be0a5"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "多多",
+        "api": "csp_MoggCAT",
+        "kind": "alias",
+        "aliasApi": "csp_Mogg",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "3a736f9c6cd5eccfbee34c9ff8430762d271e81f157c93aaf73049d0a7674af0"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "ou多",
+        "api": "csp_MoggCAT",
+        "kind": "alias",
+        "aliasApi": "csp_Mogg",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "ac45873fb52b754ff5df934156a0236ae499155bf437424e24b3d961cb593647"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "八零",
+        "api": "csp_MoggCAT",
+        "kind": "alias",
+        "aliasApi": "csp_Mogg",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "1bea1d42c6d98b82f8423aadfdd605ecb995097debc61ba639e03cbc06bf331c"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "二小",
+        "api": "csp_MoggCAT",
+        "kind": "alias",
+        "aliasApi": "csp_Mogg",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "fbe21f615f80218ff6519bdeb2a0f5efc16fb9e545a4c10b8e8305c67f745b9d"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "lanying",
+        "api": "csp_HBAppQiCAT",
+        "kind": "alias",
+        "aliasApi": "csp_AppQi",
+        "requires": [
+          "pack-extensions-v1",
+          "android-app-v1",
+          "rule-reuse-v1"
+        ],
+        "overrideUniversal": true,
+        "verification": "protocol",
+        "reuseIdentities": [
+          "53754de4dc4a2dffaa61ca5116aa5af4baeae37376e2f7ae53031763c35871b7"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "lanniao",
+        "api": "csp_HBAppQiCAT",
+        "kind": "alias",
+        "aliasApi": "csp_AppQi",
+        "requires": [
+          "pack-extensions-v1",
+          "android-app-v1",
+          "rule-reuse-v1"
+        ],
+        "overrideUniversal": true,
+        "verification": "protocol",
+        "reuseIdentities": [
+          "b3cee388c9a27d6000651637e33f2cf76ca2218add6f2e08e0de4ecb18dbdcff"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "灵虎",
+        "api": "csp_HBgetappCAT",
+        "kind": "alias",
+        "aliasApi": "csp_AppGet",
+        "requires": [
+          "pack-extensions-v1",
+          "android-app-v1",
+          "rule-reuse-v1"
+        ],
+        "overrideUniversal": true,
+        "verification": "protocol",
+        "reuseIdentities": [
+          "9455498aebcbef99a98e8c5a8963138d31f4e2f8e7991722cc46f0f0d5b0d7b8"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "王子",
+        "api": "csp_HBgetappCAT",
+        "kind": "alias",
+        "aliasApi": "csp_AppGet",
+        "requires": [
+          "pack-extensions-v1",
+          "android-app-v1",
+          "rule-reuse-v1"
+        ],
+        "overrideUniversal": true,
+        "verification": "protocol",
+        "reuseIdentities": [
+          "a8c95d75b6e0ad64fdfa7aff5459068239a355bb294cb8b5492cee5fa6f91901"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "茉莉Get",
+        "api": "csp_HBgetappCAT",
+        "kind": "alias",
+        "aliasApi": "csp_AppGet",
+        "requires": [
+          "pack-extensions-v1",
+          "android-app-v1",
+          "rule-reuse-v1"
+        ],
+        "overrideUniversal": true,
+        "verification": "protocol",
+        "reuseIdentities": [
+          "845b36944f106657db41fd2265e64229d0af4ca775641396f6537524d58ab0dd"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "changzhang",
+        "api": "csp_ChangZhangCAT",
+        "kind": "alias",
+        "aliasApi": "csp_Czsapp",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "d6540c92db4eb5cf76880cdee34688d17a29f194a8ff2b0f09d656c608daa19d"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "馆源",
+        "api": "csp_HB360CAT",
+        "kind": "alias",
+        "aliasApi": "csp_Kan360",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "c86c7d31a3822db20b9fa534da6c1fc56e70e23dbcbfe48dbc401bc3cf248d77"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "体育",
+        "api": "csp_KanqiuCAT",
+        "kind": "alias",
+        "aliasApi": "csp_Kanqiu",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "1021b32c28ca79ea47720ac9a3df04acd3ffcd3affb35eba1f10afceeab43d8f"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "磁力",
+        "api": "csp_Xb6vCAT",
+        "kind": "alias",
+        "aliasApi": "csp_Xb6v",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "07362ee4460219fe6c6dc9ee5f8988a56e7690875e17301e0c4e0e674c3dad17"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "push_agent",
+        "api": "csp_PushCAT",
+        "kind": "alias",
+        "aliasApi": "csp_Push",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "5197ec3da3d10a2023112162aac98a70192de79f65c016ec8c205436d5636c3c"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      }
+    ]
+  }
+}

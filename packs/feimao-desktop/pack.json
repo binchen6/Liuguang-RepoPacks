@@ -1,0 +1,347 @@
+{
+  "id": "feimao-desktop",
+  "name": "肥猫仓库适配包",
+  "version": "1.0.0",
+  "description": "按仓库独立导入；按仓库身份兼容备用网址，重复规则比较并复用。包含受限说明，不代表全站可播放。",
+  "restrictToRepository": true,
+  "matchHosts": [
+    "肥猫.net"
+  ],
+  "matchRepositoryUrls": [
+    "http://肥猫.net/"
+  ],
+  "repositoryFingerprints": [
+    "2d5ec7a23011c475b3a5068dd7ed06f292b73dfc7bacdc708d26b0728b936ae7"
+  ],
+  "repositorySignature": [
+    "alllive\tcsp_alllive",
+    "config\tcsp_config",
+    "csp_bili\tcsp_bili",
+    "csp_dm84\tcsp_dm84",
+    "csp_duopan\tcsp_duopan",
+    "csp_feimaouc\tcsp_duopan",
+    "csp_firstaid\tcsp_firstaid",
+    "csp_gz360\tcsp_gz360",
+    "csp_jpys\tcsp_jpys",
+    "csp_pansearch\tcsp_pansearch",
+    "csp_saohuo\tcsp_saohuo",
+    "csp_sp360\tcsp_sp360",
+    "csp_初中\tcsp_bili",
+    "csp_小学\tcsp_bili",
+    "csp_少儿\tcsp_bili",
+    "csp_高中\tcsp_bili",
+    "mtv\tcsp_bili",
+    "panmarket\tcsp_panmarket",
+    "push_agent\tcsp_push",
+    "一碗\tcsp_appdrama2",
+    "一起\tcsp_appyqk",
+    "儿童\tscript-or-http",
+    "光盘\tcsp_appqi",
+    "再来\tcsp_appdrama2",
+    "厂长\tcsp_czsapp",
+    "咕噜\tcsp_gulu",
+    "干饭\tcsp_appdrama2",
+    "方舟\tcsp_appget",
+    "潮流\tcsp_apprj",
+    "瓜子\tcsp_guazity",
+    "番薯\tcsp_appget",
+    "看球\tcsp_kanqiu",
+    "米搜\tcsp_misou",
+    "肥猫\tcsp_appqi",
+    "荐片\tcsp_jianpian",
+    "蔬菜\tcsp_appget",
+    "行动\tcsp_appdrama2",
+    "豆瓣\tcsp_douban",
+    "豆瓣预告\tcsp_ygp",
+    "酷狗\tcsp_kugou",
+    "韩圈\tcsp_hxq"
+  ],
+  "sites": [
+    {
+      "key": "豆瓣",
+      "api": "csp_Douban",
+      "kind": "info",
+      "title": "🐼┃QQ频道：肥猫宝贝┃",
+      "message": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "豆瓣预告",
+      "api": "csp_YGP",
+      "kind": "info",
+      "title": "🐼┃豆瓣┃预告",
+      "message": "客户端现有路由：YgpVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "config",
+      "api": "csp_Config",
+      "kind": "info",
+      "title": "🐼┃配置┃中心",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "PanMarket",
+      "api": "csp_PanMarket",
+      "kind": "info",
+      "title": "🐼┃网盘┃应用",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "alllive",
+      "api": "csp_Alllive",
+      "kind": "info",
+      "title": "🎮┃游戏┃直播",
+      "message": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "csp_FeiMaoUC",
+      "api": "csp_Duopan",
+      "kind": "info",
+      "title": "⚡┃闪电┃优汐",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "csp_Duopan",
+      "api": "csp_Duopan",
+      "kind": "info",
+      "title": "🖍︎┃蜡笔┃影视",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "潮流",
+      "api": "csp_AppRJ",
+      "kind": "info",
+      "title": "🏜┃潮流┃APP",
+      "message": "客户端现有路由：UniversalProtocolVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "肥猫",
+      "api": "csp_AppQi",
+      "kind": "info",
+      "title": "🐼┃肥猫┃APP",
+      "message": "客户端现有路由：AndroidAppVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "干饭",
+      "api": "csp_AppDrama2",
+      "kind": "info",
+      "title": "🍚┃干饭┃APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "光盘",
+      "api": "csp_AppQi",
+      "kind": "info",
+      "title": "📀┃光盘┃APP",
+      "message": "客户端现有路由：AndroidAppVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "行动",
+      "api": "csp_AppDrama2",
+      "kind": "info",
+      "title": "😌┃行动┃APP",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "再来",
+      "api": "csp_AppDrama2",
+      "kind": "info",
+      "title": "✌️┃再来┃APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "一碗",
+      "api": "csp_AppDrama2",
+      "kind": "info",
+      "title": "🥣┃一碗┃APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "韩圈",
+      "api": "csp_Hxq",
+      "kind": "info",
+      "title": "⭕┃韩圈 ┃APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "一起",
+      "api": "csp_AppYQK",
+      "kind": "info",
+      "title": "👀┃一起┃APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "咕噜",
+      "api": "csp_Gulu",
+      "kind": "info",
+      "title": "🕊┃︎咕噜┃APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "蔬菜",
+      "api": "csp_AppGet",
+      "kind": "info",
+      "title": "🫛┃蔬菜┃APP",
+      "message": "客户端现有路由：AndroidAppVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "csp_Jpys",
+      "api": "csp_Jpys",
+      "kind": "info",
+      "title": "🥇️┃金牌┃影视",
+      "message": "客户端现有路由：JpysVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "荐片",
+      "api": "csp_Jianpian",
+      "kind": "info",
+      "title": "🎬┃荐片┃影视",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "csp_SaoHuo",
+      "api": "csp_SaoHuo",
+      "kind": "info",
+      "title": "🔥┃火火┃影视",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "csp_Gz360",
+      "api": "csp_Gz360",
+      "kind": "info",
+      "title": "🍉┃瓜子┃影视",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "厂长",
+      "api": "csp_Czsapp",
+      "kind": "info",
+      "title": "🏭┃厂长┃影视",
+      "message": "客户端现有路由：ChangZhangVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "csp_SP360",
+      "api": "csp_SP360",
+      "kind": "info",
+      "title": "📺┃360┃官源",
+      "message": "客户端现有路由：UniversalProtocolVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "csp_Bili",
+      "api": "csp_Bili",
+      "kind": "info",
+      "title": "🅱┃️哔哩┃合集",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "csp_Dm84",
+      "api": "csp_Dm84",
+      "kind": "info",
+      "title": "🤣┃动漫┃巴士",
+      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    },
+    {
+      "key": "方舟",
+      "api": "csp_AppGet",
+      "kind": "info",
+      "title": "🐷┃方舟┃动漫",
+      "message": "客户端现有路由：AndroidAppVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "番薯",
+      "api": "csp_AppGet",
+      "kind": "info",
+      "title": "🍠┃番薯┃动漫",
+      "message": "客户端现有路由：AndroidAppVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "csp_FirstAid",
+      "api": "csp_FirstAid",
+      "kind": "info",
+      "title": "🚑┃急救┃教学",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "酷狗",
+      "api": "csp_Kugou",
+      "kind": "info",
+      "title": "🐾┃酷狗┃音乐",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "MTV",
+      "api": "csp_Bili",
+      "kind": "info",
+      "title": "🎧┃明星┃MV",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "看球",
+      "api": "csp_Kanqiu",
+      "kind": "info",
+      "title": "⚾┃看球┃直播",
+      "message": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "瓜子",
+      "api": "csp_GuaziTY",
+      "kind": "info",
+      "title": "🏀┃瓜子┃体育",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "米搜",
+      "api": "csp_MiSou",
+      "kind": "info",
+      "title": "🌖┃米搜┃网盘",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "csp_PanSearch",
+      "api": "csp_PanSearch",
+      "kind": "info",
+      "title": "🚃┃盘搜┃网盘",
+      "message": "客户端现有路由：PanSearchVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "儿童",
+      "kind": "info",
+      "title": "📚┃儿童┃启蒙",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "csp_少儿",
+      "api": "csp_Bili",
+      "kind": "info",
+      "title": "📚┃少儿┃教育",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "csp_小学",
+      "api": "csp_Bili",
+      "kind": "info",
+      "title": "📚┃小学┃课堂",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "csp_初中",
+      "api": "csp_Bili",
+      "kind": "info",
+      "title": "📚┃初中┃课堂",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "csp_高中",
+      "api": "csp_Bili",
+      "kind": "info",
+      "title": "📚┃高中┃课堂",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "push_agent",
+      "api": "csp_Push",
+      "kind": "info",
+      "title": "QQ频道：肥猫宝贝",
+      "message": "客户端现有路由：PushVodProvider；接口状态另见实测记录。"
+    }
+  ]
+}
