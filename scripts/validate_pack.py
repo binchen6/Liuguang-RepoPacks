@@ -248,6 +248,13 @@ def check_manifest(manifest_path: Path, report: Report) -> list[dict]:
         size_bytes = entry.get("sizeBytes")
         if size_bytes is not None and size_bytes <= 0:
             report.warn(f"{where}: sizeBytes 已填写但为 {size_bytes}，应与实际 ZIP 大小一致")
+    aliases = manifest.get("aliases", {})
+    if not isinstance(aliases, dict):
+        report.error(f"{manifest_path}: aliases 必须为对象")
+    else:
+        for old_id, target in aliases.items():
+            if not ID_PATTERN.fullmatch(old_id) or old_id.lower() in seen_ids or not isinstance(target, str) or target.lower() not in seen_ids:
+                report.error(f"{manifest_path}: aliases 必须从非活动旧 ID 指向唯一活动 ID")
     return entries
 
 

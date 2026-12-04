@@ -1,7 +1,7 @@
 {
   "id": "xiaosa-desktop",
   "name": "潇洒仓库适配包",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "按仓库独立导入；按仓库身份兼容备用网址，重复规则比较并复用。包含受限说明，不代表全站可播放。",
   "restrictToRepository": true,
   "matchHosts": [],

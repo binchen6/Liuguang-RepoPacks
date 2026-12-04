@@ -112,11 +112,12 @@ def main():
             target.write_bytes(data)
         archive = build_zip(folder, dist, args.version)
         entries.append({'id': pack_id, 'name': definition['name'], 'version': args.version, 'description': definition['description'],
-                        'repositoryFingerprints': [fingerprint], 'repositorySignature': signature, 'matchRepositoryUrls': [origin],
+                        'matchHosts': definition['matchHosts'], 'repositoryFingerprints': [fingerprint], 'repositorySignature': signature, 'matchRepositoryUrls': [origin],
                         'downloadUrl': f'https://github.com/binchen6/Liuguang-RepoPacks/releases/download/{args.release_tag}/{archive.name}',
                         'sha256': hashlib.sha256(archive.read_bytes()).hexdigest(), 'sizeBytes': archive.stat().st_size, 'siteCount': len(rules)})
-    manifest['packs'] = [entry for entry in manifest['packs'] if entry['id'] in ('y456y', 'fantaitang')] + entries
-    manifest['updatedAt'] = '2026-12-03T15:00:00Z'
+    manifest['packs'] = [entry for entry in manifest['packs'] if entry['id'] == 'fantaitang'] + entries
+    manifest['aliases'] = {'y456y': 'moyu-desktop'}
+    manifest['updatedAt'] = '2026-12-04T02:00:00Z'
     dump(repo / 'manifest.json', manifest)
     (repo / 'docs').mkdir(exist_ok=True)
     dump(repo / 'docs/reference-site-coverage.json', coverage)

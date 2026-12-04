@@ -66,3 +66,11 @@ $env:TV_REPO_REFERENCE_ROOT='C:\Users\binchen\Desktop\接口解密'
 最终构建：0 警告、0 错误。专项检查含四套真实本地包共 45 项通过，完整发布回归 453 项通过。四个发布 ZIP 的结构、字节数、SHA-256 与索引一致；旧客户端与新客户端分别导入四包，并检查 HBAppQi 的两条规则在旧版为 info、新版为 alias。测试记录分别在 artifacts/qa-repo-release-final、artifacts/qa-warehouse-final-full、artifacts/qa-warehouse-packs-legacy、artifacts/qa-warehouse-packs-current。
 
 四个仓库包已发布：https://github.com/binchen6/Liuguang-RepoPacks/releases/tag/reference-repositories-v1.0.0 。发布前已核对 GitHub 实际附件摘要、附件大小、本地 ZIP 与清单的一致性。
+
+## 2026-12-04 升级与目录修复
+
+活动索引合并旧 y456y 到 moyu-desktop，aliases 保留旧 ID 识别，历史附件继续可下载。四个仓库包更新到 1.0.1，活动索引共五项。
+
+在线安装记录清单来源，刷新后比较版本并可手动更新；本地导入不比较在线版本、不提供更新、不被自动安装覆盖。无来源的旧安装默认本地导入。升级后的规则立即重载，失败保留原包。
+
+客户端新增不加载 SO 的已识别 AES DEX 封装解析，完成长度、SHA-1、Adler32 检查。DEX 到 JVM 的中间输出使用 ZIP 文件系统以保留大小写不同的混淆类名。此能力不等于全部安卓 native 调用或远端接口均可用；摸鱼 FishGuard 仍需具体运行时实现，不能宣称四仓所有站点完美播放。
