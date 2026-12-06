@@ -391,9 +391,9 @@
     "key": "FishConfig",
     "name": "🍼┆设置┆中心",
     "api": "csp_FishConfig",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
@@ -463,117 +463,117 @@
     "key": "bl",
     "name": "🤪┆摆烂┆4K",
     "api": "csp_App88",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "jz",
     "name": "🍵┆煮雪┆4K",
     "api": "csp_App88",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "hy",
     "name": "🌼┆棠梨┆4K",
     "api": "csp_App88",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "KaiFan",
     "name": "🍚┆开饭┆4K",
     "api": "csp_KaiFan",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "XieHui",
     "name": "🫖┆歇会┆4K",
     "api": "csp_XieHui",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "shangtou",
     "name": "🫠┆上头┆4K",
     "api": "csp_ShangTou",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "FaDai",
     "name": "😶┆发呆┆4K",
     "api": "csp_FaDai",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "HuangYou",
     "name": "🚶┆晃悠┆4K",
     "api": "csp_HuangYou",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "SuiYuan",
     "name": "🍂┆随缘┆4K",
     "api": "csp_SuiYuan",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "TangPing",
     "name": "🛋️┆躺平┆4K",
     "api": "csp_TangPing",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "LaiChuang",
     "name": "🛏️┆赖床┆4K",
     "api": "csp_LaiChuang",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "bandeng",
     "name": "🪑┆板凳┆4K",
     "api": "csp_BanDeng",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "xiaozuo",
     "name": "🍃┆等风┆4K",
     "api": "csp_DengFeng",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
@@ -589,63 +589,63 @@
     "key": "夜猫",
     "name": "🦉┆夜猫┆4K",
     "api": "csp_App88",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "拼图",
     "name": "🧩┆拼图┆4K",
     "api": "csp_NiuLai",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "嗑剧",
     "name": "🍿┆嗑剧┆4K",
     "api": "csp_NiuLai",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "凝光",
     "name": "✨┆凝光┆4K",
     "api": "csp_NiuLai",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "素笺",
     "name": "📜┆素笺┆4K",
     "api": "csp_NiuLai",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "长泽",
     "name": "🏞️┆长泽┆4K",
     "api": "csp_App88",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "云岫",
     "name": "⛰️┆云岫┆4K",
     "api": "csp_NiuLai",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
@@ -679,90 +679,90 @@
     "key": "竹隐",
     "name": "🎋┆竹隐┆APP",
     "api": "csp_NiuLai",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "玉阶",
     "name": "🏛️┆玉阶┆APP",
     "api": "csp_NiuLai",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "香篆",
     "name": "🪔┆香篆┆APP",
     "api": "csp_NiuLai",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "兰芷",
     "name": "🌷┆兰芷┆APP",
     "api": "csp_AppUn",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "疏影",
     "name": "🌺┆疏影┆APP",
     "api": "csp_AppUn",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "枕霜",
     "name": "❄️┆枕霜┆APP",
     "api": "csp_AppUn",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "观澜",
     "name": "🌊┆观澜┆APP",
     "api": "csp_AppUn",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "孟葭",
     "name": "🌿┆孟葭┆APP",
     "api": "csp_AppUn",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "南枝",
     "name": "🌳┆南枝┆APP",
     "api": "csp_AppUn",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "沐辞",
     "name": "💧┆沐辞┆APP",
     "api": "csp_AppUn",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
@@ -994,36 +994,36 @@
     "key": "AppGhg_ghg",
     "name": "🪁┆纸鸢┆动漫",
     "api": "csp_AppGhg",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "dadun",
     "name": "😴┆打盹┆动漫",
     "api": "csp_DaDun",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "XingHui",
     "name": "🌠┆星绘┆动漫",
     "api": "csp_XingHui",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "FanShu",
     "name": "🍠┆番薯┆动漫",
     "api": "csp_FanShu",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
@@ -1039,18 +1039,18 @@
     "key": "Manbo",
     "name": "🕺┆曼波┆动漫",
     "api": "csp_AppGet",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
     "key": "Gugu",
     "name": "🐤┆咕咕┆动漫",
     "api": "csp_AppGet",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "摸鱼",
@@ -1300,9 +1300,9 @@
     "key": "Wallpaper",
     "name": "🖼️┆摸鱼┆壁纸库",
     "api": "csp_Wallpaper",
-    "status": "legacy-rule",
+    "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
   },
   {
     "repository": "潇洒",
@@ -3661,5 +3661,2102 @@
     "status": "restricted",
     "pack": "xiaohuban-desktop",
     "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "点我切源",
+    "name": "片单┃ <Fix瓜子>",
+    "api": "csp_DouDouGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "MDrive",
+    "name": "🗂我的云盘┃配置",
+    "api": "csp_MyDriveGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：MyDriveVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "玩偶",
+    "name": "👽玩偶哥哥┃4K弹幕",
+    "api": "csp_WoGGGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "YGP",
+    "name": "🚀荐影┃预告片",
+    "api": "csp_YGPGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：YgpVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "alllive",
+    "name": "🎮一直播┃直播",
+    "api": "csp_AllliveGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "MTV1",
+    "name": "🎙️易听┃音乐",
+    "api": "csp_MusicGuard",
+    "status": "restricted",
+    "pack": "fantaitang",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "爱刷",
+    "name": "♻️爱刷┃短视",
+    "api": "csp_SsspGuard",
+    "status": "restricted",
+    "pack": "fantaitang",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "seed",
+    "name": "💡聚剧┃四盘",
+    "api": "csp_SeedhubGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：SeedhubVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "粤迷",
+    "name": "🦊粤迷┃港剧",
+    "api": "csp_MaiDuiDuiGuard",
+    "status": "restricted",
+    "pack": "fantaitang",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "韩剧",
+    "name": "🐱韩迷┃外剧",
+    "api": "csp_HanquanGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：HanjuVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "光影",
+    "name": "🌞光影┃不卡",
+    "api": "csp_T4Guard",
+    "status": "restricted",
+    "pack": "fantaitang",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "厂长",
+    "name": "📔厂长┃不卡",
+    "api": "csp_NewCzGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：ChangZhangVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "立播",
+    "name": "🌟立播┃不卡",
+    "api": "csp_LibvioGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：LibvioVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "瓜子",
+    "name": "👀瓜子┃不卡",
+    "api": "csp_AppgzGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "比特",
+    "name": "🍄比特┃不卡",
+    "api": "csp_BttwooGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：HtmlVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "花生",
+    "name": "🥜花生┃不卡",
+    "api": "csp_HuashuGuard",
+    "status": "restricted",
+    "pack": "fantaitang",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "糯米",
+    "name": "🍓糯米┃秒播",
+    "api": "csp_NmyswvGuard",
+    "status": "restricted",
+    "pack": "fantaitang",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "文采",
+    "name": "💮文采┃秒播",
+    "api": "csp_JpysGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：JpysVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "奶酪",
+    "name": "🧀奶酪┃秒播",
+    "api": "csp_T4Guard",
+    "status": "restricted",
+    "pack": "fantaitang",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "剧迷",
+    "name": "🍊橘猫┃多线",
+    "api": "csp_JumiTvGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：GimyVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "热播",
+    "name": "📺热播┃多线",
+    "api": "csp_AppTTGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：ReboVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "风云",
+    "name": "☁️风云┃多线",
+    "api": "csp_FyGuard",
+    "status": "restricted",
+    "pack": "fantaitang",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "荐片",
+    "name": "🥝荐片┃多线",
+    "api": "csp_JPJGuard",
+    "status": "restricted",
+    "pack": "fantaitang",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "皮蛋",
+    "name": "🏝皮蛋┃多线",
+    "api": "csp_PianDiGuard",
+    "status": "restricted",
+    "pack": "fantaitang",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "AiDj",
+    "name": "❤️AI剧┃弹幕",
+    "api": "csp_AiDjGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：ShortDramaVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "新6V",
+    "name": "🧲新6V┃磁力",
+    "api": "csp_SixVGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：Xb6vVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "Dm84",
+    "name": "🚌巴士┃动漫",
+    "api": "csp_Dm84Guard",
+    "status": "restricted",
+    "pack": "fantaitang",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "看球",
+    "name": "⚽八八┃看球",
+    "api": "csp_KanqiuGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "多多",
+    "name": "🏀多多┃回放",
+    "api": "csp_DoubaoGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "吃瓜",
+    "name": "🏐吃瓜┃看球",
+    "api": "csp_LiveGzGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "MTV",
+    "name": "🎶明星┃MV",
+    "api": "csp_BiliGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "有声小说",
+    "name": "🎧有声┃小说",
+    "api": "csp_YueTingGuard",
+    "status": "restricted",
+    "pack": "fantaitang",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "Aid",
+    "name": "🚑急救┃教学",
+    "api": "csp_FirstAidGuard",
+    "status": "restricted",
+    "pack": "fantaitang",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "虎牙js",
+    "name": "🐯虎牙┃直播",
+    "api": "script-or-http",
+    "status": "script",
+    "pack": "fantaitang",
+    "reason": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "斗鱼js",
+    "name": "🐟斗鱼┃直播",
+    "api": "script-or-http",
+    "status": "script",
+    "pack": "fantaitang",
+    "reason": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "ZPan",
+    "name": "🎈盘搜┃四盘",
+    "api": "csp_S_zpsGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：PanSouVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "JPan",
+    "name": "🦋易搜┃四盘",
+    "api": "csp_S_zpsGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：PanSouVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "YpanSo",
+    "name": "🐌盘她┃夸父",
+    "api": "csp_YpanSoGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：PanSearchVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "BpanSo",
+    "name": "🐞盘他┃嘟嘟",
+    "api": "csp_BpanSoGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：PanTaVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "抠搜",
+    "name": "🌶️抠抠┃搜搜",
+    "api": "csp_KkSsGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：PanSearchVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "UC",
+    "name": "🌈优汐┃搜搜",
+    "api": "csp_UuSsGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：PanSearchVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "Bili",
+    "name": "🅱哔哔合集┃弹幕",
+    "api": "csp_BiliGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "Biliych",
+    "name": "🅱哔哔演唱会┃弹幕",
+    "api": "csp_BiliGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "dr_兔小贝",
+    "name": "📚儿童┃启蒙",
+    "api": "script-or-http",
+    "status": "script",
+    "pack": "fantaitang",
+    "reason": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "少儿教育",
+    "name": "📚少儿┃教育",
+    "api": "csp_BiliGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "小学课堂",
+    "name": "📚小学┃课堂",
+    "api": "csp_BiliGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "初中课堂",
+    "name": "📚初中┃课堂",
+    "api": "csp_BiliGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "高中教育",
+    "name": "📚高中┃课堂",
+    "api": "csp_BiliGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "push_agent",
+    "name": "🛴手机┃推送",
+    "api": "csp_PushGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：PushVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "饭太硬",
+    "key": "cc",
+    "name": "请勿信视频中任何广告",
+    "api": "csp_XPathGuard",
+    "status": "native",
+    "pack": "fantaitang",
+    "reason": "客户端现有路由：PushVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Douban",
+    "name": "🔥┃豆瓣┃推荐",
+    "api": "csp_DoubanAmns",
+    "status": "alias",
+    "pack": "aowu-desktop",
+    "reason": "仓库类名映射到 csp_Douban；保留当前仓库 ext 与会话，尚需逐站实播。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Y360",
+    "name": "更新日期:【侏罗纪】",
+    "api": "csp_Y360Amns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "MyConfig",
+    "name": "⚙️┃配置┃中心",
+    "api": "csp_AAConfigAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "MyAll",
+    "name": "📂️┃资源┃中心",
+    "api": "csp_MyAllAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Hgdh",
+    "name": "🔥┃短剧┃推荐",
+    "api": "csp_HgdhAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Xxxg",
+    "name": "🔥┃经典┃推荐",
+    "api": "csp_XxxgAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Xfdh",
+    "name": "🔥┃下饭┃推荐",
+    "api": "csp_XfdhAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "woWogg",
+    "name": "🌟┃玩偶┃4 K",
+    "api": "csp_WoggAmns",
+    "status": "alias",
+    "pack": "aowu-desktop",
+    "reason": "仓库类名映射到 csp_Wogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "moWobg",
+    "name": "🌟┃木偶┃4 K",
+    "api": "csp_WobgAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "AppPtbJuzhi",
+    "name": "🍿┃橘汁┃4 K",
+    "api": "csp_AppPtbAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "AppPtbXpguo",
+    "name": "🍿┃雪梨┃4 K",
+    "api": "csp_AppPtbAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "AppV7Dsx",
+    "name": "📦┃师兄┃APP",
+    "api": "csp_AppV7Amns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "AppV7Fz",
+    "name": "📦┃浮舟┃APP",
+    "api": "csp_AppV7Amns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "AppV7Xy",
+    "name": "📦┃星野┃APP",
+    "api": "csp_AppV7Amns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "AppV7Zjdr",
+    "name": "📦┃织锦┃APP",
+    "api": "csp_AppV7Amns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "AppV7Xyz",
+    "name": "📦┃玄珠┃APP",
+    "api": "csp_AppV7Amns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "AppV7Xnm",
+    "name": "📦┃衔梦┃APP",
+    "api": "csp_AppV7Amns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "AppV7Mtq",
+    "name": "📦┃鸣泉┃APP",
+    "api": "csp_AppV7Amns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "AppV7Llq",
+    "name": "📦┃琳琅┃APP",
+    "api": "csp_AppV7Amns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "AppV7Xsz",
+    "name": "📦┃衔石┃APP",
+    "api": "csp_AppV7Amns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "AppV7Xhr",
+    "name": "📦┃星海┃APP",
+    "api": "csp_AppV7Amns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "PanHj",
+    "name": "💎┃花卷┃4 K",
+    "api": "csp_PanHjAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "ddWobg",
+    "name": "💎┃多多┃4 K",
+    "api": "csp_WobgAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "hbWobg",
+    "name": "💎┃虎斑┃4 K",
+    "api": "csp_WobgAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "lbWobg",
+    "name": "💎┃蜡笔┃4 K",
+    "api": "csp_WobgAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "sdWobg",
+    "name": "💎️┃闪电┃4 K",
+    "api": "csp_WobgAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "SeedHub",
+    "name": "💎┃Sed┃4 K",
+    "api": "csp_SeedHubAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Gying",
+    "name": "💎┃观影┃4 K",
+    "api": "csp_GyingAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Qiwei",
+    "name": "💎┃七味┃4 K",
+    "api": "csp_QiweiAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Zhinan",
+    "name": "💎┃原盘┃4 K",
+    "api": "csp_ZhinanAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "SheQuyd",
+    "name": "💎┃逸动┃4 K",
+    "api": "csp_SheQuydAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "SheQu123",
+    "name": "💎┃123┃4 K",
+    "api": "csp_SheQu123Amns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "SheQuwon",
+    "name": "💎┃蜗牛┃4 K",
+    "api": "csp_SheQuwonAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Hxq",
+    "name": "🚀┃韩剧┃秒播",
+    "api": "csp_HxqAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Guazi",
+    "name": "🚀┃瓜子┃秒播",
+    "api": "csp_GuaziAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "JinPai",
+    "name": "🚀┃金牌┃秒播",
+    "api": "csp_JinPaiAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "NewGrV2",
+    "name": "🚀┃冬天┃秒播",
+    "api": "csp_NewGrV2Amns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "DMlmm",
+    "name": "🐱┃嗷嗚┃动漫",
+    "api": "csp_DMlmmAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "DMxifan",
+    "name": "🐱┃新帆┃动漫",
+    "api": "csp_DMxifanAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "DMox",
+    "name": "🐱┃牛来┃动漫",
+    "api": "csp_DMoxAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "DMbus",
+    "name": "🐱┃贝斯┃动漫",
+    "api": "csp_DMbusAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "DMxigua",
+    "name": "🐱┃冬瓜┃动漫",
+    "api": "csp_DMxiguaAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "DMmodu",
+    "name": "🐱┃魔都┃动漫",
+    "api": "csp_DMmoduAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Czzy",
+    "name": "🛸┃厂长┃蓝光",
+    "api": "csp_CzzyAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Libvio",
+    "name": "🛸┃LBV┃蓝光",
+    "api": "csp_LibvioAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "DjHggg",
+    "name": "📽️┃嗷嗚┃短剧",
+    "api": "csp_HgggAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "HHkk",
+    "name": "📽️┃豪堪┃短剧",
+    "api": "csp_HHkkAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Hema",
+    "name": "📽️┃盒马┃短剧",
+    "api": "csp_HemaAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Bddj",
+    "name": "📽️┃拜拜┃短剧",
+    "api": "csp_BddjAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Wgdj",
+    "name": "📽️┃围观┃短剧",
+    "api": "csp_WgdjAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Qmdj",
+    "name": "📽️┃喵喵┃短剧",
+    "api": "csp_QmdjAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Xydj",
+    "name": "📽️┃星星┃短剧",
+    "api": "csp_XydjAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Rbys",
+    "name": "🔆┃热播┃快速",
+    "api": "csp_RbysAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Dubk",
+    "name": "🔆┃杜北┃快速",
+    "api": "csp_DubkAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "JPian",
+    "name": "🔆┃荐片┃快速",
+    "api": "csp_JPianAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "AiBot",
+    "name": "🔆┃爱看┃采集",
+    "api": "csp_AiBotAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "AiGua",
+    "name": "🌍┃爱瓜┃墙外",
+    "api": "csp_AiGuaAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Ysp",
+    "name": "🌍┃U视┃墙外",
+    "api": "csp_YspAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Olyy",
+    "name": "🌍┃欧乐┃墙外",
+    "api": "csp_OlyyAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Aiyf",
+    "name": "🌍┃壹帆┃墙外",
+    "api": "csp_AiyfAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Bilive",
+    "name": "📡┃哔哩┃Live",
+    "api": "csp_BiliveAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "HuyaLive",
+    "name": "📡┃虎牙┃Live",
+    "api": "csp_HuyaLiveAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "GuaziLive",
+    "name": "🏆┃瓜子┃体育",
+    "api": "csp_GuaziLiveAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "FeiqLive",
+    "name": "🏆┃飞球┃体育",
+    "api": "csp_FeiqLiveAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "BbkqLive",
+    "name": "🏆┃叭叭┃体育",
+    "api": "csp_BbkqLiveAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "KafLive",
+    "name": "🏆┃咖啡┃体育",
+    "api": "csp_KafLiveAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "BiliHeji",
+    "name": "🎉┃合集┃哔哩",
+    "api": "csp_BiliAmns",
+    "status": "alias",
+    "pack": "aowu-desktop",
+    "reason": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "BiliGequ",
+    "name": "🎉┃歌曲┃哔哩",
+    "api": "csp_BiliAmns",
+    "status": "alias",
+    "pack": "aowu-desktop",
+    "reason": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "BiliXiqu",
+    "name": "🎉┃戏曲┃哔哩",
+    "api": "csp_BiliAmns",
+    "status": "alias",
+    "pack": "aowu-desktop",
+    "reason": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "BiliSer",
+    "name": "📚┃少儿┃教育",
+    "api": "csp_BiliAmns",
+    "status": "alias",
+    "pack": "aowu-desktop",
+    "reason": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "BiliXxue",
+    "name": "📚┃小学┃教育",
+    "api": "csp_BiliAmns",
+    "status": "alias",
+    "pack": "aowu-desktop",
+    "reason": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "BiliCzong",
+    "name": "📚┃初中┃教育",
+    "api": "csp_BiliAmns",
+    "status": "alias",
+    "pack": "aowu-desktop",
+    "reason": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "BiliGzong",
+    "name": "📚┃高中┃教育",
+    "api": "csp_BiliAmns",
+    "status": "alias",
+    "pack": "aowu-desktop",
+    "reason": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "TSaowu",
+    "name": "📖┃嗷嗚┃听书",
+    "api": "csp_TSaowuAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "TSty",
+    "name": "📖┃富强┃听书",
+    "api": "csp_TStyAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "TStzg",
+    "name": "📖┃文明┃听书",
+    "api": "csp_TStzgAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Czyy",
+    "name": "🎸┃橙子┃音乐",
+    "api": "csp_CzyyAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "KuGou",
+    "name": "🎸┃酷狗┃音乐",
+    "api": "csp_KuGouAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Kuwo",
+    "name": "🎸┃酷听┃音乐",
+    "api": "csp_KuwoAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "QTfm",
+    "name": "🎸┃蜻蜓┃电台",
+    "api": "csp_QTfmAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "Store",
+    "name": "🏪┃应用┃商店",
+    "api": "csp_StoreAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "WPbzm",
+    "name": "🏪┃壁纸┃商店",
+    "api": "csp_WPbzmAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "PSfish",
+    "name": "🔍┃飞鱼┃盘搜",
+    "api": "csp_PSfishAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "PSdju",
+    "name": "🔍┃觅寻┃盘搜",
+    "api": "csp_PSdjuAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "嗷呜",
+    "key": "push_agent",
+    "name": "🛴┃推送┃播放",
+    "api": "csp_PushAmns",
+    "status": "restricted",
+    "pack": "aowu-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "Douban",
+    "name": "🐮【免费分享】🐮",
+    "api": "csp_NewDouBanGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "Doubanaaaa",
+    "name": "🐮【更新日期:20261203-1】🐮",
+    "api": "csp_NewDouBanGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "Wexconfig",
+    "name": "🐮配置┃中心🐮",
+    "api": "csp_PanConfigGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "MyPan",
+    "name": "🐮我的┃网盘🐮",
+    "api": "csp_MyPanGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "花卷",
+    "name": "💓花卷┃4K💓‍",
+    "api": "csp_AiNewHuaJuanGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "玩偶",
+    "name": "💓‍玩偶┃4K💓‍",
+    "api": "csp_AiNewWoggGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AiNewGuanYing",
+    "name": "💓‍观影┃4K💓‍",
+    "api": "csp_AiNewGuanYingGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AiQwMkv",
+    "name": "💓‍七味┃4K💓‍",
+    "api": "csp_AiQwMkvGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AiNewPianKu",
+    "name": "💓盘库┃4K💓",
+    "api": "csp_AiNewPianKuGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AiNewHuBan",
+    "name": "💓虎斑┃4K💓",
+    "api": "csp_AiNewHuBanGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AiNewMuOu",
+    "name": "💓木偶┃4K💓",
+    "api": "csp_AiNewMuOuGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AiNewDuoDuo",
+    "name": "💓多多┃4K💓",
+    "api": "csp_AiNewDuoDuoGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AiNewKuaiYing",
+    "name": "💓快影┃4K💓",
+    "api": "csp_AiNewKuaiYingGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AiNewLaBi",
+    "name": "💓蜡笔┃4K💓",
+    "api": "csp_AiNewLaBiGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AiNewJuTou",
+    "name": "💓剧透┃4K💓",
+    "api": "csp_AiNewJuTouGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AiNewLibvio",
+    "name": "💓立播┃4K💓",
+    "api": "csp_AiNewLibvioGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "原盘",
+    "name": "💓‍原盘┃4K💓‍",
+    "api": "csp_AiNewZhiNan4KGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "蜗牛",
+    "name": "💓‍蜗牛┃4K💓‍",
+    "api": "csp_AiNewWoNiu4KGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AiPan1Me",
+    "name": "💓盘迷┃4K💓",
+    "api": "csp_AiPan1MeGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AiNewYiDong4K",
+    "name": "💓逸动┃4K💓",
+    "api": "csp_AiNewYiDong4KGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "WexHanXiaoQuan",
+    "name": "💥韩剧┃秒播💥",
+    "api": "csp_WexAiHanXiaoQuanGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "WexAiGuaZi",
+    "name": "💥瓜子┃秒播💥",
+    "api": "csp_WexAiGuaZiGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "WexAiGuLu",
+    "name": "💥咕噜┃秒播💥",
+    "api": "csp_WexAiGuLuGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "WexAiDuBoKu",
+    "name": "💥独播┃秒播💥",
+    "api": "csp_WexAiDuBoKuGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "WexAiYueYue",
+    "name": "💥闪电┃秒播💥",
+    "api": "csp_WexAiYueYueGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "WexAiWenCai",
+    "name": "💥文才┃秒播💥",
+    "api": "csp_WexAiWenCaiGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "WexFengYe4K",
+    "name": "💥小枫┃秒播💥",
+    "api": "csp_WexFengYe4KGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "賤賤",
+    "name": "💥贱片┃秒播💥",
+    "api": "csp_WexAiJianPianGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "WexAiPingGuo",
+    "name": "💥苹果┃秒播💥",
+    "api": "csp_WexAiPingGuoGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "WexAiJuZhi",
+    "name": "💥橘汁┃秒播💥",
+    "api": "csp_WexAiJuZhiGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "下饭",
+    "name": "💥下饭┃秒播💥",
+    "api": "csp_WexAiJuXiaFanGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AppV7 | 大师兄",
+    "name": "💥师兄┃秒播💥",
+    "api": "csp_WexAppV7Guard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AppV7 | 粉猪追剧",
+    "name": "💥粉猪┃秒播💥",
+    "api": "csp_WexAppV7Guard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AppV7 | 追剧达人",
+    "name": "💥追剧┃秒播💥",
+    "api": "csp_WexAppV7Guard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AppV7 | 小柚子",
+    "name": "💥柚子┃秒播💥",
+    "api": "csp_WexAppV7Guard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AppV7 | 蒙太奇",
+    "name": "💥太奇┃秒播💥",
+    "api": "csp_WexAppV7Guard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AppV7 | 小黄人",
+    "name": "💥黄人┃秒播💥",
+    "api": "csp_WexAppV7Guard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "WexAiYiYs",
+    "name": "💥伊影┃秒播💥",
+    "api": "csp_WexAiYiYsGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "WexAiReBo",
+    "name": "💥热播┃秒播💥",
+    "api": "csp_WexAiReBoGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "WexAiBoBo",
+    "name": "🎇伯伯┃秒播🎇",
+    "api": "csp_WexAiBoBoGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "WexAiIkanBot",
+    "name": "🎇爱看┃采集🎇",
+    "api": "csp_WexAiIkanBotGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "LiveAiHuYa",
+    "name": "🐯‍虎牙┃直播🐯‍",
+    "api": "csp_LiveAiHuYaGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "LiveAiDouYu",
+    "name": "🐳斗鱼┃直播🐳",
+    "api": "csp_LiveAiDouYuGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "LiveAiBiLi",
+    "name": "🅱️哔哩┃直播🅱️",
+    "api": "csp_LiveAiBiLiGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "ManJuAiHongGuo",
+    "name": "🍉漫短┃小红🍉",
+    "api": "csp_ManJuAiHongGuoGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "ManJuAiHuoLong",
+    "name": "🍉漫剧┃小龙🍉",
+    "api": "csp_ManJuAiHuoLongGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "ManJuAiQiMao",
+    "name": "🍉漫剧┃小猫🍉",
+    "api": "csp_ManJuAiQiMaoGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "ManJuAiXiFan",
+    "name": "🍉漫短┃小喜🍉",
+    "api": "csp_ManJuAiXiFanGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "ManJuAiHeMa",
+    "name": "🍉漫短┃小马🍉",
+    "api": "csp_ManJuAiHeMaGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "DuanJuAiHaoKan",
+    "name": "🍉短剧┃好看🍉",
+    "api": "csp_DuanJuAiHaoKanGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "DuanJuAiQiMiao",
+    "name": "🍉短剧┃小猫🍉",
+    "api": "csp_DuanJuAiQiMiaoGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "DuanJuAiXingYa",
+    "name": "🍉短剧┃星星🍉",
+    "api": "csp_DuanJuAiXingYaGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "DuanJuAiWeiGuan",
+    "name": "🍉短剧┃小薇🍉",
+    "api": "csp_DuanJuAiWeiGuanGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AnimeAiGongHeGuo",
+    "name": "🤡共和┃动漫🤡",
+    "api": "csp_AnimeAiGongHeGuoGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AnimeXiFan",
+    "name": "🤡稀饭┃动漫🤡",
+    "api": "csp_AnimeXiFanGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AnimeCiYuanCheng",
+    "name": "🤡次元┃动漫🤡",
+    "api": "csp_AnimeCiYuanChengGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AnimeAiMoDu",
+    "name": "🤡魔都┃动漫🤡",
+    "api": "csp_AnimeAiMoDuGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "BookHongGuo",
+    "name": "🎃‍小红┃听书🎃",
+    "api": "csp_BookHongGuoGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "BookHeMa",
+    "name": "🎃‍小马┃听书🎃",
+    "api": "csp_BookHeMaGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "BookAiYueTing",
+    "name": "🎃‍悦庭┃听书🎃",
+    "api": "csp_BookAiYueTingGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "BookAi23TingShu",
+    "name": "🎃‍爱上┃听书🎃",
+    "api": "csp_BookAi23TingShuGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "ChildrenAiBaoBao",
+    "name": "👼宝宝┃儿歌👼",
+    "api": "csp_ChildrenAiBaoBaoGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "ChildrenAiBeiWa",
+    "name": "👼贝贝┃儿歌👼",
+    "api": "csp_ChildrenAiBeiWaGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "ChildrenAiTuTu",
+    "name": "👼兔兔┃儿歌👼",
+    "api": "csp_ChildrenAiTuTuGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "MusicAiTangDou",
+    "name": "💃跳舞┃教学💃",
+    "api": "csp_MusicAiTangDouGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "MusicAiLiYuan",
+    "name": "🎎戏曲┃秒播🎎",
+    "api": "csp_MusicAiLiYuanGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "MusicAiQingTing",
+    "name": "🎼蜻蜓┃电台🎼",
+    "api": "csp_MusicAiQingTingGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "MusicAiIKtv",
+    "name": "🎼KTV┃音乐🎼",
+    "api": "csp_MusicAiIKtvGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "MusicAiKuWoa",
+    "name": "🎼小酷┃音乐🎼",
+    "api": "csp_MusicAiKuWoaGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "MusicAi163",
+    "name": "🎼易听┃音乐🎼",
+    "api": "csp_MusicAi163Guard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "MusicAiKuWo",
+    "name": "🎼酷听┃音乐🎼",
+    "api": "csp_MusicAiKuWoGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "MusicAiLunHui",
+    "name": "🎼轮回┃舞曲🎼",
+    "api": "csp_MusicAiLunHuiGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "SportAiFeiQiu",
+    "name": "🌐飞球┃体育🌐",
+    "api": "csp_SportAiFeiQiuGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "SportAiGuaZi",
+    "name": "🌐瓜子┃体育🌐",
+    "api": "csp_SportAiGuaZiGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "SportAiKanQiuTong",
+    "name": "🌐球通┃体育🌐",
+    "api": "csp_SportAiKanQiuTongGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "SportAiKanqiu",
+    "name": "🌐八八┃体育🌐",
+    "api": "csp_SportAiKanqiuGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "SportAiKaFei",
+    "name": "🌐咖啡┃体育🌐",
+    "api": "csp_SportAiKaFeiGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "SportAiWwe",
+    "name": "🌐WWE┃体育🌐",
+    "api": "csp_SportAiWweGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "FakeAi115Share",
+    "name": "💓115┃分享💓‍",
+    "api": "csp_FakeAi115ShareGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "Emby",
+    "name": "💓Emby┃4K💓",
+    "api": "csp_EmbyGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "Emby001",
+    "name": "💓Emby001┃4K💓",
+    "api": "csp_EmbyDiyGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "AList",
+    "name": "👁️Alist┃DIY👁️",
+    "api": "csp_AListGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "webdav",
+    "name": "👁️WebDav┃DIY👁️",
+    "api": "csp_WebDAVGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "DiyVod",
+    "name": "👁Vod┃DIY👁️",
+    "api": "csp_DiyVodGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "biliys",
+    "name": "🅱哔哩┃影视🅱",
+    "api": "csp_BiliYsGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "bilibili",
+    "name": " 🅱‍哔哩┃合集🅱‍",
+    "api": "csp_BiliGuard",
+    "status": "native",
+    "pack": "wangerxiao-desktop",
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "王二小",
+    "key": "bilixiqu",
+    "name": " 🅱‍哔哩┃戏曲🅱‍",
+    "api": "csp_BiliGuard",
+    "status": "native",
+    "pack": "wangerxiao-desktop",
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "王二小",
+    "key": "biliych",
+    "name": " 🅱‍哔哩┃歌曲🅱‍",
+    "api": "csp_BiliGuard",
+    "status": "native",
+    "pack": "wangerxiao-desktop",
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "王二小",
+    "key": "少儿教育",
+    "name": "📚少儿┃教育📚",
+    "api": "csp_BiliGuard",
+    "status": "native",
+    "pack": "wangerxiao-desktop",
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "王二小",
+    "key": "小学课堂",
+    "name": "📚小学┃课堂📚",
+    "api": "csp_BiliGuard",
+    "status": "native",
+    "pack": "wangerxiao-desktop",
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "王二小",
+    "key": "初中课堂",
+    "name": "📚初中┃课堂📚",
+    "api": "csp_BiliGuard",
+    "status": "native",
+    "pack": "wangerxiao-desktop",
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "王二小",
+    "key": "高中教育",
+    "name": "📚高中┃课堂📚",
+    "api": "csp_BiliGuard",
+    "status": "native",
+    "pack": "wangerxiao-desktop",
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+  },
+  {
+    "repository": "王二小",
+    "key": "SoAiHaiYin",
+    "name": "🎠盘搜┃综合🎠",
+    "api": "csp_SoAiHaiYinGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "SoAiPanSoo",
+    "name": "🎠九七┃综合🎠",
+    "api": "csp_SoAiPanSooGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "SoAiAiPanSo",
+    "name": "🎠爱盘┃综合🎠",
+    "api": "csp_SoAiAiPanSoGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "SoKaKa",
+    "name": "🎠卡卡┃综合🎠",
+    "api": "csp_SoKaKaGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "SoAiQuanPanGuard",
+    "name": "🎠全盘┃综合🎠",
+    "api": "csp_SoAiQuanPanGuard",
+    "status": "restricted",
+    "pack": "wangerxiao-desktop",
+    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+  },
+  {
+    "repository": "王二小",
+    "key": "push_agent",
+    "name": "推送",
+    "api": "csp_PushGuard",
+    "status": "native",
+    "pack": "wangerxiao-desktop",
+    "reason": "客户端现有路由：PushVodProvider；接口状态另见实测记录。"
   }
 ]

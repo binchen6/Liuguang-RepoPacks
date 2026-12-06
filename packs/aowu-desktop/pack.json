@@ -1,0 +1,885 @@
+{
+  "id": "aowu-desktop",
+  "name": "嗷呜仓库适配包",
+  "version": "1.0.2",
+  "description": "按仓库独立导入；按仓库身份兼容备用网址，重复规则比较并复用。包含受限说明，不代表全站可播放。",
+  "restrictToRepository": true,
+  "matchHosts": [
+    "itv666.cc"
+  ],
+  "matchRepositoryUrls": [
+    "http://itv666.cc/aowu/config.webp"
+  ],
+  "repositoryFingerprints": [
+    "686ced2388197de97e50d3c12168a9c6775d44453ab1cb396c0d4296e012022c"
+  ],
+  "repositorySignature": [
+    "aibot\tcsp_aibotamns",
+    "aigua\tcsp_aiguaamns",
+    "aiyf\tcsp_aiyfamns",
+    "appptbjuzhi\tcsp_appptbamns",
+    "appptbxpguo\tcsp_appptbamns",
+    "appv7dsx\tcsp_appv7amns",
+    "appv7fz\tcsp_appv7amns",
+    "appv7llq\tcsp_appv7amns",
+    "appv7mtq\tcsp_appv7amns",
+    "appv7xhr\tcsp_appv7amns",
+    "appv7xnm\tcsp_appv7amns",
+    "appv7xsz\tcsp_appv7amns",
+    "appv7xy\tcsp_appv7amns",
+    "appv7xyz\tcsp_appv7amns",
+    "appv7zjdr\tcsp_appv7amns",
+    "bbkqlive\tcsp_bbkqliveamns",
+    "bddj\tcsp_bddjamns",
+    "biliczong\tcsp_biliamns",
+    "biligequ\tcsp_biliamns",
+    "biligzong\tcsp_biliamns",
+    "biliheji\tcsp_biliamns",
+    "biliser\tcsp_biliamns",
+    "bilive\tcsp_biliveamns",
+    "bilixiqu\tcsp_biliamns",
+    "bilixxue\tcsp_biliamns",
+    "czyy\tcsp_czyyamns",
+    "czzy\tcsp_czzyamns",
+    "ddwobg\tcsp_wobgamns",
+    "djhggg\tcsp_hgggamns",
+    "dmbus\tcsp_dmbusamns",
+    "dmlmm\tcsp_dmlmmamns",
+    "dmmodu\tcsp_dmmoduamns",
+    "dmox\tcsp_dmoxamns",
+    "dmxifan\tcsp_dmxifanamns",
+    "dmxigua\tcsp_dmxiguaamns",
+    "douban\tcsp_doubanamns",
+    "dubk\tcsp_dubkamns",
+    "feiqlive\tcsp_feiqliveamns",
+    "guazi\tcsp_guaziamns",
+    "guazilive\tcsp_guaziliveamns",
+    "gying\tcsp_gyingamns",
+    "hbwobg\tcsp_wobgamns",
+    "hema\tcsp_hemaamns",
+    "hgdh\tcsp_hgdhamns",
+    "hhkk\tcsp_hhkkamns",
+    "huyalive\tcsp_huyaliveamns",
+    "hxq\tcsp_hxqamns",
+    "jinpai\tcsp_jinpaiamns",
+    "jpian\tcsp_jpianamns",
+    "kaflive\tcsp_kafliveamns",
+    "kugou\tcsp_kugouamns",
+    "kuwo\tcsp_kuwoamns",
+    "lbwobg\tcsp_wobgamns",
+    "libvio\tcsp_libvioamns",
+    "mowobg\tcsp_wobgamns",
+    "myall\tcsp_myallamns",
+    "myconfig\tcsp_aaconfigamns",
+    "newgrv2\tcsp_newgrv2amns",
+    "olyy\tcsp_olyyamns",
+    "panhj\tcsp_panhjamns",
+    "psdju\tcsp_psdjuamns",
+    "psfish\tcsp_psfishamns",
+    "push_agent\tcsp_pushamns",
+    "qiwei\tcsp_qiweiamns",
+    "qmdj\tcsp_qmdjamns",
+    "qtfm\tcsp_qtfmamns",
+    "rbys\tcsp_rbysamns",
+    "sdwobg\tcsp_wobgamns",
+    "seedhub\tcsp_seedhubamns",
+    "shequ123\tcsp_shequ123amns",
+    "shequwon\tcsp_shequwonamns",
+    "shequyd\tcsp_shequydamns",
+    "store\tcsp_storeamns",
+    "tsaowu\tcsp_tsaowuamns",
+    "tsty\tcsp_tstyamns",
+    "tstzg\tcsp_tstzgamns",
+    "wgdj\tcsp_wgdjamns",
+    "wowogg\tcsp_woggamns",
+    "wpbzm\tcsp_wpbzmamns",
+    "xfdh\tcsp_xfdhamns",
+    "xxxg\tcsp_xxxgamns",
+    "xydj\tcsp_xydjamns",
+    "y360\tcsp_y360amns",
+    "ysp\tcsp_yspamns",
+    "zhinan\tcsp_zhinanamns"
+  ],
+  "sites": [
+    {
+      "key": "Douban",
+      "api": "csp_DoubanAmns",
+      "kind": "info",
+      "title": "🔥┃豆瓣┃推荐",
+      "message": "仓库类名映射到 csp_Douban；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "Y360",
+      "api": "csp_Y360Amns",
+      "kind": "info",
+      "title": "更新日期:【侏罗纪】",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "MyConfig",
+      "api": "csp_AAConfigAmns",
+      "kind": "info",
+      "title": "⚙️┃配置┃中心",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "MyAll",
+      "api": "csp_MyAllAmns",
+      "kind": "info",
+      "title": "📂️┃资源┃中心",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Hgdh",
+      "api": "csp_HgdhAmns",
+      "kind": "info",
+      "title": "🔥┃短剧┃推荐",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Xxxg",
+      "api": "csp_XxxgAmns",
+      "kind": "info",
+      "title": "🔥┃经典┃推荐",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Xfdh",
+      "api": "csp_XfdhAmns",
+      "kind": "info",
+      "title": "🔥┃下饭┃推荐",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "woWogg",
+      "api": "csp_WoggAmns",
+      "kind": "info",
+      "title": "🌟┃玩偶┃4 K",
+      "message": "仓库类名映射到 csp_Wogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "moWobg",
+      "api": "csp_WobgAmns",
+      "kind": "info",
+      "title": "🌟┃木偶┃4 K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppPtbJuzhi",
+      "api": "csp_AppPtbAmns",
+      "kind": "info",
+      "title": "🍿┃橘汁┃4 K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppPtbXpguo",
+      "api": "csp_AppPtbAmns",
+      "kind": "info",
+      "title": "🍿┃雪梨┃4 K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppV7Dsx",
+      "api": "csp_AppV7Amns",
+      "kind": "info",
+      "title": "📦┃师兄┃APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppV7Fz",
+      "api": "csp_AppV7Amns",
+      "kind": "info",
+      "title": "📦┃浮舟┃APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppV7Xy",
+      "api": "csp_AppV7Amns",
+      "kind": "info",
+      "title": "📦┃星野┃APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppV7Zjdr",
+      "api": "csp_AppV7Amns",
+      "kind": "info",
+      "title": "📦┃织锦┃APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppV7Xyz",
+      "api": "csp_AppV7Amns",
+      "kind": "info",
+      "title": "📦┃玄珠┃APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppV7Xnm",
+      "api": "csp_AppV7Amns",
+      "kind": "info",
+      "title": "📦┃衔梦┃APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppV7Mtq",
+      "api": "csp_AppV7Amns",
+      "kind": "info",
+      "title": "📦┃鸣泉┃APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppV7Llq",
+      "api": "csp_AppV7Amns",
+      "kind": "info",
+      "title": "📦┃琳琅┃APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppV7Xsz",
+      "api": "csp_AppV7Amns",
+      "kind": "info",
+      "title": "📦┃衔石┃APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppV7Xhr",
+      "api": "csp_AppV7Amns",
+      "kind": "info",
+      "title": "📦┃星海┃APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "PanHj",
+      "api": "csp_PanHjAmns",
+      "kind": "info",
+      "title": "💎┃花卷┃4 K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "ddWobg",
+      "api": "csp_WobgAmns",
+      "kind": "info",
+      "title": "💎┃多多┃4 K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "hbWobg",
+      "api": "csp_WobgAmns",
+      "kind": "info",
+      "title": "💎┃虎斑┃4 K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "lbWobg",
+      "api": "csp_WobgAmns",
+      "kind": "info",
+      "title": "💎┃蜡笔┃4 K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "sdWobg",
+      "api": "csp_WobgAmns",
+      "kind": "info",
+      "title": "💎️┃闪电┃4 K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "SeedHub",
+      "api": "csp_SeedHubAmns",
+      "kind": "info",
+      "title": "💎┃Sed┃4 K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Gying",
+      "api": "csp_GyingAmns",
+      "kind": "info",
+      "title": "💎┃观影┃4 K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Qiwei",
+      "api": "csp_QiweiAmns",
+      "kind": "info",
+      "title": "💎┃七味┃4 K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Zhinan",
+      "api": "csp_ZhinanAmns",
+      "kind": "info",
+      "title": "💎┃原盘┃4 K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "SheQuyd",
+      "api": "csp_SheQuydAmns",
+      "kind": "info",
+      "title": "💎┃逸动┃4 K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "SheQu123",
+      "api": "csp_SheQu123Amns",
+      "kind": "info",
+      "title": "💎┃123┃4 K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "SheQuwon",
+      "api": "csp_SheQuwonAmns",
+      "kind": "info",
+      "title": "💎┃蜗牛┃4 K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Hxq",
+      "api": "csp_HxqAmns",
+      "kind": "info",
+      "title": "🚀┃韩剧┃秒播",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Guazi",
+      "api": "csp_GuaziAmns",
+      "kind": "info",
+      "title": "🚀┃瓜子┃秒播",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "JinPai",
+      "api": "csp_JinPaiAmns",
+      "kind": "info",
+      "title": "🚀┃金牌┃秒播",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "NewGrV2",
+      "api": "csp_NewGrV2Amns",
+      "kind": "info",
+      "title": "🚀┃冬天┃秒播",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "DMlmm",
+      "api": "csp_DMlmmAmns",
+      "kind": "info",
+      "title": "🐱┃嗷嗚┃动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "DMxifan",
+      "api": "csp_DMxifanAmns",
+      "kind": "info",
+      "title": "🐱┃新帆┃动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "DMox",
+      "api": "csp_DMoxAmns",
+      "kind": "info",
+      "title": "🐱┃牛来┃动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "DMbus",
+      "api": "csp_DMbusAmns",
+      "kind": "info",
+      "title": "🐱┃贝斯┃动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "DMxigua",
+      "api": "csp_DMxiguaAmns",
+      "kind": "info",
+      "title": "🐱┃冬瓜┃动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "DMmodu",
+      "api": "csp_DMmoduAmns",
+      "kind": "info",
+      "title": "🐱┃魔都┃动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Czzy",
+      "api": "csp_CzzyAmns",
+      "kind": "info",
+      "title": "🛸┃厂长┃蓝光",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Libvio",
+      "api": "csp_LibvioAmns",
+      "kind": "info",
+      "title": "🛸┃LBV┃蓝光",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "DjHggg",
+      "api": "csp_HgggAmns",
+      "kind": "info",
+      "title": "📽️┃嗷嗚┃短剧",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "HHkk",
+      "api": "csp_HHkkAmns",
+      "kind": "info",
+      "title": "📽️┃豪堪┃短剧",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Hema",
+      "api": "csp_HemaAmns",
+      "kind": "info",
+      "title": "📽️┃盒马┃短剧",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Bddj",
+      "api": "csp_BddjAmns",
+      "kind": "info",
+      "title": "📽️┃拜拜┃短剧",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Wgdj",
+      "api": "csp_WgdjAmns",
+      "kind": "info",
+      "title": "📽️┃围观┃短剧",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Qmdj",
+      "api": "csp_QmdjAmns",
+      "kind": "info",
+      "title": "📽️┃喵喵┃短剧",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Xydj",
+      "api": "csp_XydjAmns",
+      "kind": "info",
+      "title": "📽️┃星星┃短剧",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Rbys",
+      "api": "csp_RbysAmns",
+      "kind": "info",
+      "title": "🔆┃热播┃快速",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Dubk",
+      "api": "csp_DubkAmns",
+      "kind": "info",
+      "title": "🔆┃杜北┃快速",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "JPian",
+      "api": "csp_JPianAmns",
+      "kind": "info",
+      "title": "🔆┃荐片┃快速",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AiBot",
+      "api": "csp_AiBotAmns",
+      "kind": "info",
+      "title": "🔆┃爱看┃采集",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AiGua",
+      "api": "csp_AiGuaAmns",
+      "kind": "info",
+      "title": "🌍┃爱瓜┃墙外",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Ysp",
+      "api": "csp_YspAmns",
+      "kind": "info",
+      "title": "🌍┃U视┃墙外",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Olyy",
+      "api": "csp_OlyyAmns",
+      "kind": "info",
+      "title": "🌍┃欧乐┃墙外",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Aiyf",
+      "api": "csp_AiyfAmns",
+      "kind": "info",
+      "title": "🌍┃壹帆┃墙外",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Bilive",
+      "api": "csp_BiliveAmns",
+      "kind": "info",
+      "title": "📡┃哔哩┃Live",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "HuyaLive",
+      "api": "csp_HuyaLiveAmns",
+      "kind": "info",
+      "title": "📡┃虎牙┃Live",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "GuaziLive",
+      "api": "csp_GuaziLiveAmns",
+      "kind": "info",
+      "title": "🏆┃瓜子┃体育",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "FeiqLive",
+      "api": "csp_FeiqLiveAmns",
+      "kind": "info",
+      "title": "🏆┃飞球┃体育",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "BbkqLive",
+      "api": "csp_BbkqLiveAmns",
+      "kind": "info",
+      "title": "🏆┃叭叭┃体育",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "KafLive",
+      "api": "csp_KafLiveAmns",
+      "kind": "info",
+      "title": "🏆┃咖啡┃体育",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "BiliHeji",
+      "api": "csp_BiliAmns",
+      "kind": "info",
+      "title": "🎉┃合集┃哔哩",
+      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "BiliGequ",
+      "api": "csp_BiliAmns",
+      "kind": "info",
+      "title": "🎉┃歌曲┃哔哩",
+      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "BiliXiqu",
+      "api": "csp_BiliAmns",
+      "kind": "info",
+      "title": "🎉┃戏曲┃哔哩",
+      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "BiliSer",
+      "api": "csp_BiliAmns",
+      "kind": "info",
+      "title": "📚┃少儿┃教育",
+      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "BiliXxue",
+      "api": "csp_BiliAmns",
+      "kind": "info",
+      "title": "📚┃小学┃教育",
+      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "BiliCzong",
+      "api": "csp_BiliAmns",
+      "kind": "info",
+      "title": "📚┃初中┃教育",
+      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "BiliGzong",
+      "api": "csp_BiliAmns",
+      "kind": "info",
+      "title": "📚┃高中┃教育",
+      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    },
+    {
+      "key": "TSaowu",
+      "api": "csp_TSaowuAmns",
+      "kind": "info",
+      "title": "📖┃嗷嗚┃听书",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "TSty",
+      "api": "csp_TStyAmns",
+      "kind": "info",
+      "title": "📖┃富强┃听书",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "TStzg",
+      "api": "csp_TStzgAmns",
+      "kind": "info",
+      "title": "📖┃文明┃听书",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Czyy",
+      "api": "csp_CzyyAmns",
+      "kind": "info",
+      "title": "🎸┃橙子┃音乐",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "KuGou",
+      "api": "csp_KuGouAmns",
+      "kind": "info",
+      "title": "🎸┃酷狗┃音乐",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Kuwo",
+      "api": "csp_KuwoAmns",
+      "kind": "info",
+      "title": "🎸┃酷听┃音乐",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "QTfm",
+      "api": "csp_QTfmAmns",
+      "kind": "info",
+      "title": "🎸┃蜻蜓┃电台",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Store",
+      "api": "csp_StoreAmns",
+      "kind": "info",
+      "title": "🏪┃应用┃商店",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "WPbzm",
+      "api": "csp_WPbzmAmns",
+      "kind": "info",
+      "title": "🏪┃壁纸┃商店",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "PSfish",
+      "api": "csp_PSfishAmns",
+      "kind": "info",
+      "title": "🔍┃飞鱼┃盘搜",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "PSdju",
+      "api": "csp_PSdjuAmns",
+      "kind": "info",
+      "title": "🔍┃觅寻┃盘搜",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "push_agent",
+      "api": "csp_PushAmns",
+      "kind": "info",
+      "title": "🛴┃推送┃播放",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    }
+  ],
+  "extensions": {
+    "schemaVersion": 1,
+    "sites": [
+      {
+        "key": "Douban",
+        "api": "csp_DoubanAmns",
+        "kind": "alias",
+        "aliasApi": "csp_Douban",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "9a3c53c3984394314574657f6190cced49e216da1a7ed6a1ea99d39959256abb"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "woWogg",
+        "api": "csp_WoggAmns",
+        "kind": "alias",
+        "aliasApi": "csp_Wogg",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "93c67b7271ee22f975bcdeaa250abc997e72d120d20a16414afcfc131b15512e"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "BiliHeji",
+        "api": "csp_BiliAmns",
+        "kind": "alias",
+        "aliasApi": "csp_Bili",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "dd59d98c9cf38e512ccc26757fb08c004c17b56b2b9f610d6bfb5b75e46d06ec"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "BiliGequ",
+        "api": "csp_BiliAmns",
+        "kind": "alias",
+        "aliasApi": "csp_Bili",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "1ecc1f46b354338f1f6d40f09e1d7e880e13bc948167994a667b18ea4edce819"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "BiliXiqu",
+        "api": "csp_BiliAmns",
+        "kind": "alias",
+        "aliasApi": "csp_Bili",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "d7cacc92f7376f0f106e7579699ee0c34845ad29c86a83b6828962f952a673f9"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "BiliSer",
+        "api": "csp_BiliAmns",
+        "kind": "alias",
+        "aliasApi": "csp_Bili",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "715e50096b653cc074f5a628ce27c478570dad477c42d698aa349f6a1758a065"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "BiliXxue",
+        "api": "csp_BiliAmns",
+        "kind": "alias",
+        "aliasApi": "csp_Bili",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "2d6d8dfa653b5200ac2757982d923f4900ff4d1454c0bf4eef08eb9d4342c7d1"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "BiliCzong",
+        "api": "csp_BiliAmns",
+        "kind": "alias",
+        "aliasApi": "csp_Bili",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "885e905b4de3cea9979727eb5eda7462a9db20d39c34c31f2bfacd44f14ef877"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      },
+      {
+        "key": "BiliGzong",
+        "api": "csp_BiliAmns",
+        "kind": "alias",
+        "aliasApi": "csp_Bili",
+        "requires": [
+          "pack-extensions-v1",
+          "rule-reuse-v1"
+        ],
+        "reuseIdentities": [
+          "cd66827971e84231e53b9fd62c834f6361294fb8b8d3600e2e652cce2127274c"
+        ],
+        "features": [
+          "home",
+          "category",
+          "search",
+          "detail",
+          "play"
+        ]
+      }
+    ]
+  }
+}

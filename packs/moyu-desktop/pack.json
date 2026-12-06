@@ -1,7 +1,7 @@
 {
   "id": "moyu-desktop",
   "name": "摸鱼仓库适配包",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "按仓库独立导入；按仓库身份兼容备用网址，重复规则比较并复用。包含受限说明，不代表全站可播放。",
   "restrictToRepository": true,
   "matchHosts": [
@@ -135,11 +135,11 @@
       "message": "客户端现有路由：YgpVodProvider；接口状态另见实测记录。"
     },
     {
+      "key": "FishConfig",
       "api": "csp_FishConfig",
       "kind": "info",
-      "title": "桌面端设置中心说明",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "FishConfig"
+      "title": "🍼┆设置┆中心",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
       "key": "Local",
@@ -190,95 +190,95 @@
       "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
     },
     {
+      "key": "bl",
       "api": "csp_App88",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "bl"
+      "title": "🤪┆摆烂┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "jz",
       "api": "csp_App88",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "jz"
+      "title": "🍵┆煮雪┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "hy",
       "api": "csp_App88",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "hy"
+      "title": "🌼┆棠梨┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "KaiFan",
       "api": "csp_KaiFan",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "KaiFan"
+      "title": "🍚┆开饭┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "XieHui",
       "api": "csp_XieHui",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "XieHui"
+      "title": "🫖┆歇会┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "shangtou",
       "api": "csp_ShangTou",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "shangtou"
+      "title": "🫠┆上头┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "FaDai",
       "api": "csp_FaDai",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "FaDai"
+      "title": "😶┆发呆┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "HuangYou",
       "api": "csp_HuangYou",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "HuangYou"
+      "title": "🚶┆晃悠┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "SuiYuan",
       "api": "csp_SuiYuan",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "SuiYuan"
+      "title": "🍂┆随缘┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "TangPing",
       "api": "csp_TangPing",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "TangPing"
+      "title": "🛋️┆躺平┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "LaiChuang",
       "api": "csp_LaiChuang",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "LaiChuang"
+      "title": "🛏️┆赖床┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "bandeng",
       "api": "csp_BanDeng",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "bandeng"
+      "title": "🪑┆板凳┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "xiaozuo",
       "api": "csp_DengFeng",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "xiaozuo"
+      "title": "🍃┆等风┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
       "api": "csp_KanJu",
@@ -288,53 +288,53 @@
       "key": "KanJu"
     },
     {
+      "key": "夜猫",
       "api": "csp_App88",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "夜猫"
+      "title": "🦉┆夜猫┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "拼图",
       "api": "csp_NiuLai",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "拼图"
+      "title": "🧩┆拼图┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "嗑剧",
       "api": "csp_NiuLai",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "嗑剧"
+      "title": "🍿┆嗑剧┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "凝光",
       "api": "csp_NiuLai",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "凝光"
+      "title": "✨┆凝光┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "素笺",
       "api": "csp_NiuLai",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "素笺"
+      "title": "📜┆素笺┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "长泽",
       "api": "csp_App88",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "长泽"
+      "title": "🏞️┆长泽┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "云岫",
       "api": "csp_NiuLai",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "云岫"
+      "title": "⛰️┆云岫┆4K",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
       "api": "csp_FishHxq",
@@ -357,74 +357,74 @@
       "aliasApi": "csp_AppTT"
     },
     {
+      "key": "竹隐",
       "api": "csp_NiuLai",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "竹隐"
+      "title": "🎋┆竹隐┆APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "玉阶",
       "api": "csp_NiuLai",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "玉阶"
+      "title": "🏛️┆玉阶┆APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "香篆",
       "api": "csp_NiuLai",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "香篆"
+      "title": "🪔┆香篆┆APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "兰芷",
       "api": "csp_AppUn",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "兰芷"
+      "title": "🌷┆兰芷┆APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "疏影",
       "api": "csp_AppUn",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "疏影"
+      "title": "🌺┆疏影┆APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "枕霜",
       "api": "csp_AppUn",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "枕霜"
+      "title": "❄️┆枕霜┆APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "观澜",
       "api": "csp_AppUn",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "观澜"
+      "title": "🌊┆观澜┆APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "孟葭",
       "api": "csp_AppUn",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "孟葭"
+      "title": "🌿┆孟葭┆APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "南枝",
       "api": "csp_AppUn",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "南枝"
+      "title": "🌳┆南枝┆APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "沐辞",
       "api": "csp_AppUn",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "沐辞"
+      "title": "💧┆沐辞┆APP",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
       "key": "Libvio",
@@ -711,32 +711,32 @@
       "message": "客户端现有路由：ShortDramaVodProvider；接口状态另见实测记录。"
     },
     {
+      "key": "AppGhg_ghg",
       "api": "csp_AppGhg",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "AppGhg_ghg"
+      "title": "🪁┆纸鸢┆动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "dadun",
       "api": "csp_DaDun",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "dadun"
+      "title": "😴┆打盹┆动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "XingHui",
       "api": "csp_XingHui",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "XingHui"
+      "title": "🌠┆星绘┆动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "FanShu",
       "api": "csp_FanShu",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "FanShu"
+      "title": "🍠┆番薯┆动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
       "api": "csp_XgAnime",
@@ -768,18 +768,18 @@
       "key": "XgAnime"
     },
     {
+      "key": "Manbo",
       "api": "csp_AppGet",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "Manbo"
+      "title": "🕺┆曼波┆动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
+      "key": "Gugu",
       "api": "csp_AppGet",
       "kind": "info",
-      "title": "需 Android ARM 原生加密库（FishGuard.so）",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "Gugu"
+      "title": "🐤┆咕咕┆动漫",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     },
     {
       "key": "Jianpian",
@@ -1111,11 +1111,11 @@
       "key": "Fishdrive"
     },
     {
+      "key": "Wallpaper",
       "api": "csp_Wallpaper",
       "kind": "info",
-      "title": "桌面端外观与壁纸说明",
-      "message": "保留既有摸鱼站点规则；本次未重新确认在线播放。",
-      "key": "Wallpaper"
+      "title": "🖼️┆摸鱼┆壁纸库",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
     }
   ],
   "extensions": {

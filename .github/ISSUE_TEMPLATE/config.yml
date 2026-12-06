@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 流光影院客户端问题
+  - name: 流光影院客户端 Bug / 功能反馈
     url: https://github.com/binchen6/Liuguang-Cinema/issues
-    about: 客户端本体（界面、播放、网盘、直播等）的问题请到主仓库反馈
-  - name: 仓库与站点适配规范
+    about: 客户端本体（播放、渲染、弹幕、网盘、直播、通用引擎等）问题请到主仓库提交
+  - name: 适配包制作与提交手册（Agent 必读）
+    url: https://github.com/binchen6/Liuguang-RepoPacks#readme
+    about: 制作适配包或提议题前请先阅读 README 与扩展规范
+  - name: 客户端仓库与站点适配总规范
     url: https://github.com/binchen6/Liuguang-Cinema/blob/main/docs/repository-site-adaptation.md
-    about: 制作资源包前请先阅读完整规范
+    about: 原生/通用/适配包三层架构与 desktopApi 完整说明

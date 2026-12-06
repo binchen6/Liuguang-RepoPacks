@@ -1,20 +1,20 @@
 name: 📦 资源包提交
-description: 提交已完成自检的资源包（ZIP 与 pack.json），等待维护者审核入库
-title: "[适配包] <包 id> v<版本> - <适配仓库>"
+description: 提交已完成自检的仓库适配包（ZIP、pack.json 与分级验收证据），等待维护者审核入库
+title: "[适配包] <pack-id> v<版本> - <适配仓库>"
 labels: ["adapter-pack"]
 body:
   - type: markdown
     attributes:
       value: |
-        提交前请确认已按 [README 规范](https://github.com/binchen6/Liuguang-RepoPacks#-资源包规范) 完成自检：
-        ZIP 根目录含 `pack.json`、只含 `.json`/`.js`/`.md`/`.txt`、每个 `js` 规则的 `scriptFile` 真实存在、版本号已递增。
+        提交前请先阅读 [README 执行手册](https://github.com/binchen6/Liuguang-RepoPacks#readme) 并运行 `py scripts/validate_pack.py --pack packs/<id> --zip dist/<id>-v<版本>.zip` 确保 0 错误。
+        **禁止包含**：JAR/DEX、`.so`、Python、二进制、私人 Cookie/Token 或上游私有密钥。
 
   - type: input
     id: repository
     attributes:
       label: 目标仓库地址
-      description: 用户导入的 TVBox 片源仓库地址（多仓请列出子仓地址）
-      placeholder: http://www.example.com/config/sources.json
+      description: 用户导入的 TVBox 片源仓库地址（多仓请注明子仓地址与是否加密）
+      placeholder: https://repo.example.org/tv.json
     validations:
       required: true
 
@@ -22,15 +22,29 @@ body:
     id: pack-id
     attributes:
       label: 资源包 ID 与版本
-      placeholder: example-archive v1.0.0
+      description: 1–64 位小写 ASCII 字母/数字/连字符/下划线 + 三段语义化版本
+      placeholder: example-desktop v1.0.0
+    validations:
+      required: true
+
+  - type: textarea
+    id: zip-info
+    attributes:
+      label: ZIP 附件、SHA-256 与字节数
+      description: 直接将 `<id>-v<版本>.zip` 拖入本议题作为附件（或附 PR 链接），并填写严格校验值
+      placeholder: |
+        文件名: example-desktop-v1.0.0.zip
+        SHA-256: <64位小写十六进制>
+        字节数: <整数>
+        validate_pack.py 结果: 通过（0 错误）
     validations:
       required: true
 
   - type: textarea
     id: pack-json
     attributes:
-      label: pack.json 全文
-      description: 粘贴包定义全文（ZIP 根目录那份）
+      label: pack.json 全文（及随包 JS 脚本）
+      description: 粘贴 ZIP 根目录的 `pack.json`；如含 `scripts/*.js` 请一并附上源码与许可证
       render: json
     validations:
       required: true
@@ -38,34 +52,37 @@ body:
   - type: textarea
     id: site-scope
     attributes:
-      label: 站点命中范围
-      description: 每条规则的 key / api / kind 摘要；已适配项与 info 说明项分开列出
+      label: 站点规则分类摘要
+      description: 区分「可执行规则（alias / cms / js / bili-preset / extensions.protocol）」与「受限说明卡（info）」，说明备用域名指纹/签名覆盖情况
       placeholder: |
-        已适配：
-        - key=Rebo api=csp_AppRJ kind=alias→csp_AppTT
-        - api=csp_TingBookJinXia kind=js scripts/ting15.js
-        info 说明卡：
-        - api=csp_App88（FishGuard.so 加密，桌面受限）
+        可执行规则：
+        - key=demo_a api=csp_DemoCAT kind=alias→csp_AppQi (extensions, verification=protocol)
+        - key=demo_cms api=csp_Custom kind=cms endpoint=https://...
+        受限说明卡（info）：
+        - key=demo_so api=csp_Locked（依赖 Android ARM .so，无公开桌面接口）
     validations:
       required: true
 
-  - type: textarea
-    id: zip-info
+  - type: checkboxes
+    id: verification-tiers
     attributes:
-      label: ZIP 附件与校验值
-      description: 直接把 ZIP 拖入本议题作为附件，并附 SHA-256 与字节数
-      placeholder: |
-        附件：example-archive-v1.0.0.zip
-        SHA-256: …（64 位十六进制）
-        字节数: …
-    validations:
-      required: true
+      label: 已完成的分级验收（如实勾选，勿虚报）
+      options:
+        - label: 结构校验：`validate_pack.py` 通过（0 错误）
+        - label: 离线导入：客户端导入 ZIP、匹配仓库、卸载恢复通过
+        - label: 目录与详情：实测首页、分类分页、搜索、详情线路与分集
+        - label: 播放解析（RESOLVED）：实测返回有效播放 URL 与请求头
+        - label: 实际解码（SAMPLE / 桌面实播）：实测输出有效音视频帧
 
   - type: textarea
     id: verification
     attributes:
-      label: 验收情况
-      description: 已实测环节（导入、自动匹配、首页/分类/搜索/详情/播放）与待验证项、测试环境（Windows 版本、客户端版本）
+      label: 验收详情与测试环境
+      description: 填写客户端版本、Windows 版本、代表站点实测样本结果，以及尚未实测项或已知上游异常
+      placeholder: |
+        环境: Windows 11 x64 / 流光影院 2.2.2-beta.3
+        已实测样本: ...
+        未实测项 / 上游限制: ...
     validations:
       required: true
 
@@ -73,6 +90,16 @@ body:
     id: provenance
     attributes:
       label: 上游出处与变更说明
-      description: 新增包说明规则依据（CMS 接口来源、alias 同构依据、脚本上游）；升级包说明与本版差异
+      description: 新增包说明规则依据（CMS 端点、alias 同构依据、脚本上游/许可证）；升级包说明与上版差异
     validations:
       required: false
+
+  - type: checkboxes
+    id: compliance
+    attributes:
+      label: 安全与规范确认
+      options:
+        - label: 包内仅含 `.json`/`.js`/`.md`/`.txt`，不含二进制、JAR/SO、Python 或任何私人凭据
+          required: true
+        - label: 已确认不属于客户端通用引擎缺陷，且未用 `info` 遮挡可用实现或虚报 `verification` 等级
+          required: true

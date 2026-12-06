@@ -1,36 +1,47 @@
 name: 🎯 站点适配请求
-description: 提供仓库地址，请求制作（或修复）对应的仓库资源包
-title: "[适配请求] <仓库地址或名称>"
+description: 提供仓库地址与实测现象，请求制作或更新对应的仓库适配包
+title: "[适配请求] <仓库名称或域名>"
 labels: ["adaptation-request"]
 body:
   - type: input
     id: repository
     attributes:
       label: 仓库地址
-      description: TVBox 片源仓库地址；多仓配置请给出入口地址并注明子仓名称
+      description: TVBox 片源仓库地址（多仓请提供入口地址与子仓名称；勿填含私人 Token 的链接）
+      placeholder: https://repo.example.org/tv.json
+    validations:
+      required: true
+
+  - type: input
+    id: client-version
+    attributes:
+      label: 客户端版本与系统
+      placeholder: 流光影院 2.2.2-beta.3 / Windows 11 x64
     validations:
       required: true
 
   - type: textarea
     id: problem-sites
     attributes:
-      label: 期望适配的站点
-      description: 站点名称或 key（不确定可留空，说明"全部"即可）；如有客户端报错截图请一并附上
+      label: 需适配的站点清单
+      description: 列出站点名称、key 或 api（可填“全部”）及影响环节（首页 / 分类 / 搜索 / 详情 / 换源 / 播放）
     validations:
       required: true
 
   - type: textarea
     id: current-behavior
     attributes:
-      label: 当前表现
-      description: 空白、报错文字、仅部分环节不可用等实际现象，以及使用的客户端版本
+      label: 当前现象与报错信息
+      description: 粘贴实际报错文案、HTTP 状态码或客户端日志摘要（请先脱敏 Cookie/Token）
     validations:
       required: true
 
   - type: checkboxes
     id: constraints
     attributes:
-      label: 确认事项
+      label: 边界确认
       options:
-        - label: 我知道不破解闭源 DRM / Android ARM 加密 `.so` 站点，此类站点只会得到说明卡
-        - label: 我了解资源包只在差异局限于该仓库时制作，通用缺陷会在客户端通用层修复
+        - label: 我了解闭源 DRM、Android ARM 加密 `.so` 与 Linux ELF 代理站点无法在桌面端直接运行，无公开接口时仅提供说明卡
+          required: true
+        - label: 我了解通用引擎/原生适配器缺陷会在客户端主仓库修复，适配包仅承载仓库专属规则
+          required: true

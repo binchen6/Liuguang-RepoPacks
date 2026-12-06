@@ -1,0 +1,804 @@
+{
+  "id": "wangerxiao-desktop",
+  "name": "王二小仓库适配包",
+  "version": "1.0.2",
+  "description": "按仓库独立导入；按仓库身份兼容备用网址，重复规则比较并复用。包含受限说明，不代表全站可播放。",
+  "restrictToRepository": true,
+  "matchHosts": [
+    "new.王二小放牛娃.top"
+  ],
+  "matchRepositoryUrls": [
+    "http://new.王二小放牛娃.top"
+  ],
+  "repositoryFingerprints": [
+    "edcb5dc876644b6400f663b33182d21dc9f7b48cf2db02dc4c3808cdbcda5725"
+  ],
+  "repositorySignature": [
+    "ainewduoduo\tcsp_ainewduoduoguard",
+    "ainewguanying\tcsp_ainewguanyingguard",
+    "ainewhuban\tcsp_ainewhubanguard",
+    "ainewjutou\tcsp_ainewjutouguard",
+    "ainewkuaiying\tcsp_ainewkuaiyingguard",
+    "ainewlabi\tcsp_ainewlabiguard",
+    "ainewlibvio\tcsp_ainewlibvioguard",
+    "ainewmuou\tcsp_ainewmuouguard",
+    "ainewpianku\tcsp_ainewpiankuguard",
+    "ainewyidong4k\tcsp_ainewyidong4kguard",
+    "aipan1me\tcsp_aipan1meguard",
+    "aiqwmkv\tcsp_aiqwmkvguard",
+    "alist\tcsp_alistguard",
+    "animeaigongheguo\tcsp_animeaigongheguoguard",
+    "animeaimodu\tcsp_animeaimoduguard",
+    "animeciyuancheng\tcsp_animeciyuanchengguard",
+    "animexifan\tcsp_animexifanguard",
+    "appv7 | 大师兄\tcsp_wexappv7guard",
+    "appv7 | 小柚子\tcsp_wexappv7guard",
+    "appv7 | 小黄人\tcsp_wexappv7guard",
+    "appv7 | 粉猪追剧\tcsp_wexappv7guard",
+    "appv7 | 蒙太奇\tcsp_wexappv7guard",
+    "appv7 | 追剧达人\tcsp_wexappv7guard",
+    "bilibili\tcsp_biliguard",
+    "bilixiqu\tcsp_biliguard",
+    "biliych\tcsp_biliguard",
+    "biliys\tcsp_biliysguard",
+    "bookai23tingshu\tcsp_bookai23tingshuguard",
+    "bookaiyueting\tcsp_bookaiyuetingguard",
+    "bookhema\tcsp_bookhemaguard",
+    "bookhongguo\tcsp_bookhongguoguard",
+    "childrenaibaobao\tcsp_childrenaibaobaoguard",
+    "childrenaibeiwa\tcsp_childrenaibeiwaguard",
+    "childrenaitutu\tcsp_childrenaitutuguard",
+    "diyvod\tcsp_diyvodguard",
+    "douban\tcsp_newdoubanguard",
+    "doubanaaaa\tcsp_newdoubanguard",
+    "duanjuaihaokan\tcsp_duanjuaihaokanguard",
+    "duanjuaiqimiao\tcsp_duanjuaiqimiaoguard",
+    "duanjuaiweiguan\tcsp_duanjuaiweiguanguard",
+    "duanjuaixingya\tcsp_duanjuaixingyaguard",
+    "emby\tcsp_embyguard",
+    "emby001\tcsp_embydiyguard",
+    "fakeai115share\tcsp_fakeai115shareguard",
+    "liveaibili\tcsp_liveaibiliguard",
+    "liveaidouyu\tcsp_liveaidouyuguard",
+    "liveaihuya\tcsp_liveaihuyaguard",
+    "manjuaihema\tcsp_manjuaihemaguard",
+    "manjuaihongguo\tcsp_manjuaihongguoguard",
+    "manjuaihuolong\tcsp_manjuaihuolongguard",
+    "manjuaiqimao\tcsp_manjuaiqimaoguard",
+    "manjuaixifan\tcsp_manjuaixifanguard",
+    "musicai163\tcsp_musicai163guard",
+    "musicaiiktv\tcsp_musicaiiktvguard",
+    "musicaikuwo\tcsp_musicaikuwoguard",
+    "musicaikuwoa\tcsp_musicaikuwoaguard",
+    "musicailiyuan\tcsp_musicailiyuanguard",
+    "musicailunhui\tcsp_musicailunhuiguard",
+    "musicaiqingting\tcsp_musicaiqingtingguard",
+    "musicaitangdou\tcsp_musicaitangdouguard",
+    "mypan\tcsp_mypanguard",
+    "push_agent\tcsp_pushguard",
+    "soaiaipanso\tcsp_soaiaipansoguard",
+    "soaihaiyin\tcsp_soaihaiyinguard",
+    "soaipansoo\tcsp_soaipansooguard",
+    "soaiquanpanguard\tcsp_soaiquanpanguard",
+    "sokaka\tcsp_sokakaguard",
+    "sportaifeiqiu\tcsp_sportaifeiqiuguard",
+    "sportaiguazi\tcsp_sportaiguaziguard",
+    "sportaikafei\tcsp_sportaikafeiguard",
+    "sportaikanqiu\tcsp_sportaikanqiuguard",
+    "sportaikanqiutong\tcsp_sportaikanqiutongguard",
+    "sportaiwwe\tcsp_sportaiwweguard",
+    "webdav\tcsp_webdavguard",
+    "wexaibobo\tcsp_wexaiboboguard",
+    "wexaiduboku\tcsp_wexaidubokuguard",
+    "wexaiguazi\tcsp_wexaiguaziguard",
+    "wexaigulu\tcsp_wexaiguluguard",
+    "wexaiikanbot\tcsp_wexaiikanbotguard",
+    "wexaijuzhi\tcsp_wexaijuzhiguard",
+    "wexaipingguo\tcsp_wexaipingguoguard",
+    "wexairebo\tcsp_wexaireboguard",
+    "wexaiwencai\tcsp_wexaiwencaiguard",
+    "wexaiyiys\tcsp_wexaiyiysguard",
+    "wexaiyueyue\tcsp_wexaiyueyueguard",
+    "wexconfig\tcsp_panconfigguard",
+    "wexfengye4k\tcsp_wexfengye4kguard",
+    "wexhanxiaoquan\tcsp_wexaihanxiaoquanguard",
+    "下饭\tcsp_wexaijuxiafanguard",
+    "初中课堂\tcsp_biliguard",
+    "原盘\tcsp_ainewzhinan4kguard",
+    "小学课堂\tcsp_biliguard",
+    "少儿教育\tcsp_biliguard",
+    "玩偶\tcsp_ainewwoggguard",
+    "花卷\tcsp_ainewhuajuanguard",
+    "蜗牛\tcsp_ainewwoniu4kguard",
+    "賤賤\tcsp_wexaijianpianguard",
+    "高中教育\tcsp_biliguard"
+  ],
+  "sites": [
+    {
+      "key": "Douban",
+      "api": "csp_NewDouBanGuard",
+      "kind": "info",
+      "title": "🐮【免费分享】🐮",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Doubanaaaa",
+      "api": "csp_NewDouBanGuard",
+      "kind": "info",
+      "title": "🐮【更新日期:20261203-1】🐮",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Wexconfig",
+      "api": "csp_PanConfigGuard",
+      "kind": "info",
+      "title": "🐮配置┃中心🐮",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "MyPan",
+      "api": "csp_MyPanGuard",
+      "kind": "info",
+      "title": "🐮我的┃网盘🐮",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "花卷",
+      "api": "csp_AiNewHuaJuanGuard",
+      "kind": "info",
+      "title": "💓花卷┃4K💓‍",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "玩偶",
+      "api": "csp_AiNewWoggGuard",
+      "kind": "info",
+      "title": "💓‍玩偶┃4K💓‍",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AiNewGuanYing",
+      "api": "csp_AiNewGuanYingGuard",
+      "kind": "info",
+      "title": "💓‍观影┃4K💓‍",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AiQwMkv",
+      "api": "csp_AiQwMkvGuard",
+      "kind": "info",
+      "title": "💓‍七味┃4K💓‍",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AiNewPianKu",
+      "api": "csp_AiNewPianKuGuard",
+      "kind": "info",
+      "title": "💓盘库┃4K💓",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AiNewHuBan",
+      "api": "csp_AiNewHuBanGuard",
+      "kind": "info",
+      "title": "💓虎斑┃4K💓",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AiNewMuOu",
+      "api": "csp_AiNewMuOuGuard",
+      "kind": "info",
+      "title": "💓木偶┃4K💓",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AiNewDuoDuo",
+      "api": "csp_AiNewDuoDuoGuard",
+      "kind": "info",
+      "title": "💓多多┃4K💓",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AiNewKuaiYing",
+      "api": "csp_AiNewKuaiYingGuard",
+      "kind": "info",
+      "title": "💓快影┃4K💓",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AiNewLaBi",
+      "api": "csp_AiNewLaBiGuard",
+      "kind": "info",
+      "title": "💓蜡笔┃4K💓",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AiNewJuTou",
+      "api": "csp_AiNewJuTouGuard",
+      "kind": "info",
+      "title": "💓剧透┃4K💓",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AiNewLibvio",
+      "api": "csp_AiNewLibvioGuard",
+      "kind": "info",
+      "title": "💓立播┃4K💓",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "原盘",
+      "api": "csp_AiNewZhiNan4KGuard",
+      "kind": "info",
+      "title": "💓‍原盘┃4K💓‍",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "蜗牛",
+      "api": "csp_AiNewWoNiu4KGuard",
+      "kind": "info",
+      "title": "💓‍蜗牛┃4K💓‍",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AiPan1Me",
+      "api": "csp_AiPan1MeGuard",
+      "kind": "info",
+      "title": "💓盘迷┃4K💓",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AiNewYiDong4K",
+      "api": "csp_AiNewYiDong4KGuard",
+      "kind": "info",
+      "title": "💓逸动┃4K💓",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "WexHanXiaoQuan",
+      "api": "csp_WexAiHanXiaoQuanGuard",
+      "kind": "info",
+      "title": "💥韩剧┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "WexAiGuaZi",
+      "api": "csp_WexAiGuaZiGuard",
+      "kind": "info",
+      "title": "💥瓜子┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "WexAiGuLu",
+      "api": "csp_WexAiGuLuGuard",
+      "kind": "info",
+      "title": "💥咕噜┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "WexAiDuBoKu",
+      "api": "csp_WexAiDuBoKuGuard",
+      "kind": "info",
+      "title": "💥独播┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "WexAiYueYue",
+      "api": "csp_WexAiYueYueGuard",
+      "kind": "info",
+      "title": "💥闪电┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "WexAiWenCai",
+      "api": "csp_WexAiWenCaiGuard",
+      "kind": "info",
+      "title": "💥文才┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "WexFengYe4K",
+      "api": "csp_WexFengYe4KGuard",
+      "kind": "info",
+      "title": "💥小枫┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "賤賤",
+      "api": "csp_WexAiJianPianGuard",
+      "kind": "info",
+      "title": "💥贱片┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "WexAiPingGuo",
+      "api": "csp_WexAiPingGuoGuard",
+      "kind": "info",
+      "title": "💥苹果┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "WexAiJuZhi",
+      "api": "csp_WexAiJuZhiGuard",
+      "kind": "info",
+      "title": "💥橘汁┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "下饭",
+      "api": "csp_WexAiJuXiaFanGuard",
+      "kind": "info",
+      "title": "💥下饭┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppV7 | 大师兄",
+      "api": "csp_WexAppV7Guard",
+      "kind": "info",
+      "title": "💥师兄┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppV7 | 粉猪追剧",
+      "api": "csp_WexAppV7Guard",
+      "kind": "info",
+      "title": "💥粉猪┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppV7 | 追剧达人",
+      "api": "csp_WexAppV7Guard",
+      "kind": "info",
+      "title": "💥追剧┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppV7 | 小柚子",
+      "api": "csp_WexAppV7Guard",
+      "kind": "info",
+      "title": "💥柚子┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppV7 | 蒙太奇",
+      "api": "csp_WexAppV7Guard",
+      "kind": "info",
+      "title": "💥太奇┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AppV7 | 小黄人",
+      "api": "csp_WexAppV7Guard",
+      "kind": "info",
+      "title": "💥黄人┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "WexAiYiYs",
+      "api": "csp_WexAiYiYsGuard",
+      "kind": "info",
+      "title": "💥伊影┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "WexAiReBo",
+      "api": "csp_WexAiReBoGuard",
+      "kind": "info",
+      "title": "💥热播┃秒播💥",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "WexAiBoBo",
+      "api": "csp_WexAiBoBoGuard",
+      "kind": "info",
+      "title": "🎇伯伯┃秒播🎇",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "WexAiIkanBot",
+      "api": "csp_WexAiIkanBotGuard",
+      "kind": "info",
+      "title": "🎇爱看┃采集🎇",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "LiveAiHuYa",
+      "api": "csp_LiveAiHuYaGuard",
+      "kind": "info",
+      "title": "🐯‍虎牙┃直播🐯‍",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "LiveAiDouYu",
+      "api": "csp_LiveAiDouYuGuard",
+      "kind": "info",
+      "title": "🐳斗鱼┃直播🐳",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "LiveAiBiLi",
+      "api": "csp_LiveAiBiLiGuard",
+      "kind": "info",
+      "title": "🅱️哔哩┃直播🅱️",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "ManJuAiHongGuo",
+      "api": "csp_ManJuAiHongGuoGuard",
+      "kind": "info",
+      "title": "🍉漫短┃小红🍉",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "ManJuAiHuoLong",
+      "api": "csp_ManJuAiHuoLongGuard",
+      "kind": "info",
+      "title": "🍉漫剧┃小龙🍉",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "ManJuAiQiMao",
+      "api": "csp_ManJuAiQiMaoGuard",
+      "kind": "info",
+      "title": "🍉漫剧┃小猫🍉",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "ManJuAiXiFan",
+      "api": "csp_ManJuAiXiFanGuard",
+      "kind": "info",
+      "title": "🍉漫短┃小喜🍉",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "ManJuAiHeMa",
+      "api": "csp_ManJuAiHeMaGuard",
+      "kind": "info",
+      "title": "🍉漫短┃小马🍉",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "DuanJuAiHaoKan",
+      "api": "csp_DuanJuAiHaoKanGuard",
+      "kind": "info",
+      "title": "🍉短剧┃好看🍉",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "DuanJuAiQiMiao",
+      "api": "csp_DuanJuAiQiMiaoGuard",
+      "kind": "info",
+      "title": "🍉短剧┃小猫🍉",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "DuanJuAiXingYa",
+      "api": "csp_DuanJuAiXingYaGuard",
+      "kind": "info",
+      "title": "🍉短剧┃星星🍉",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "DuanJuAiWeiGuan",
+      "api": "csp_DuanJuAiWeiGuanGuard",
+      "kind": "info",
+      "title": "🍉短剧┃小薇🍉",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AnimeAiGongHeGuo",
+      "api": "csp_AnimeAiGongHeGuoGuard",
+      "kind": "info",
+      "title": "🤡共和┃动漫🤡",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AnimeXiFan",
+      "api": "csp_AnimeXiFanGuard",
+      "kind": "info",
+      "title": "🤡稀饭┃动漫🤡",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AnimeCiYuanCheng",
+      "api": "csp_AnimeCiYuanChengGuard",
+      "kind": "info",
+      "title": "🤡次元┃动漫🤡",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AnimeAiMoDu",
+      "api": "csp_AnimeAiMoDuGuard",
+      "kind": "info",
+      "title": "🤡魔都┃动漫🤡",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "BookHongGuo",
+      "api": "csp_BookHongGuoGuard",
+      "kind": "info",
+      "title": "🎃‍小红┃听书🎃",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "BookHeMa",
+      "api": "csp_BookHeMaGuard",
+      "kind": "info",
+      "title": "🎃‍小马┃听书🎃",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "BookAiYueTing",
+      "api": "csp_BookAiYueTingGuard",
+      "kind": "info",
+      "title": "🎃‍悦庭┃听书🎃",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "BookAi23TingShu",
+      "api": "csp_BookAi23TingShuGuard",
+      "kind": "info",
+      "title": "🎃‍爱上┃听书🎃",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "ChildrenAiBaoBao",
+      "api": "csp_ChildrenAiBaoBaoGuard",
+      "kind": "info",
+      "title": "👼宝宝┃儿歌👼",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "ChildrenAiBeiWa",
+      "api": "csp_ChildrenAiBeiWaGuard",
+      "kind": "info",
+      "title": "👼贝贝┃儿歌👼",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "ChildrenAiTuTu",
+      "api": "csp_ChildrenAiTuTuGuard",
+      "kind": "info",
+      "title": "👼兔兔┃儿歌👼",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "MusicAiTangDou",
+      "api": "csp_MusicAiTangDouGuard",
+      "kind": "info",
+      "title": "💃跳舞┃教学💃",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "MusicAiLiYuan",
+      "api": "csp_MusicAiLiYuanGuard",
+      "kind": "info",
+      "title": "🎎戏曲┃秒播🎎",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "MusicAiQingTing",
+      "api": "csp_MusicAiQingTingGuard",
+      "kind": "info",
+      "title": "🎼蜻蜓┃电台🎼",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "MusicAiIKtv",
+      "api": "csp_MusicAiIKtvGuard",
+      "kind": "info",
+      "title": "🎼KTV┃音乐🎼",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "MusicAiKuWoa",
+      "api": "csp_MusicAiKuWoaGuard",
+      "kind": "info",
+      "title": "🎼小酷┃音乐🎼",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "MusicAi163",
+      "api": "csp_MusicAi163Guard",
+      "kind": "info",
+      "title": "🎼易听┃音乐🎼",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "MusicAiKuWo",
+      "api": "csp_MusicAiKuWoGuard",
+      "kind": "info",
+      "title": "🎼酷听┃音乐🎼",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "MusicAiLunHui",
+      "api": "csp_MusicAiLunHuiGuard",
+      "kind": "info",
+      "title": "🎼轮回┃舞曲🎼",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "SportAiFeiQiu",
+      "api": "csp_SportAiFeiQiuGuard",
+      "kind": "info",
+      "title": "🌐飞球┃体育🌐",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "SportAiGuaZi",
+      "api": "csp_SportAiGuaZiGuard",
+      "kind": "info",
+      "title": "🌐瓜子┃体育🌐",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "SportAiKanQiuTong",
+      "api": "csp_SportAiKanQiuTongGuard",
+      "kind": "info",
+      "title": "🌐球通┃体育🌐",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "SportAiKanqiu",
+      "api": "csp_SportAiKanqiuGuard",
+      "kind": "info",
+      "title": "🌐八八┃体育🌐",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "SportAiKaFei",
+      "api": "csp_SportAiKaFeiGuard",
+      "kind": "info",
+      "title": "🌐咖啡┃体育🌐",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "SportAiWwe",
+      "api": "csp_SportAiWweGuard",
+      "kind": "info",
+      "title": "🌐WWE┃体育🌐",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "FakeAi115Share",
+      "api": "csp_FakeAi115ShareGuard",
+      "kind": "info",
+      "title": "💓115┃分享💓‍",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Emby",
+      "api": "csp_EmbyGuard",
+      "kind": "info",
+      "title": "💓Emby┃4K💓",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "Emby001",
+      "api": "csp_EmbyDiyGuard",
+      "kind": "info",
+      "title": "💓Emby001┃4K💓",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "AList",
+      "api": "csp_AListGuard",
+      "kind": "info",
+      "title": "👁️Alist┃DIY👁️",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "webdav",
+      "api": "csp_WebDAVGuard",
+      "kind": "info",
+      "title": "👁️WebDav┃DIY👁️",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "DiyVod",
+      "api": "csp_DiyVodGuard",
+      "kind": "info",
+      "title": "👁Vod┃DIY👁️",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "biliys",
+      "api": "csp_BiliYsGuard",
+      "kind": "info",
+      "title": "🅱哔哩┃影视🅱",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "bilibili",
+      "api": "csp_BiliGuard",
+      "kind": "info",
+      "title": " 🅱‍哔哩┃合集🅱‍",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "bilixiqu",
+      "api": "csp_BiliGuard",
+      "kind": "info",
+      "title": " 🅱‍哔哩┃戏曲🅱‍",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "biliych",
+      "api": "csp_BiliGuard",
+      "kind": "info",
+      "title": " 🅱‍哔哩┃歌曲🅱‍",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "少儿教育",
+      "api": "csp_BiliGuard",
+      "kind": "info",
+      "title": "📚少儿┃教育📚",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "小学课堂",
+      "api": "csp_BiliGuard",
+      "kind": "info",
+      "title": "📚小学┃课堂📚",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "初中课堂",
+      "api": "csp_BiliGuard",
+      "kind": "info",
+      "title": "📚初中┃课堂📚",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "高中教育",
+      "api": "csp_BiliGuard",
+      "kind": "info",
+      "title": "📚高中┃课堂📚",
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    },
+    {
+      "key": "SoAiHaiYin",
+      "api": "csp_SoAiHaiYinGuard",
+      "kind": "info",
+      "title": "🎠盘搜┃综合🎠",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "SoAiPanSoo",
+      "api": "csp_SoAiPanSooGuard",
+      "kind": "info",
+      "title": "🎠九七┃综合🎠",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "SoAiAiPanSo",
+      "api": "csp_SoAiAiPanSoGuard",
+      "kind": "info",
+      "title": "🎠爱盘┃综合🎠",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "SoKaKa",
+      "api": "csp_SoKaKaGuard",
+      "kind": "info",
+      "title": "🎠卡卡┃综合🎠",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "SoAiQuanPanGuard",
+      "api": "csp_SoAiQuanPanGuard",
+      "kind": "info",
+      "title": "🎠全盘┃综合🎠",
+      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    },
+    {
+      "key": "push_agent",
+      "api": "csp_PushGuard",
+      "kind": "info",
+      "title": "推送",
+      "message": "客户端现有路由：PushVodProvider；接口状态另见实测记录。"
+    }
+  ]
+}
