@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""可复现构建七仓官方桌面适配包（1.0.2+）与 manifest.json（仅标准库，零凭据分发）。
+"""可复现构建七仓官方桌面适配包（1.0.3+）与 manifest.json（仅标准库，零凭据分发）。
 
 用法：
   py scripts/build_reference_catalog.py \
       --references "<参考七仓目录>" \
       --inventory  "<客户端导出的 repository-inventory.json>" \
-      --version 1.0.2 \
-      --release-tag reference-repositories-v1.0.2
+      --version 1.0.3 \
+      --release-tag reference-repositories-v1.0.3
 """
 
 from __future__ import annotations
@@ -183,8 +183,8 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="构建七仓官方桌面适配包与清单")
     parser.add_argument("--references", type=pathlib.Path, required=True, help="参考七仓目录")
     parser.add_argument("--inventory", type=pathlib.Path, required=True, help="repository-inventory.json")
-    parser.add_argument("--version", default="1.0.2", help="适配包语义化版本（默认 1.0.2）")
-    parser.add_argument("--release-tag", default="reference-repositories-v1.0.2", help="GitHub Release 标签名")
+    parser.add_argument("--version", default="1.0.3", help="适配包语义化版本（默认 1.0.3）")
+    parser.add_argument("--release-tag", default="reference-repositories-v1.0.3", help="GitHub Release 标签名")
     parser.add_argument("--output-root", type=pathlib.Path, default=repo_root, help="输出目录（默认本仓库根目录）")
     args = parser.parse_args()
 

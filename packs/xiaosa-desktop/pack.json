@@ -1,7 +1,7 @@
 {
   "id": "xiaosa-desktop",
   "name": "潇洒仓库适配包",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "按仓库独立导入；按仓库身份兼容备用网址，重复规则比较并复用。包含受限说明，不代表全站可播放。",
   "restrictToRepository": true,
   "matchHosts": [],
@@ -163,7 +163,7 @@
       "api": "csp_AppRJ",
       "kind": "info",
       "title": "热播 • APP",
-      "message": "客户端现有路由：UniversalProtocolVodProvider；接口状态另见实测记录。"
+      "message": "客户端现有路由：ReboVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "未来",
@@ -310,7 +310,7 @@
       "api": "csp_BiliYS",
       "kind": "info",
       "title": "哔哩 • 视频",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "三六零",
@@ -331,49 +331,49 @@
       "api": "csp_PanWebShare",
       "kind": "info",
       "title": "快映 • 4K",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
     },
     {
       "key": "木偶",
       "api": "csp_PanWebShare",
       "kind": "info",
       "title": "木偶 • 4K",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
     },
     {
       "key": "蜡笔",
       "api": "csp_PanWebShare",
       "kind": "info",
       "title": "蜡笔 • 4K",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
     },
     {
       "key": "闪电",
       "api": "csp_PanWebShare",
       "kind": "info",
       "title": "闪电 • 4K",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
     },
     {
       "key": "多多",
       "api": "csp_PanWebShare",
       "kind": "info",
       "title": "多多 • 4K",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
     },
     {
       "key": "虎斑",
       "api": "csp_PanWebShare",
       "kind": "info",
       "title": "虎斑 • 4K",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
     },
     {
       "key": "花卷",
       "api": "csp_PanWebShareHJ",
       "kind": "info",
       "title": "花卷 • 4K",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
     },
     {
       "key": "种子",
@@ -499,7 +499,7 @@
       "api": "csp_XBPQ",
       "kind": "info",
       "title": "果果 • 短剧",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "看剧",
@@ -541,7 +541,7 @@
       "api": "csp_Gz360",
       "kind": "info",
       "title": "瓜子 • 影视",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "厂长影视",
@@ -583,7 +583,7 @@
       "api": "csp_XBPQ",
       "kind": "info",
       "title": "番社 • 动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "赏月动漫",

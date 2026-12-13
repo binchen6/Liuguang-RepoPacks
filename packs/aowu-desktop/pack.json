@@ -1,7 +1,7 @@
 {
   "id": "aowu-desktop",
   "name": "嗷呜仓库适配包",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "按仓库独立导入；按仓库身份兼容备用网址，重复规则比较并复用。包含受限说明，不代表全站可播放。",
   "restrictToRepository": true,
   "matchHosts": [
@@ -106,7 +106,7 @@
       "api": "csp_DoubanAmns",
       "kind": "info",
       "title": "🔥┃豆瓣┃推荐",
-      "message": "仓库类名映射到 csp_Douban；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "Y360",
@@ -344,7 +344,7 @@
       "api": "csp_GuaziAmns",
       "kind": "info",
       "title": "🚀┃瓜子┃秒播",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "JinPai",
@@ -568,49 +568,49 @@
       "api": "csp_BiliAmns",
       "kind": "info",
       "title": "🎉┃合集┃哔哩",
-      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "BiliGequ",
       "api": "csp_BiliAmns",
       "kind": "info",
       "title": "🎉┃歌曲┃哔哩",
-      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "BiliXiqu",
       "api": "csp_BiliAmns",
       "kind": "info",
       "title": "🎉┃戏曲┃哔哩",
-      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "BiliSer",
       "api": "csp_BiliAmns",
       "kind": "info",
       "title": "📚┃少儿┃教育",
-      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "BiliXxue",
       "api": "csp_BiliAmns",
       "kind": "info",
       "title": "📚┃小学┃教育",
-      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "BiliCzong",
       "api": "csp_BiliAmns",
       "kind": "info",
       "title": "📚┃初中┃教育",
-      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "BiliGzong",
       "api": "csp_BiliAmns",
       "kind": "info",
       "title": "📚┃高中┃教育",
-      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "TSaowu",
@@ -701,26 +701,6 @@
     "schemaVersion": 1,
     "sites": [
       {
-        "key": "Douban",
-        "api": "csp_DoubanAmns",
-        "kind": "alias",
-        "aliasApi": "csp_Douban",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "9a3c53c3984394314574657f6190cced49e216da1a7ed6a1ea99d39959256abb"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
         "key": "woWogg",
         "api": "csp_WoggAmns",
         "kind": "alias",
@@ -731,146 +711,6 @@
         ],
         "reuseIdentities": [
           "93c67b7271ee22f975bcdeaa250abc997e72d120d20a16414afcfc131b15512e"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
-        "key": "BiliHeji",
-        "api": "csp_BiliAmns",
-        "kind": "alias",
-        "aliasApi": "csp_Bili",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "dd59d98c9cf38e512ccc26757fb08c004c17b56b2b9f610d6bfb5b75e46d06ec"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
-        "key": "BiliGequ",
-        "api": "csp_BiliAmns",
-        "kind": "alias",
-        "aliasApi": "csp_Bili",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "1ecc1f46b354338f1f6d40f09e1d7e880e13bc948167994a667b18ea4edce819"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
-        "key": "BiliXiqu",
-        "api": "csp_BiliAmns",
-        "kind": "alias",
-        "aliasApi": "csp_Bili",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "d7cacc92f7376f0f106e7579699ee0c34845ad29c86a83b6828962f952a673f9"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
-        "key": "BiliSer",
-        "api": "csp_BiliAmns",
-        "kind": "alias",
-        "aliasApi": "csp_Bili",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "715e50096b653cc074f5a628ce27c478570dad477c42d698aa349f6a1758a065"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
-        "key": "BiliXxue",
-        "api": "csp_BiliAmns",
-        "kind": "alias",
-        "aliasApi": "csp_Bili",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "2d6d8dfa653b5200ac2757982d923f4900ff4d1454c0bf4eef08eb9d4342c7d1"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
-        "key": "BiliCzong",
-        "api": "csp_BiliAmns",
-        "kind": "alias",
-        "aliasApi": "csp_Bili",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "885e905b4de3cea9979727eb5eda7462a9db20d39c34c31f2bfacd44f14ef877"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
-        "key": "BiliGzong",
-        "api": "csp_BiliAmns",
-        "kind": "alias",
-        "aliasApi": "csp_Bili",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "cd66827971e84231e53b9fd62c834f6361294fb8b8d3600e2e652cce2127274c"
         ],
         "features": [
           "home",

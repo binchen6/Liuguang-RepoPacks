@@ -1,7 +1,7 @@
 {
   "id": "xiaohuban-desktop",
   "name": "小虎斑仓库适配包",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "按仓库独立导入；按仓库身份兼容备用网址，重复规则比较并复用。包含受限说明，不代表全站可播放。",
   "restrictToRepository": true,
   "matchHosts": [
@@ -167,14 +167,14 @@
       "api": "csp_DoubanCAT",
       "kind": "info",
       "title": "导航|万事顺遂",
-      "message": "仓库类名映射到 csp_Douban；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "提醒",
       "api": "csp_Douban2",
       "kind": "info",
       "title": "仅用作学习交流使用，请于24小时之内进行清除",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "测试",
@@ -215,7 +215,7 @@
       "api": "csp_BiliCAT",
       "kind": "info",
       "title": "B站|点播",
-      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "acfun",
@@ -271,63 +271,63 @@
       "api": "csp_MoggCAT",
       "kind": "info",
       "title": "虎斑|4k网盘",
-      "message": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
     },
     {
       "key": "傻样",
       "api": "csp_MoggCAT",
       "kind": "info",
       "title": "傻样|4k网盘",
-      "message": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
     },
     {
       "key": "玩偶哥哥",
       "api": "csp_WoggCAT",
       "kind": "info",
       "title": "玩偶|4k网盘",
-      "message": "仓库类名映射到 csp_Wogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
     },
     {
       "key": "P123",
       "api": "csp_MoggCAT",
       "kind": "info",
       "title": "木偶|4k网盘",
-      "message": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
     },
     {
       "key": "蜡笔",
       "api": "csp_MoggCAT",
       "kind": "info",
       "title": "蜡笔|4k网盘",
-      "message": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
     },
     {
       "key": "多多",
       "api": "csp_MoggCAT",
       "kind": "info",
       "title": "多多|4k网盘",
-      "message": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
     },
     {
       "key": "ou多",
       "api": "csp_MoggCAT",
       "kind": "info",
       "title": "讴歌|4k网盘",
-      "message": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
     },
     {
       "key": "八零",
       "api": "csp_MoggCAT",
       "kind": "info",
       "title": "八零|4k网盘",
-      "message": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
     },
     {
       "key": "二小",
       "api": "csp_MoggCAT",
       "kind": "info",
       "title": "二小|4k网盘",
-      "message": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
     },
     {
       "key": "yuemi",
@@ -481,14 +481,14 @@
       "api": "csp_HBGuaZiCAT",
       "kind": "info",
       "title": "瓜子|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "葵花",
       "api": "csp_HBGuaZiCAT",
       "kind": "info",
       "title": "葵花|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "灵虎",
@@ -733,7 +733,7 @@
       "api": "csp_HBPQCAT",
       "kind": "info",
       "title": "修罗|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "旺旺",
@@ -775,7 +775,7 @@
       "api": "csp_HBcms10CAT",
       "kind": "info",
       "title": "暴风|网站",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "客户端现有路由：HttpSpiderProvider；接口状态另见实测记录。"
     },
     {
       "key": "maoyan",
@@ -796,35 +796,35 @@
       "api": "csp_HBPQCAT",
       "kind": "info",
       "title": "234|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "三九",
       "api": "csp_HBPQCAT",
       "kind": "info",
       "title": "三九|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "三四",
       "api": "csp_HBPQCAT",
       "kind": "info",
       "title": "三四|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "雪糕",
       "api": "csp_HBPQCAT",
       "kind": "info",
       "title": "雪糕|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "永乐",
       "api": "csp_HBPQCAT",
       "kind": "info",
       "title": "永乐|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "hanjudada",
@@ -845,7 +845,7 @@
       "api": "csp_HBcms10CAT",
       "kind": "info",
       "title": "小猫|网站",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "客户端现有路由：HttpSpiderProvider；接口状态另见实测记录。"
     },
     {
       "key": "tenteng",
@@ -1182,26 +1182,6 @@
     "schemaVersion": 1,
     "sites": [
       {
-        "key": "drpy_js_豆瓣",
-        "api": "csp_DoubanCAT",
-        "kind": "alias",
-        "aliasApi": "csp_Douban",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "5b17b1e796b3dd9f2ed6fe04763ede9757b2afd8839292414ca952420ed0266e"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
         "key": "biliys",
         "api": "csp_HBBiliYSCAT",
         "kind": "alias",
@@ -1212,206 +1192,6 @@
         ],
         "reuseIdentities": [
           "ac2b4b262c8a59431d4d2a397cd8537af5a2eb12cd9e78829e915c8d55b975b8"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
-        "key": "bili",
-        "api": "csp_BiliCAT",
-        "kind": "alias",
-        "aliasApi": "csp_Bili",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "91ad262465c6f6557f13d2f277969c12ecc2bd8598ccd69fe188475991551b53"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
-        "key": "网盘虎斑",
-        "api": "csp_MoggCAT",
-        "kind": "alias",
-        "aliasApi": "csp_Mogg",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "9630fae7a821cf2c76b4e3e672bae5b5572ea5527b3dda2e2e3f661ffe61afaf"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
-        "key": "傻样",
-        "api": "csp_MoggCAT",
-        "kind": "alias",
-        "aliasApi": "csp_Mogg",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "b1613cb3afabd07ae794fdce2f60895eb6febe85c396a2cd1322890b23aa15e0"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
-        "key": "玩偶哥哥",
-        "api": "csp_WoggCAT",
-        "kind": "alias",
-        "aliasApi": "csp_Wogg",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "9aa7168b885a02045fe87154818511938b53a1fc7802a6bcdbd91488c5687263"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
-        "key": "P123",
-        "api": "csp_MoggCAT",
-        "kind": "alias",
-        "aliasApi": "csp_Mogg",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "a8d592c5c6b44d0c41f08d530ff3bd96ebc4e5660bb22742e16ddbb7f4217261"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
-        "key": "蜡笔",
-        "api": "csp_MoggCAT",
-        "kind": "alias",
-        "aliasApi": "csp_Mogg",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "e46cdfcbb65573f276636cb74c7bb956ab62753f8bb51cbe6d974b59936be0a5"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
-        "key": "多多",
-        "api": "csp_MoggCAT",
-        "kind": "alias",
-        "aliasApi": "csp_Mogg",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "3a736f9c6cd5eccfbee34c9ff8430762d271e81f157c93aaf73049d0a7674af0"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
-        "key": "ou多",
-        "api": "csp_MoggCAT",
-        "kind": "alias",
-        "aliasApi": "csp_Mogg",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "ac45873fb52b754ff5df934156a0236ae499155bf437424e24b3d961cb593647"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
-        "key": "八零",
-        "api": "csp_MoggCAT",
-        "kind": "alias",
-        "aliasApi": "csp_Mogg",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "1bea1d42c6d98b82f8423aadfdd605ecb995097debc61ba639e03cbc06bf331c"
-        ],
-        "features": [
-          "home",
-          "category",
-          "search",
-          "detail",
-          "play"
-        ]
-      },
-      {
-        "key": "二小",
-        "api": "csp_MoggCAT",
-        "kind": "alias",
-        "aliasApi": "csp_Mogg",
-        "requires": [
-          "pack-extensions-v1",
-          "rule-reuse-v1"
-        ],
-        "reuseIdentities": [
-          "fbe21f615f80218ff6519bdeb2a0f5efc16fb9e545a4c10b8e8305c67f745b9d"
         ],
         "features": [
           "home",

@@ -4,17 +4,23 @@
 
 客户端从 [`manifest.json`](manifest.json) 拉取索引，导入仓库时按主机、指纹或站点签名自动匹配、经 SHA-256 校验后热启用对应适配包。**每个仓库一个独立 ZIP**，支持在线自动更新与本地离线导入。
 
-## 当前官方索引（v1.0.2 · 七仓 640 条规则）
+## 1.0.3 更新
+
+与流光影院 2.2.2-beta.6 内置资源一致。肥猫 2 条、潇洒 12 条、小虎斑 22 条、嗷呜 9 条、王二小 3 条站点记录有调整，含路由说明变化。摸鱼与饭太硬同步版本，规则保持不变。包中不包含新可执行文件，原有脚本未变。
+
+覆盖表记录生成时的目录映射，客户端 C# 播放实现优先。不能由条目状态推断某部影片可播放。八站的会话、签名与线路限制见 [主程序实测](https://github.com/binchen6/Liuguang-Cinema/blob/v2.2.2-beta.6/docs/项目经验/复验/native-eight-2026-12-12.md)。
+
+## 当前官方索引（v1.0.3 · 七仓 640 条规则）
 
 | 包 ID | 适配仓库 | 版本 | 条目 | 入口 / 识别方式 |
 | :--- | :--- | :---: | ---: | :--- |
-| `feimao-desktop` | 肥猫 | `1.0.2` | 41 | `肥猫.net` + 指纹/签名 |
-| `moyu-desktop` | 摸鱼 | `1.0.2` | 104 | `www.y456y.com` + 指纹/签名（`aliases.y456y` 兼容旧 ID） |
-| `xiaosa-desktop` | 潇洒 | `1.0.2` | 116 | 共享主机，按指纹/站点签名匹配 |
-| `xiaohuban-desktop` | 小虎斑 | `1.0.2` | 146 | `hb.小虎斑.site` + 指纹/签名 |
-| `fantaitang` | 饭太硬 | `1.0.2` | 50 | `饭太硬.cc` / `饭太硬.net` / `fty.888484.xyz` + 指纹/签名 |
-| `aowu-desktop` | 嗷呜 | `1.0.2` | 85 | `itv666.cc` + 指纹/签名 |
-| `wangerxiao-desktop` | 王二小 | `1.0.2` | 98 | `new.王二小放牛娃.top` + 指纹/签名 |
+| `feimao-desktop` | 肥猫 | `1.0.3` | 41 | `肥猫.net` + 指纹/签名 |
+| `moyu-desktop` | 摸鱼 | `1.0.3` | 104 | `www.y456y.com` + 指纹/签名（`aliases.y456y` 兼容旧 ID） |
+| `xiaosa-desktop` | 潇洒 | `1.0.3` | 116 | 共享主机，按指纹/站点签名匹配 |
+| `xiaohuban-desktop` | 小虎斑 | `1.0.3` | 146 | `hb.小虎斑.site` + 指纹/签名 |
+| `fantaitang` | 饭太硬 | `1.0.3` | 50 | `饭太硬.cc` / `饭太硬.net` / `fty.888484.xyz` + 指纹/签名 |
+| `aowu-desktop` | 嗷呜 | `1.0.3` | 85 | `itv666.cc` + 指纹/签名 |
+| `wangerxiao-desktop` | 王二小 | `1.0.3` | 98 | `new.王二小放牛娃.top` + 指纹/签名 |
 
 - 逐站分类见 [`docs/reference-site-coverage.json`](docs/reference-site-coverage.json)。**条目数包含受限说明卡，不代表全站可播放**。
 - 历史 `packs/y456y` 源码与 [`v1.0.0`](https://github.com/binchen6/Liuguang-RepoPacks/releases/tag/v1.0.0) 附件永久保留，旧客户端链接继续可用。

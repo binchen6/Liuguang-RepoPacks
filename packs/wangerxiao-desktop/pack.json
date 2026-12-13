@@ -1,7 +1,7 @@
 {
   "id": "wangerxiao-desktop",
   "name": "王二小仓库适配包",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "按仓库独立导入；按仓库身份兼容备用网址，重复规则比较并复用。包含受限说明，不代表全站可播放。",
   "restrictToRepository": true,
   "matchHosts": [
@@ -119,14 +119,14 @@
       "api": "csp_NewDouBanGuard",
       "kind": "info",
       "title": "🐮【免费分享】🐮",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "Doubanaaaa",
       "api": "csp_NewDouBanGuard",
       "kind": "info",
       "title": "🐮【更新日期:20261203-1】🐮",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "Wexconfig",
@@ -266,7 +266,7 @@
       "api": "csp_WexAiGuaZiGuard",
       "kind": "info",
       "title": "💥瓜子┃秒播💥",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
     },
     {
       "key": "WexAiGuLu",

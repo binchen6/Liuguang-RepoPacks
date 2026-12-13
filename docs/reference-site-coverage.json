@@ -69,7 +69,7 @@
     "api": "csp_AppRJ",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：UniversalProtocolVodProvider；接口状态另见实测记录。"
+    "reason": "客户端现有路由：ReboVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "肥猫",
@@ -193,9 +193,9 @@
     "key": "csp_Gz360",
     "name": "🍉┃瓜子┃影视",
     "api": "csp_Gz360",
-    "status": "restricted",
+    "status": "native",
     "pack": "feimao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "肥猫",
@@ -1347,7 +1347,7 @@
     "api": "csp_AppRJ",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：UniversalProtocolVodProvider；接口状态另见实测记录。"
+    "reason": "客户端现有路由：ReboVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "潇洒",
@@ -1534,9 +1534,9 @@
     "key": "哔哩视频",
     "name": "哔哩 • 视频",
     "api": "csp_BiliYS",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "潇洒",
@@ -1561,63 +1561,63 @@
     "key": "快映",
     "name": "快映 • 4K",
     "api": "csp_PanWebShare",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
   },
   {
     "repository": "潇洒",
     "key": "木偶",
     "name": "木偶 • 4K",
     "api": "csp_PanWebShare",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
   },
   {
     "repository": "潇洒",
     "key": "蜡笔",
     "name": "蜡笔 • 4K",
     "api": "csp_PanWebShare",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
   },
   {
     "repository": "潇洒",
     "key": "闪电",
     "name": "闪电 • 4K",
     "api": "csp_PanWebShare",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
   },
   {
     "repository": "潇洒",
     "key": "多多",
     "name": "多多 • 4K",
     "api": "csp_PanWebShare",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
   },
   {
     "repository": "潇洒",
     "key": "虎斑",
     "name": "虎斑 • 4K",
     "api": "csp_PanWebShare",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
   },
   {
     "repository": "潇洒",
     "key": "花卷",
     "name": "花卷 • 4K",
     "api": "csp_PanWebShareHJ",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
   },
   {
     "repository": "潇洒",
@@ -1777,9 +1777,9 @@
     "key": "果果短剧",
     "name": "果果 • 短剧",
     "api": "csp_XBPQ",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "潇洒",
@@ -1831,9 +1831,9 @@
     "key": "瓜子影视",
     "name": "瓜子 • 影视",
     "api": "csp_Gz360",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "潇洒",
@@ -1885,9 +1885,9 @@
     "key": "番社动漫",
     "name": "番社 • 动漫",
     "api": "csp_XBPQ",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "潇洒",
@@ -2353,18 +2353,18 @@
     "key": "drpy_js_豆瓣",
     "name": "导航|万事顺遂",
     "api": "csp_DoubanCAT",
-    "status": "alias",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_Douban；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
     "key": "提醒",
     "name": "仅用作学习交流使用，请于24小时之内进行清除",
     "api": "csp_Douban2",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
@@ -2416,9 +2416,9 @@
     "key": "bili",
     "name": "B站|点播",
     "api": "csp_BiliCAT",
-    "status": "alias",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
@@ -2488,81 +2488,81 @@
     "key": "网盘虎斑",
     "name": "虎斑|4k网盘",
     "api": "csp_MoggCAT",
-    "status": "alias",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
     "key": "傻样",
     "name": "傻样|4k网盘",
     "api": "csp_MoggCAT",
-    "status": "alias",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
     "key": "玩偶哥哥",
     "name": "玩偶|4k网盘",
     "api": "csp_WoggCAT",
-    "status": "alias",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_Wogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
     "key": "P123",
     "name": "木偶|4k网盘",
     "api": "csp_MoggCAT",
-    "status": "alias",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
     "key": "蜡笔",
     "name": "蜡笔|4k网盘",
     "api": "csp_MoggCAT",
-    "status": "alias",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
     "key": "多多",
     "name": "多多|4k网盘",
     "api": "csp_MoggCAT",
-    "status": "alias",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
     "key": "ou多",
     "name": "讴歌|4k网盘",
     "api": "csp_MoggCAT",
-    "status": "alias",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
     "key": "八零",
     "name": "八零|4k网盘",
     "api": "csp_MoggCAT",
-    "status": "alias",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
     "key": "二小",
     "name": "二小|4k网盘",
     "api": "csp_MoggCAT",
-    "status": "alias",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_Mogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
@@ -2758,18 +2758,18 @@
     "key": "HBGuaZi",
     "name": "瓜子|软件",
     "api": "csp_HBGuaZiCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
     "key": "葵花",
     "name": "葵花|软件",
     "api": "csp_HBGuaZiCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
@@ -3082,9 +3082,9 @@
     "key": "d'd",
     "name": "修罗|网站",
     "api": "csp_HBPQCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
@@ -3136,9 +3136,9 @@
     "key": "暴风",
     "name": "暴风|网站",
     "api": "csp_HBcms10CAT",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "客户端现有路由：HttpSpiderProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
@@ -3163,45 +3163,45 @@
     "key": "234XBPQ",
     "name": "234|网站",
     "api": "csp_HBPQCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
     "key": "三九",
     "name": "三九|网站",
     "api": "csp_HBPQCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
     "key": "三四",
     "name": "三四|网站",
     "api": "csp_HBPQCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
     "key": "雪糕",
     "name": "雪糕|网站",
     "api": "csp_HBPQCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
     "key": "永乐",
     "name": "永乐|网站",
     "api": "csp_HBPQCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
@@ -3226,9 +3226,9 @@
     "key": "小猫",
     "name": "小猫|网站",
     "api": "csp_HBcms10CAT",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "客户端现有路由：HttpSpiderProvider；接口状态另见实测记录。"
   },
   {
     "repository": "小虎斑",
@@ -4117,9 +4117,9 @@
     "key": "Douban",
     "name": "🔥┃豆瓣┃推荐",
     "api": "csp_DoubanAmns",
-    "status": "alias",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "仓库类名映射到 csp_Douban；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "嗷呜",
@@ -4423,9 +4423,9 @@
     "key": "Guazi",
     "name": "🚀┃瓜子┃秒播",
     "api": "csp_GuaziAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "嗷呜",
@@ -4711,63 +4711,63 @@
     "key": "BiliHeji",
     "name": "🎉┃合集┃哔哩",
     "api": "csp_BiliAmns",
-    "status": "alias",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "嗷呜",
     "key": "BiliGequ",
     "name": "🎉┃歌曲┃哔哩",
     "api": "csp_BiliAmns",
-    "status": "alias",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "嗷呜",
     "key": "BiliXiqu",
     "name": "🎉┃戏曲┃哔哩",
     "api": "csp_BiliAmns",
-    "status": "alias",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "嗷呜",
     "key": "BiliSer",
     "name": "📚┃少儿┃教育",
     "api": "csp_BiliAmns",
-    "status": "alias",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "嗷呜",
     "key": "BiliXxue",
     "name": "📚┃小学┃教育",
     "api": "csp_BiliAmns",
-    "status": "alias",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "嗷呜",
     "key": "BiliCzong",
     "name": "📚┃初中┃教育",
     "api": "csp_BiliAmns",
-    "status": "alias",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "嗷呜",
     "key": "BiliGzong",
     "name": "📚┃高中┃教育",
     "api": "csp_BiliAmns",
-    "status": "alias",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "嗷呜",
@@ -4882,18 +4882,18 @@
     "key": "Douban",
     "name": "🐮【免费分享】🐮",
     "api": "csp_NewDouBanGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "王二小",
     "key": "Doubanaaaa",
     "name": "🐮【更新日期:20261203-1】🐮",
     "api": "csp_NewDouBanGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "王二小",
@@ -5071,9 +5071,9 @@
     "key": "WexAiGuaZi",
     "name": "💥瓜子┃秒播💥",
     "api": "csp_WexAiGuaZiGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
   },
   {
     "repository": "王二小",

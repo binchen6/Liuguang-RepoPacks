@@ -1,7 +1,7 @@
 {
   "id": "fantaitang",
   "name": "饭太硬桌面适配包",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "按仓库独立导入；按仓库身份兼容备用网址，重复规则比较并复用。包含受限说明，不代表全站可播放。",
   "restrictToRepository": true,
   "matchHosts": [
