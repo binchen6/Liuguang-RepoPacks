@@ -1,8 +1,8 @@
 {
   "id": "moyu-desktop",
   "name": "摸鱼仓库适配包",
-  "version": "1.0.3",
-  "description": "按仓库独立导入；按仓库身份兼容备用网址，重复规则比较并复用。包含受限说明，不代表全站可播放。",
+  "version": "1.0.4",
+  "description": "按仓库身份匹配规则，优先使用客户端可用接口。受限条目保留原因，不参与检索。",
   "restrictToRepository": true,
   "matchHosts": [
     "www.y456y.com"
@@ -125,35 +125,35 @@
       "api": "csp_PianDan",
       "kind": "info",
       "title": "🌕️┆片单┆精选",
-      "message": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "YGP",
       "api": "csp_YGP",
       "kind": "info",
       "title": "🔔┆新片┆预告",
-      "message": "客户端现有路由：YgpVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "FishConfig",
       "api": "csp_FishConfig",
       "kind": "info",
       "title": "🍼┆设置┆中心",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "工具入口，按功能打开对应页面。"
     },
     {
       "key": "Local",
       "api": "csp_Local",
       "kind": "info",
       "title": "📁┆文件┆浏览",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "工具入口，按功能打开对应页面。"
     },
     {
       "key": "ALLLive",
       "api": "csp_ALLLive",
       "kind": "info",
       "title": "🌟┆星河┆共影",
-      "message": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "api": "csp_HonHon",
@@ -167,7 +167,7 @@
       "api": "csp_Bili",
       "kind": "info",
       "title": "🎨┆笔触┆琉璃",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "api": "csp_FishPs",
@@ -180,105 +180,105 @@
       "api": "csp_Wogg",
       "kind": "info",
       "title": "👽️┆玩偶┆4K",
-      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "FishMuou",
       "api": "csp_FishCloud",
       "kind": "info",
       "title": "🪵┆木偶┆4K",
-      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "bl",
       "api": "csp_App88",
       "kind": "info",
       "title": "🤪┆摆烂┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "jz",
       "api": "csp_App88",
       "kind": "info",
       "title": "🍵┆煮雪┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "hy",
       "api": "csp_App88",
       "kind": "info",
       "title": "🌼┆棠梨┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "KaiFan",
       "api": "csp_KaiFan",
       "kind": "info",
       "title": "🍚┆开饭┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "XieHui",
       "api": "csp_XieHui",
       "kind": "info",
       "title": "🫖┆歇会┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "shangtou",
       "api": "csp_ShangTou",
       "kind": "info",
       "title": "🫠┆上头┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "FaDai",
       "api": "csp_FaDai",
       "kind": "info",
       "title": "😶┆发呆┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "HuangYou",
       "api": "csp_HuangYou",
       "kind": "info",
       "title": "🚶┆晃悠┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "SuiYuan",
       "api": "csp_SuiYuan",
       "kind": "info",
       "title": "🍂┆随缘┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "TangPing",
       "api": "csp_TangPing",
       "kind": "info",
       "title": "🛋️┆躺平┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "LaiChuang",
       "api": "csp_LaiChuang",
       "kind": "info",
       "title": "🛏️┆赖床┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "bandeng",
       "api": "csp_BanDeng",
       "kind": "info",
       "title": "🪑┆板凳┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "xiaozuo",
       "api": "csp_DengFeng",
       "kind": "info",
       "title": "🍃┆等风┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "api": "csp_KanJu",
@@ -292,49 +292,49 @@
       "api": "csp_App88",
       "kind": "info",
       "title": "🦉┆夜猫┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "拼图",
       "api": "csp_NiuLai",
       "kind": "info",
       "title": "🧩┆拼图┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "嗑剧",
       "api": "csp_NiuLai",
       "kind": "info",
       "title": "🍿┆嗑剧┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "凝光",
       "api": "csp_NiuLai",
       "kind": "info",
       "title": "✨┆凝光┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "素笺",
       "api": "csp_NiuLai",
       "kind": "info",
       "title": "📜┆素笺┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "长泽",
       "api": "csp_App88",
       "kind": "info",
       "title": "🏞️┆长泽┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "云岫",
       "api": "csp_NiuLai",
       "kind": "info",
       "title": "⛰️┆云岫┆4K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "api": "csp_FishHxq",
@@ -347,7 +347,7 @@
       "api": "csp_Kan360",
       "kind": "info",
       "title": "🫐┆三六┆影视",
-      "message": "客户端现有路由：UniversalProtocolVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "api": "csp_AppRJ",
@@ -361,77 +361,77 @@
       "api": "csp_NiuLai",
       "kind": "info",
       "title": "🎋┆竹隐┆APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "玉阶",
       "api": "csp_NiuLai",
       "kind": "info",
       "title": "🏛️┆玉阶┆APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "香篆",
       "api": "csp_NiuLai",
       "kind": "info",
       "title": "🪔┆香篆┆APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "兰芷",
       "api": "csp_AppUn",
       "kind": "info",
       "title": "🌷┆兰芷┆APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "疏影",
       "api": "csp_AppUn",
       "kind": "info",
       "title": "🌺┆疏影┆APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "枕霜",
       "api": "csp_AppUn",
       "kind": "info",
       "title": "❄️┆枕霜┆APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "观澜",
       "api": "csp_AppUn",
       "kind": "info",
       "title": "🌊┆观澜┆APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "孟葭",
       "api": "csp_AppUn",
       "kind": "info",
       "title": "🌿┆孟葭┆APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "南枝",
       "api": "csp_AppUn",
       "kind": "info",
       "title": "🌳┆南枝┆APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "沐辞",
       "api": "csp_AppUn",
       "kind": "info",
       "title": "💧┆沐辞┆APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "Libvio",
       "api": "csp_Libvio",
       "kind": "info",
       "title": "📺┆立播┆4K",
-      "message": "客户端现有路由：LibvioVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "api": "csp_KZN",
@@ -444,7 +444,7 @@
       "api": "csp_SeedHub",
       "kind": "info",
       "title": "🌱┆Seed┆4K",
-      "message": "客户端现有路由：SeedhubVodProvider；接口状态另见实测记录。"
+      "message": "如遇站点验证，请在客户端完成验证后重试。"
     },
     {
       "api": "csp_PanWebShare123",
@@ -458,7 +458,7 @@
       "api": "csp_PanWebShareGuangYa",
       "kind": "info",
       "title": "😉┆光鸭┆4K",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "api": "csp_Yidong4K",
@@ -471,56 +471,56 @@
       "api": "csp_WoNiu",
       "kind": "info",
       "title": "🐌┆蜗牛┆4K",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Qiwei",
       "api": "csp_Qiwei",
       "kind": "info",
       "title": "🌈┆七味┆4K",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "gying",
       "api": "csp_Gying",
       "kind": "info",
       "title": "👀┆观影┆4K",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "FishDuoduo",
       "api": "csp_FishCloud",
       "kind": "info",
       "title": "🍀┆多多┆4K",
-      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Fishhuajuan",
       "api": "csp_FishCloud",
       "kind": "info",
       "title": "🌸┆花卷┆4K",
-      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "FishHuban",
       "api": "csp_FishCloud",
       "kind": "info",
       "title": "🐅┆虎斑┆4K",
-      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Fishshayang",
       "api": "csp_FishCloud",
       "kind": "info",
       "title": "🤭┆傻样┆4K",
-      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Fishgege",
       "api": "csp_FishCloud",
       "kind": "info",
       "title": "💫┆八零┆4K",
-      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "api": "csp_ShuangXing",
@@ -599,28 +599,28 @@
       "api": "csp_Wwys",
       "kind": "info",
       "title": "🍙┆糯米┆影视",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "CZ",
       "api": "csp_CZ",
       "kind": "info",
       "title": "🏭┆厂长┆影视",
-      "message": "客户端现有路由：ChangZhangVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "wencai",
       "api": "csp_WenCai",
       "kind": "info",
       "title": "✏️┆文才┆影视",
-      "message": "客户端现有路由：JpysVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Guazi",
       "api": "csp_Guazi",
       "kind": "info",
       "title": "🍉┆瓜子┆影视",
-      "message": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "api": "csp_TvDy",
@@ -664,7 +664,7 @@
       "api": "csp_SaoHuo",
       "kind": "info",
       "title": "🌶️┆骚火┆影视",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "api": "csp_Duboku",
@@ -708,35 +708,35 @@
       "api": "csp_DJHub",
       "kind": "info",
       "title": "🎭┆短剧┆聚合",
-      "message": "客户端现有路由：ShortDramaVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "AppGhg_ghg",
       "api": "csp_AppGhg",
       "kind": "info",
       "title": "🪁┆纸鸢┆动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "dadun",
       "api": "csp_DaDun",
       "kind": "info",
       "title": "😴┆打盹┆动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "XingHui",
       "api": "csp_XingHui",
       "kind": "info",
       "title": "🌠┆星绘┆动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "FanShu",
       "api": "csp_FanShu",
       "kind": "info",
       "title": "🍠┆番薯┆动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "api": "csp_XgAnime",
@@ -772,42 +772,42 @@
       "api": "csp_AppGet",
       "kind": "info",
       "title": "🕺┆曼波┆动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "Gugu",
       "api": "csp_AppGet",
       "kind": "info",
       "title": "🐤┆咕咕┆动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。"
     },
     {
       "key": "Jianpian",
       "api": "csp_Jianpian",
       "kind": "info",
       "title": "🧲┆荐片┆磁力",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Xb6v",
       "api": "csp_Xb6v",
       "kind": "info",
       "title": "🔋┆6V┆磁力",
-      "message": "客户端现有路由：Xb6vVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "JSo",
       "api": "csp_JSo",
       "kind": "info",
       "title": "🐾┆珈珈┆搜索",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Tiu6",
       "api": "csp_Tiu6",
       "kind": "info",
       "title": "🍭┆Tiu6┆搜索",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "api": "csp_Buguyy",
@@ -926,7 +926,7 @@
       "api": "csp_TuXiaoBei",
       "kind": "info",
       "title": "🐰┆小兔┆少儿",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "api": "csp_BeiLeHu",
@@ -961,56 +961,56 @@
       "api": "csp_Bili",
       "kind": "info",
       "title": "🧒┆少儿┆教育",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "小学课堂",
       "api": "csp_Bili",
       "kind": "info",
       "title": "📚┆小学┆课堂",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "初中课堂",
       "api": "csp_Bili",
       "kind": "info",
       "title": "📐┆初中┆课堂",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "高中教育",
       "api": "csp_Bili",
       "kind": "info",
       "title": "🎓┆高中┆课堂",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "BiliHeji",
       "api": "csp_Bili",
       "kind": "info",
       "title": "🎉┆笔璃┆合集",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "BiliGequ",
       "api": "csp_Bili",
       "kind": "info",
       "title": "🎉┆笔璃┆歌曲",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Kanqiu",
       "api": "csp_Kanqiu",
       "kind": "info",
       "title": "⚽┆看球┆体育",
-      "message": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Sir88",
       "api": "csp_Sir88",
       "kind": "info",
       "title": "🏟️┆超全┆体育",
-      "message": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "api": "csp_QiutongTY",
@@ -1095,14 +1095,14 @@
       "api": "csp_Market",
       "kind": "info",
       "title": "🛒┆网盘┆市场",
-      "message": "客户端现有路由：UniversalProtocolVodProvider；接口状态另见实测记录。"
+      "message": "工具入口，按功能打开对应页面。"
     },
     {
       "key": "push_agent",
       "api": "csp_Push",
       "kind": "info",
       "title": "💌┆推送┆接收",
-      "message": "客户端现有路由：PushVodProvider；接口状态另见实测记录。"
+      "message": "工具入口，按功能打开对应页面。"
     },
     {
       "api": "csp_FishDrive",
@@ -1115,7 +1115,7 @@
       "api": "csp_Wallpaper",
       "kind": "info",
       "title": "🖼️┆摸鱼┆壁纸库",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "工具入口，按功能打开对应页面。"
     }
   ],
   "extensions": {

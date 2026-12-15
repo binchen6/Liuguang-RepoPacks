@@ -6,7 +6,8 @@
     "api": "csp_Douban",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "肥猫",
@@ -15,25 +16,28 @@
     "api": "csp_YGP",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：YgpVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "肥猫",
     "key": "config",
     "name": "🐼┃配置┃中心",
     "api": "csp_Config",
-    "status": "restricted",
+    "status": "tool",
     "pack": "feimao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "肥猫",
     "key": "PanMarket",
     "name": "🐼┃网盘┃应用",
     "api": "csp_PanMarket",
-    "status": "restricted",
+    "status": "tool",
     "pack": "feimao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "肥猫",
@@ -42,25 +46,28 @@
     "api": "csp_Alllive",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "肥猫",
     "key": "csp_FeiMaoUC",
     "name": "⚡┃闪电┃优汐",
     "api": "csp_Duopan",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "feimao-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
     "key": "csp_Duopan",
     "name": "🖍︎┃蜡笔┃影视",
     "api": "csp_Duopan",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "feimao-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
@@ -69,7 +76,8 @@
     "api": "csp_AppRJ",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：ReboVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
@@ -78,16 +86,18 @@
     "api": "csp_AppQi",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：AndroidAppVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
     "key": "干饭",
     "name": "🍚┃干饭┃APP",
     "api": "csp_AppDrama2",
-    "status": "restricted",
+    "status": "external",
     "pack": "feimao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "肥猫",
@@ -96,61 +106,68 @@
     "api": "csp_AppQi",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：AndroidAppVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
     "key": "行动",
     "name": "😌┃行动┃APP",
     "api": "csp_AppDrama2",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "feimao-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
     "key": "再来",
     "name": "✌️┃再来┃APP",
     "api": "csp_AppDrama2",
-    "status": "restricted",
+    "status": "external",
     "pack": "feimao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "肥猫",
     "key": "一碗",
     "name": "🥣┃一碗┃APP",
     "api": "csp_AppDrama2",
-    "status": "restricted",
+    "status": "external",
     "pack": "feimao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "肥猫",
     "key": "韩圈",
     "name": "⭕┃韩圈 ┃APP",
     "api": "csp_Hxq",
-    "status": "restricted",
+    "status": "external",
     "pack": "feimao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "肥猫",
     "key": "一起",
     "name": "👀┃一起┃APP",
     "api": "csp_AppYQK",
-    "status": "restricted",
+    "status": "external",
     "pack": "feimao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "肥猫",
     "key": "咕噜",
     "name": "🕊┃︎咕噜┃APP",
     "api": "csp_Gulu",
-    "status": "restricted",
+    "status": "external",
     "pack": "feimao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "肥猫",
@@ -159,7 +176,8 @@
     "api": "csp_AppGet",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：AndroidAppVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
@@ -168,25 +186,28 @@
     "api": "csp_Jpys",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：JpysVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
     "key": "荐片",
     "name": "🎬┃荐片┃影视",
     "api": "csp_Jianpian",
-    "status": "restricted",
+    "status": "external",
     "pack": "feimao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "通过目录桥读取，播放需要客户端支持。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
     "key": "csp_SaoHuo",
     "name": "🔥┃火火┃影视",
     "api": "csp_SaoHuo",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "feimao-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
@@ -195,7 +216,8 @@
     "api": "csp_Gz360",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
@@ -204,7 +226,8 @@
     "api": "csp_Czsapp",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：ChangZhangVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
@@ -213,7 +236,8 @@
     "api": "csp_SP360",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：UniversalProtocolVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
@@ -222,16 +246,18 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
     "key": "csp_Dm84",
     "name": "🤣┃动漫┃巴士",
     "api": "csp_Dm84",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "feimao-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
@@ -240,7 +266,8 @@
     "api": "csp_AppGet",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：AndroidAppVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
@@ -249,25 +276,28 @@
     "api": "csp_AppGet",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：AndroidAppVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
     "key": "csp_FirstAid",
     "name": "🚑┃急救┃教学",
     "api": "csp_FirstAid",
-    "status": "restricted",
+    "status": "native",
     "pack": "feimao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "肥猫",
     "key": "酷狗",
     "name": "🐾┃酷狗┃音乐",
     "api": "csp_Kugou",
-    "status": "restricted",
+    "status": "external",
     "pack": "feimao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "通过目录桥读取，播放需要客户端支持。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
@@ -276,7 +306,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
@@ -285,25 +316,28 @@
     "api": "csp_Kanqiu",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "肥猫",
     "key": "瓜子",
     "name": "🏀┃瓜子┃体育",
     "api": "csp_GuaziTY",
-    "status": "restricted",
+    "status": "external",
     "pack": "feimao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "肥猫",
     "key": "米搜",
     "name": "🌖┃米搜┃网盘",
     "api": "csp_MiSou",
-    "status": "restricted",
+    "status": "external",
     "pack": "feimao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "肥猫",
@@ -312,16 +346,18 @@
     "api": "csp_PanSearch",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：PanSearchVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
     "key": "儿童",
     "name": "📚┃儿童┃启蒙",
     "api": "script-or-http",
-    "status": "restricted",
+    "status": "external",
     "pack": "feimao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "肥猫",
@@ -330,7 +366,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
@@ -339,7 +376,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
@@ -348,7 +386,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
@@ -357,16 +396,18 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "肥猫",
     "key": "push_agent",
     "name": "QQ频道：肥猫宝贝",
     "api": "csp_Push",
-    "status": "native",
+    "status": "tool",
     "pack": "feimao-desktop",
-    "reason": "客户端现有路由：PushVodProvider；接口状态另见实测记录。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -375,7 +416,8 @@
     "api": "csp_PianDan",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -384,25 +426,28 @@
     "api": "csp_YGP",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：YgpVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "FishConfig",
     "name": "🍼┆设置┆中心",
     "api": "csp_FishConfig",
-    "status": "restricted",
+    "status": "tool",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
     "key": "Local",
     "name": "📁┆文件┆浏览",
     "api": "csp_Local",
-    "status": "restricted",
+    "status": "tool",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -411,16 +456,18 @@
     "api": "csp_ALLLive",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
     "key": "HonHon",
     "name": "🍅┆红红┆短剧",
     "api": "csp_HonHon",
-    "status": "generic-discovery",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -429,16 +476,18 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "FishPs",
     "name": "🐟┆鱼鱼┆盘搜",
     "api": "csp_FishPs",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -447,7 +496,8 @@
     "api": "csp_Wogg",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -456,7 +506,8 @@
     "api": "csp_FishCloud",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -465,7 +516,8 @@
     "api": "csp_App88",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -474,7 +526,8 @@
     "api": "csp_App88",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -483,7 +536,8 @@
     "api": "csp_App88",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -492,7 +546,8 @@
     "api": "csp_KaiFan",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -501,7 +556,8 @@
     "api": "csp_XieHui",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -510,7 +566,8 @@
     "api": "csp_ShangTou",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -519,7 +576,8 @@
     "api": "csp_FaDai",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -528,7 +586,8 @@
     "api": "csp_HuangYou",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -537,7 +596,8 @@
     "api": "csp_SuiYuan",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -546,7 +606,8 @@
     "api": "csp_TangPing",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -555,7 +616,8 @@
     "api": "csp_LaiChuang",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -564,7 +626,8 @@
     "api": "csp_BanDeng",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -573,16 +636,18 @@
     "api": "csp_DengFeng",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
     "key": "KanJu",
     "name": "🎬┆流映┆4K",
     "api": "csp_KanJu",
-    "status": "generic-discovery",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -591,7 +656,8 @@
     "api": "csp_App88",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -600,7 +666,8 @@
     "api": "csp_NiuLai",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -609,7 +676,8 @@
     "api": "csp_NiuLai",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -618,7 +686,8 @@
     "api": "csp_NiuLai",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -627,7 +696,8 @@
     "api": "csp_NiuLai",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -636,7 +706,8 @@
     "api": "csp_App88",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -645,16 +716,18 @@
     "api": "csp_NiuLai",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
     "key": "fishhxq",
     "name": "💃┆韩圈┆影视",
     "api": "csp_FishHxq",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -663,7 +736,8 @@
     "api": "csp_Kan360",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：UniversalProtocolVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -672,7 +746,8 @@
     "api": "csp_AppRJ",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：UniversalProtocolVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -681,7 +756,8 @@
     "api": "csp_NiuLai",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -690,7 +766,8 @@
     "api": "csp_NiuLai",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -699,7 +776,8 @@
     "api": "csp_NiuLai",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -708,7 +786,8 @@
     "api": "csp_AppUn",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -717,7 +796,8 @@
     "api": "csp_AppUn",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -726,7 +806,8 @@
     "api": "csp_AppUn",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -735,7 +816,8 @@
     "api": "csp_AppUn",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -744,7 +826,8 @@
     "api": "csp_AppUn",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -753,7 +836,8 @@
     "api": "csp_AppUn",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -762,7 +846,8 @@
     "api": "csp_AppUn",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -771,16 +856,18 @@
     "api": "csp_Libvio",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：LibvioVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "KZN",
     "name": "😋┆指南┆4K",
     "api": "csp_KZN",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -789,61 +876,68 @@
     "api": "csp_SeedHub",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：SeedhubVodProvider；接口状态另见实测记录。"
+    "reason": "如遇站点验证，请在客户端完成验证后重试。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "PanWebShare123",
     "name": "😎┆123┆4K",
     "api": "csp_PanWebShare123",
-    "status": "generic-discovery",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "PanWebShareGuangYa",
     "name": "😉┆光鸭┆4K",
     "api": "csp_PanWebShareGuangYa",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "moyu-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "Yidong4K",
     "name": "📶┆移动┆4K",
     "api": "csp_Yidong4K",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "WoNiu",
     "name": "🐌┆蜗牛┆4K",
     "api": "csp_WoNiu",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "moyu-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "Qiwei",
     "name": "🌈┆七味┆4K",
     "api": "csp_Qiwei",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "moyu-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "gying",
     "name": "👀┆观影┆4K",
     "api": "csp_Gying",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "moyu-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -852,7 +946,8 @@
     "api": "csp_FishCloud",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -861,7 +956,8 @@
     "api": "csp_FishCloud",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -870,7 +966,8 @@
     "api": "csp_FishCloud",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -879,7 +976,8 @@
     "api": "csp_FishCloud",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -888,43 +986,48 @@
     "api": "csp_FishCloud",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "ShuangXing",
     "name": "🌟┆双星┆4K",
     "api": "csp_ShuangXing",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "DianYingYunJi",
     "name": "☁️┆云集┆4K",
     "api": "csp_DianYingYunJi",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "VideoX",
     "name": "📺┆小北┆云视",
     "api": "csp_VideoX",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "Wwys",
     "name": "🍙┆糯米┆影视",
     "api": "csp_Wwys",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "moyu-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -933,7 +1036,8 @@
     "api": "csp_CZ",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：ChangZhangVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -942,7 +1046,8 @@
     "api": "csp_WenCai",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：JpysVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -951,34 +1056,38 @@
     "api": "csp_Guazi",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "TvDy",
     "name": "👼┆天堂┆影视",
     "api": "csp_TvDy",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "SaoHuo",
     "name": "🌶️┆骚火┆影视",
     "api": "csp_SaoHuo",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "moyu-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "Duboku",
     "name": "🎯┆独播┆影视",
     "api": "csp_Duboku",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -987,7 +1096,8 @@
     "api": "csp_DJHub",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：ShortDramaVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -996,7 +1106,8 @@
     "api": "csp_AppGhg",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -1005,7 +1116,8 @@
     "api": "csp_DaDun",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -1014,7 +1126,8 @@
     "api": "csp_XingHui",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -1023,16 +1136,18 @@
     "api": "csp_FanShu",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
     "key": "XgAnime",
     "name": "🍉┆西瓜┆动漫",
     "api": "csp_XgAnime",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -1041,7 +1156,8 @@
     "api": "csp_AppGet",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -1050,16 +1166,18 @@
     "api": "csp_AppGet",
     "status": "restricted",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "FishGuard 扩展配置已加密，暂缺可用的桌面目录。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
     "key": "Jianpian",
     "name": "🧲┆荐片┆磁力",
     "api": "csp_Jianpian",
-    "status": "restricted",
+    "status": "native",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -1068,79 +1186,88 @@
     "api": "csp_Xb6v",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：Xb6vVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "JSo",
     "name": "🐾┆珈珈┆搜索",
     "api": "csp_JSo",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "moyu-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "Tiu6",
     "name": "🍭┆Tiu6┆搜索",
     "api": "csp_Tiu6",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "moyu-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "Buguyy",
     "name": "🐦┆布谷┆音乐",
     "api": "csp_Buguyy",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "ChuXin",
     "name": "💕┆初心┆音乐",
     "api": "csp_ChuXin",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "aiting",
     "name": "🎧┆爱听┆音乐",
     "api": "csp_AiTingMusic",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "Music24bit",
     "name": "🎼┆无损┆音乐",
     "api": "csp_Music24bit",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "TuXiaoBei",
     "name": "🐰┆小兔┆少儿",
     "api": "csp_TuXiaoBei",
-    "status": "restricted",
+    "status": "native",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "BeiLeHu",
     "name": "🐯┆小虎┆少儿",
     "api": "csp_BeiLeHu",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -1149,7 +1276,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -1158,7 +1286,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -1167,7 +1296,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -1176,7 +1306,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -1185,7 +1316,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
@@ -1194,7 +1326,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -1203,7 +1336,8 @@
     "api": "csp_Kanqiu",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
@@ -1212,97 +1346,108 @@
     "api": "csp_Sir88",
     "status": "native",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
     "key": "QiutongTY",
     "name": "🏀┆球通┆体育",
     "api": "csp_QiutongTY",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
     "key": "GuaziTY",
     "name": "🥜┆瓜子┆体育",
     "api": "csp_GuaziTY",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
     "key": "919TY",
     "name": "🏅┆919┆体育",
     "api": "csp_C919TY",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
     "key": "TingBook",
     "name": "📻┆六月┆有声",
     "api": "csp_TingBook",
-    "status": "generic-discovery",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "TingBookJinXia",
     "name": "🎙️┆堇夏┆有声",
     "api": "csp_TingBookJinXia",
-    "status": "generic-discovery",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "TingYou",
     "name": "🎧┆听友┆有声",
     "api": "csp_TingYou",
-    "status": "legacy-rule",
+    "status": "rule",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "摸鱼",
     "key": "Market",
     "name": "🛒┆网盘┆市场",
     "api": "csp_Market",
-    "status": "native",
+    "status": "tool",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：UniversalProtocolVodProvider；接口状态另见实测记录。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
     "key": "push_agent",
     "name": "💌┆推送┆接收",
     "api": "csp_Push",
-    "status": "native",
+    "status": "tool",
     "pack": "moyu-desktop",
-    "reason": "客户端现有路由：PushVodProvider；接口状态另见实测记录。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
     "key": "Fishdrive",
     "name": "🐠┆摸鱼┆媒体库",
     "api": "csp_FishDrive",
-    "status": "legacy-rule",
+    "status": "tool",
     "pack": "moyu-desktop",
-    "reason": "保留既有摸鱼站点规则；本次未重新确认在线播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "摸鱼",
     "key": "Wallpaper",
     "name": "🖼️┆摸鱼┆壁纸库",
     "api": "csp_Wallpaper",
-    "status": "restricted",
+    "status": "tool",
     "pack": "moyu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
@@ -1311,25 +1456,28 @@
     "api": "csp_Douban",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "配置中心",
     "name": "配置 • 中心",
     "api": "csp_Config",
-    "status": "restricted",
+    "status": "tool",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "本地",
     "name": "本地 • 视频",
     "api": "csp_LocalFile",
-    "status": "restricted",
+    "status": "tool",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
@@ -1338,7 +1486,8 @@
     "api": "csp_YGP",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：YgpVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
@@ -1347,52 +1496,58 @@
     "api": "csp_AppRJ",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：ReboVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "未来",
     "name": "未来 • APP",
     "api": "csp_AppWL",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "快映fox",
     "name": "快映 • APP",
     "api": "csp_AppFox",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "一起影视",
     "name": "一起 • APP",
     "api": "csp_AppYQK",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "咕噜",
     "name": "咕噜 • APP",
     "api": "csp_Gulu",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "布布",
     "name": "布布 • APP",
     "api": "csp_YunDuo",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1401,79 +1556,88 @@
     "api": "csp_App3Q",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：UniversalProtocolVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "韩圈",
     "name": "韩圈 • APP",
     "api": "csp_Hxq",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "师兄",
     "name": "师兄 • APP",
     "api": "csp_AppV7",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "剧圈99",
     "name": "剧圈 • APP",
     "api": "csp_App99",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "半日99",
     "name": "半日 • APP",
     "api": "csp_App99",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "天堂",
     "name": "天堂 • APP",
     "api": "csp_AppDrama",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "橘汁",
     "name": "橘汁 • APP",
     "api": "csp_AppDrama",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "华谊",
     "name": "华谊 • APP",
     "api": "csp_AppDrama",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "苹果",
     "name": "苹果 • APP",
     "api": "csp_AppDrama",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
@@ -1482,7 +1646,8 @@
     "api": "csp_AppQi",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：AndroidAppVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1491,7 +1656,8 @@
     "api": "csp_AppQi",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：AndroidAppVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1500,7 +1666,8 @@
     "api": "csp_AppGet",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：AndroidAppVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1509,16 +1676,18 @@
     "api": "csp_AppGet",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：AndroidAppVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "ACFun",
     "name": "ACFun • 合集",
     "api": "csp_ACFun",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
@@ -1527,7 +1696,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1536,7 +1706,8 @@
     "api": "csp_BiliYS",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1545,7 +1716,8 @@
     "api": "csp_SP360",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：UniversalProtocolVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1554,7 +1726,8 @@
     "api": "csp_Wogg",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1563,7 +1736,8 @@
     "api": "csp_PanWebShare",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1572,7 +1746,8 @@
     "api": "csp_PanWebShare",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1581,7 +1756,8 @@
     "api": "csp_PanWebShare",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1590,7 +1766,8 @@
     "api": "csp_PanWebShare",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1599,7 +1776,8 @@
     "api": "csp_PanWebShare",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1608,7 +1786,8 @@
     "api": "csp_PanWebShare",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1617,7 +1796,8 @@
     "api": "csp_PanWebShareHJ",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1626,16 +1806,18 @@
     "api": "csp_SeedHub",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：SeedhubVodProvider；接口状态另见实测记录。"
+    "reason": "如遇站点验证，请在客户端完成验证后重试。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "七味",
     "name": "七味 • 4K",
     "api": "csp_Qiwei",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1644,133 +1826,148 @@
     "api": "csp_Libvio",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：LibvioVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "搬运",
     "name": "搬运 • 4K",
     "api": "csp_BanYunDao",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "指南",
     "name": "指南 • 4K",
     "api": "csp_4KZhinan",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "小丑",
     "name": "小丑 • 4K",
     "api": "csp_4KZhinan",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "茉莉",
     "name": "茉莉 • 4K",
     "api": "csp_HDmoli",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "爱盼",
     "name": "爱盼 • 4K",
     "api": "csp_AiPan",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "移动",
     "name": "移动 • 4K",
     "api": "csp_Yidong4K",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "即刻",
     "name": "即刻 • 4K",
     "api": "csp_Jike",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "双星",
     "name": "双星 • 4K",
     "api": "csp_ShuangXing",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "卡卡",
     "name": "卡卡 • 4K",
     "api": "csp_KKPan",
-    "status": "restricted",
+    "status": "tool",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "七猫短剧",
     "name": "七猫 • 短剧",
     "api": "csp_ShortQimao",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "河马短剧",
     "name": "河马 • 短剧",
     "api": "csp_ShortHema",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "围观短剧",
     "name": "围观 • 短剧",
     "api": "csp_ShortWeiguan",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "好看短剧",
     "name": "好看 • 短剧",
     "api": "csp_ShortHaokan",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "星芽短剧",
     "name": "星芽 • 短剧",
     "api": "csp_ShortXingya",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
@@ -1779,52 +1976,58 @@
     "api": "csp_XBPQ",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "看剧",
     "name": "看剧 • 影视",
     "api": "csp_KanJuAI",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "懂片",
     "name": "懂片 • 影视",
     "api": "csp_DongPian",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "星辰影视",
     "name": "星辰 • 影视",
     "api": "csp_XingChen",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "旺旺影视",
     "name": "旺旺 • 影视",
     "api": "csp_Wwys",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "独播影视",
     "name": "独播 • 影视",
     "api": "csp_Duboku",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
@@ -1833,7 +2036,8 @@
     "api": "csp_Gz360",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1842,7 +2046,8 @@
     "api": "csp_Czsapp",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：ChangZhangVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
@@ -1851,34 +2056,38 @@
     "api": "csp_Jpys",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：JpysVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "骚火影视",
     "name": "骚火 • 影视",
     "api": "csp_SaoHuo",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "爱看机器人",
     "name": "爱看 • 影视",
     "api": "csp_Ikanbot",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "1905",
     "name": "1905 • 影视",
     "api": "csp_Web1905",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
@@ -1887,358 +2096,398 @@
     "api": "csp_XBPQ",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "赏月动漫",
     "name": "赏月 • 动漫",
     "api": "csp_AnimeTsukimi",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "稀饭动漫",
     "name": "稀饭 • 动漫",
     "api": "csp_AnimeXifan",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "巴士动漫",
     "name": "巴士 • 动漫",
     "api": "csp_AnimeBashi",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "吉里动漫",
     "name": "吉里 • 动漫",
     "api": "csp_AnimeGiri",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "花子动漫",
     "name": "花子 • 动漫",
     "api": "csp_AnimeHuazi",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "漫国动漫",
     "name": "漫国 • 动漫",
     "api": "csp_AnimeGHG",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "荐片",
     "name": "荐片 • 磁力",
     "api": "csp_JianPian",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "New6v",
     "name": "New6V • 磁力",
     "api": "csp_New6v",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "美剧迷",
     "name": "美剧迷 • 磁力",
     "api": "csp_MeijuMi",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "迅雷吧",
     "name": "迅雷吧 • 磁力",
     "api": "csp_Xunlei8",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "电影港",
     "name": "电影港 • 磁力",
     "api": "csp_DianYingG",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "阿里云盘",
     "name": "阿里 • 云盘",
     "api": "csp_PanAli",
-    "status": "restricted",
+    "status": "tool",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "夸克网盘",
     "name": "夸克 • 网盘",
     "api": "csp_PanQuark",
-    "status": "restricted",
+    "status": "tool",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "UC网盘",
     "name": "UC • 网盘",
     "api": "csp_PanUC",
-    "status": "restricted",
+    "status": "tool",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "百度网盘",
     "name": "百度 • 网盘",
     "api": "csp_PanBaidu",
-    "status": "restricted",
+    "status": "tool",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "迅雷云盘",
     "name": "迅雷 • 云盘",
     "api": "csp_PanXunlei",
-    "status": "restricted",
+    "status": "tool",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "光鸭云盘",
     "name": "光鸭 • 云盘",
     "api": "csp_PanGuangya",
-    "status": "restricted",
+    "status": "tool",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "天翼云盘",
     "name": "天翼 • 云盘",
     "api": "csp_PanTianyi",
-    "status": "restricted",
+    "status": "tool",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "123云盘",
     "name": "123 • 云盘",
     "api": "csp_Pan123",
-    "status": "restricted",
+    "status": "tool",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "觅盘",
     "name": "觅盘 • 搜索",
     "api": "csp_MiPan",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "盘搜",
     "name": "盘搜 • 搜索",
     "api": "csp_PanSou",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "通过目录桥读取，播放需要客户端支持。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "酷乐",
     "name": "酷乐 • 搜索",
     "api": "csp_KuLe",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "百酷",
     "name": "百酷 • 搜索",
     "api": "csp_Baiku",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "趣盘",
     "name": "趣盘 • 搜索",
     "api": "csp_QuPanSo",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "88看球",
     "name": "88 • 看球",
     "api": "csp_Sports88",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "飞球体育",
     "name": "飞球 • 体育",
     "api": "csp_SportsFeiqiu",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "瓜子体育",
     "name": "瓜子 • 体育",
     "api": "csp_SportsGuazi",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "咖啡体育",
     "name": "咖啡 • 体育",
     "api": "csp_SportsKafei",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "球通体育",
     "name": "球通 • 体育",
     "api": "csp_SportQiutong",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "呦呦DJ",
     "name": "呦呦 • DJ",
     "api": "csp_Djuu",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "蜻蜓FM",
     "name": "蜻蜓 • FM",
     "api": "csp_QingtingFM",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "听友听书",
     "name": "听友 • 听书",
     "api": "csp_TingTingyou",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "世界听书",
     "name": "世界 • 听书",
     "api": "script-or-http",
-    "status": "script",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "堇夏听书",
     "name": "堇夏 • 听书",
     "api": "csp_TingJinxia",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "博看听书",
     "name": "博看 • 听书",
     "api": "csp_TingBokan",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "戏曲多多",
     "name": "戏曲 • 多多",
     "api": "csp_AppLY",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "童趣",
     "name": "童趣 • 儿童",
     "api": "csp_TongQu",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "兔小贝",
     "name": "兔小贝 • 儿童",
     "api": "csp_TuXiaoBei",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "潇洒",
     "key": "贝乐虎",
     "name": "贝乐虎 • 儿童",
     "api": "csp_BeiLeHu",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
@@ -2247,7 +2496,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
@@ -2256,7 +2506,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
@@ -2265,7 +2516,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
@@ -2274,7 +2526,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
@@ -2283,7 +2536,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
@@ -2292,7 +2546,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
@@ -2301,7 +2556,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
@@ -2310,7 +2566,8 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
@@ -2319,34 +2576,38 @@
     "api": "csp_Bili",
     "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "急救教学",
     "name": "急救 • 教学",
     "api": "csp_FirstAid",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "养生堂",
     "name": "养生 • 知识",
     "api": "csp_YST",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaosa-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "外部目录适配器默认关闭。仅对可信仓库启用。",
+    "searchByDefault": false
   },
   {
     "repository": "潇洒",
     "key": "push_agent",
     "name": "手机 • 推送",
     "api": "csp_Push",
-    "status": "native",
+    "status": "tool",
     "pack": "xiaosa-desktop",
-    "reason": "客户端现有路由：PushVodProvider；接口状态另见实测记录。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2355,7 +2616,8 @@
     "api": "csp_DoubanCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -2364,34 +2626,38 @@
     "api": "csp_Douban2",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "测试",
     "name": "应用|更新",
     "api": "csp_MarketCAT",
-    "status": "restricted",
+    "status": "tool",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "设置",
     "name": "网弹|设置",
     "api": "csp_ConfigCAT",
-    "status": "restricted",
+    "status": "tool",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "我的网盘",
     "name": "我的|网盘",
     "api": "csp_MyCloudCAT",
-    "status": "restricted",
+    "status": "tool",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2400,16 +2666,18 @@
     "api": "script-or-http",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：HttpSpiderProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "biliys",
     "name": "B站|影视",
     "api": "csp_HBBiliYSCAT",
-    "status": "alias",
+    "status": "rule",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -2418,70 +2686,78 @@
     "api": "csp_BiliCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "acfun",
     "name": "A站|点播",
     "api": "csp_HBACFunCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "livehuya",
     "name": "虎牙|直播",
     "api": "csp_HBLiveAiCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "livedouyu",
     "name": "斗鱼|直播",
     "api": "csp_HBLiveAiCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "livebili",
     "name": "哔哩|直播",
     "api": "csp_HBLiveAiCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "huya",
     "name": "虎丫|直播",
     "api": "csp_HBOttLiveCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "douyu",
     "name": "逗鱼|直播",
     "api": "csp_HBOttLiveCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "yy",
     "name": "YY|直播",
     "api": "csp_HBOttLiveCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -2490,7 +2766,8 @@
     "api": "csp_MoggCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -2499,7 +2776,8 @@
     "api": "csp_MoggCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -2508,7 +2786,8 @@
     "api": "csp_WoggCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -2517,7 +2796,8 @@
     "api": "csp_MoggCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -2526,7 +2806,8 @@
     "api": "csp_MoggCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -2535,7 +2816,8 @@
     "api": "csp_MoggCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -2544,7 +2826,8 @@
     "api": "csp_MoggCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -2553,7 +2836,8 @@
     "api": "csp_MoggCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -2562,16 +2846,18 @@
     "api": "csp_MoggCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "yuemi",
     "name": "粤迷|软件",
     "api": "csp_HBMaiDuiDuiCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2580,16 +2866,18 @@
     "api": "csp_HBmiaoKanCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "mahu",
     "name": "马猴|软件",
     "api": "csp_HBApp3QCAT",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -2598,97 +2886,108 @@
     "api": "csp_HBYunDuoCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "tiantang",
     "name": "天堂|软件",
     "api": "csp_HBAppDramaCAT",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "pingguo",
     "name": "苹果|软件",
     "api": "csp_HBAppDramaCAT",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "huayi",
     "name": "华谊|软件",
     "api": "csp_HBAppDramaCAT",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "juzhi",
     "name": "橘汁|软件",
     "api": "csp_HBAppDramaCAT",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "lanying",
     "name": "蓝鹰|软件",
     "api": "csp_HBAppQiCAT",
-    "status": "alias",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_AppQi；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "lanniao",
     "name": "蓝鸟|软件",
     "api": "csp_HBAppQiCAT",
-    "status": "alias",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_AppQi；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "hanquan",
     "name": "韩圈|软件",
     "api": "csp_HBHanQuanCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "juquan",
     "name": "剧圈|软件",
     "api": "csp_HBApp99CAT",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "banri",
     "name": "半日|软件",
     "api": "csp_HBApp99CAT",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "hema",
     "name": "河马|软件",
     "api": "csp_HBHeMaCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2697,7 +2996,8 @@
     "api": "csp_HBJuZhiCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2706,7 +3006,8 @@
     "api": "csp_HBLuoXueCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2715,7 +3016,8 @@
     "api": "csp_HBJuDaoCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2724,7 +3026,8 @@
     "api": "csp_HBBaoHuoCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2733,7 +3036,8 @@
     "api": "csp_HBShiXiongCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2742,16 +3046,18 @@
     "api": "csp_HBYiQiCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "独播",
     "name": "独播|软件",
     "api": "csp_DubokuCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -2760,7 +3066,8 @@
     "api": "csp_HBGuaZiCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -2769,25 +3076,28 @@
     "api": "csp_HBGuaZiCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "灵虎",
     "name": "灵虎|软件",
     "api": "csp_HBgetappCAT",
-    "status": "alias",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_AppGet；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "天天",
     "name": "天天|软件",
     "api": "csp_HBtiantianv3CAT",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -2796,7 +3106,8 @@
     "api": "csp_HBFanQieCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2805,7 +3116,8 @@
     "api": "csp_HBJXFCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2814,16 +3126,18 @@
     "api": "csp_HBLanLanCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "jianpian",
     "name": "荐片|软件",
     "api": "csp_JianpianCAT",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -2832,7 +3146,8 @@
     "api": "csp_HBXingYingCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2841,7 +3156,8 @@
     "api": "csp_HBXinShiXunCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2850,16 +3166,18 @@
     "api": "csp_HBMiNOCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "dongpian",
     "name": "懂片|软件",
     "api": "csp_HBDongPianCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2868,7 +3186,8 @@
     "api": "csp_HBDubkCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2877,16 +3196,18 @@
     "api": "csp_HBAppDramaCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "kanju",
     "name": "看剧|软件",
     "api": "csp_HBKanJuAICAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2895,7 +3216,8 @@
     "api": "csp_HBXinYunCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2904,7 +3226,8 @@
     "api": "csp_HBAppYBCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2913,7 +3236,8 @@
     "api": "csp_HBAppWLCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2922,7 +3246,8 @@
     "api": "csp_HBAppV7CAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2931,7 +3256,8 @@
     "api": "csp_HBAppV7CAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2940,7 +3266,8 @@
     "api": "csp_HBAppV7CAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2949,7 +3276,8 @@
     "api": "csp_HBAppV7CAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2958,7 +3286,8 @@
     "api": "csp_HBAppV7CAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2967,7 +3296,8 @@
     "api": "csp_HBAppV7CAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -2976,25 +3306,28 @@
     "api": "csp_HBAppV7CAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "王子",
     "name": "王子|软件",
     "api": "csp_HBgetappCAT",
-    "status": "alias",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_AppGet；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "茉莉Get",
     "name": "茉莉|软件",
     "api": "csp_HBgetappCAT",
-    "status": "alias",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_AppGet；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -3003,7 +3336,8 @@
     "api": "csp_HBAudioBookCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -3012,7 +3346,8 @@
     "api": "csp_HBHongGuoCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -3021,7 +3356,8 @@
     "api": "csp_HBYouTingCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -3030,7 +3366,8 @@
     "api": "csp_HB4KMovieCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -3039,16 +3376,18 @@
     "api": "csp_HBseeSeeCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "changzhang",
     "name": "厂长|网站",
     "api": "csp_ChangZhangCAT",
-    "status": "alias",
+    "status": "rule",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_Czsapp；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -3057,7 +3396,8 @@
     "api": "csp_HBMaiTianCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -3066,16 +3406,18 @@
     "api": "csp_HBDYYZCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "鼻涕",
     "name": "大鼻涕|网站",
     "api": "csp_WexbttwoCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -3084,7 +3426,8 @@
     "api": "csp_HBPQCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -3093,7 +3436,8 @@
     "api": "csp_HBwwggCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -3102,34 +3446,38 @@
     "api": "csp_HB4kavCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "jarcai",
     "name": "文才|网站",
     "api": "csp_WcaiCAT",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "追追",
     "name": "追追|网站",
     "api": "csp_WcaiCAT",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "360",
     "name": "360|网站",
     "api": "csp_HBcms10CAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -3138,25 +3486,28 @@
     "api": "csp_HBcms10CAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：HttpSpiderProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "maoyan",
     "name": "摩崖|网站",
     "api": "csp_HBcms10CAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "天堂采集",
     "name": "天堂采集|网站",
     "api": "csp_HBcms10CAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -3165,7 +3516,8 @@
     "api": "csp_HBPQCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -3174,7 +3526,8 @@
     "api": "csp_HBPQCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -3183,7 +3536,8 @@
     "api": "csp_HBPQCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -3192,7 +3546,8 @@
     "api": "csp_HBPQCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -3201,25 +3556,28 @@
     "api": "csp_HBPQCAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "hanjudada",
     "name": "韩剧|网站",
     "api": "csp_HBHanJuDaCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "雷静",
     "name": "雷静|网站",
     "api": "csp_HBleiJingCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -3228,52 +3586,58 @@
     "api": "csp_HBcms10CAT",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：HttpSpiderProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "tenteng",
     "name": "落日|网站",
     "api": "script-or-http",
-    "status": "script",
+    "status": "external",
     "pack": "xiaohuban-desktop",
-    "reason": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+    "reason": "通过脚本目录读取，播放需要客户端支持。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "youyou",
     "name": "日出|网站",
     "api": "script-or-http",
-    "status": "script",
+    "status": "external",
     "pack": "xiaohuban-desktop",
-    "reason": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+    "reason": "通过脚本目录读取，播放需要客户端支持。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "qiqi",
     "name": "晚霞|网站",
     "api": "script-or-http",
-    "status": "script",
+    "status": "external",
     "pack": "xiaohuban-desktop",
-    "reason": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+    "reason": "通过脚本目录读取，播放需要客户端支持。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "mangmang",
     "name": "朝阳|网站",
     "api": "script-or-http",
-    "status": "script",
+    "status": "external",
     "pack": "xiaohuban-desktop",
-    "reason": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+    "reason": "通过脚本目录读取，播放需要客户端支持。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "馆源",
     "name": "馆源|网站",
     "api": "csp_HB360CAT",
-    "status": "alias",
+    "status": "rule",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_Kan360；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -3282,7 +3646,8 @@
     "api": "csp_HBZhenLangCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -3291,52 +3656,58 @@
     "api": "csp_HBtdouCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "体育",
     "name": "体育|网站",
     "api": "csp_KanqiuCAT",
-    "status": "alias",
+    "status": "rule",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_Kanqiu；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "HBXingKong4K",
     "name": "糖豆|网站",
     "api": "csp_HBTangDouCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "静月",
     "name": "养生|网站",
     "api": "script-or-http",
-    "status": "script",
+    "status": "external",
     "pack": "xiaohuban-desktop",
-    "reason": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+    "reason": "通过脚本目录读取，播放需要客户端支持。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "firstaid",
     "name": "急救|网站",
     "api": "csp_FirstAidCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "如意",
     "name": "如意|网站",
     "api": "csp_HBcms10CAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -3345,43 +3716,48 @@
     "api": "csp_HBAnimeTsukimiCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "xifan",
     "name": "稀饭|动漫",
     "api": "csp_HBxifanCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "dmmiku",
     "name": "异世界|动漫",
     "api": "csp_YsjCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "huazi",
     "name": "花子|动漫",
     "api": "csp_HBAnimeHuaziCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "giri",
     "name": "吉里|动漫",
     "api": "csp_HBAnimeGiriCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -3390,34 +3766,38 @@
     "api": "csp_HBFiveDmCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "巴士",
     "name": "巴士|动漫",
     "api": "csp_Dm84CAT",
-    "status": "restricted",
+    "status": "external",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "通过目录桥读取，播放需要客户端支持。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "jcy",
     "name": "囧次|动漫",
     "api": "csp_HBJCYCAT",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "aki",
     "name": "Aki动漫|动漫",
     "api": "csp_HBAkiAnimeCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -3426,7 +3806,8 @@
     "api": "csp_HB4KAnimeCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -3435,16 +3816,18 @@
     "api": "csp_HBAnimeGHGCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "rjtv",
     "name": "热剧|日韩",
     "api": "csp_HBReJuTVCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -3453,97 +3836,108 @@
     "api": "csp_HBQiWeiCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "wbbb",
     "name": "歪比|网站",
     "api": "csp_HBWaBiBaBuCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "nfgc",
     "name": "奈飞|网站",
     "api": "csp_HBNfgcCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "saohuo",
     "name": "骚火|网站",
     "api": "csp_HBSaoHuoCAT",
-    "status": "generic-discovery",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "磁力",
     "name": "6V|磁力",
     "api": "csp_Xb6vCAT",
-    "status": "alias",
+    "status": "rule",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_Xb6v；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "meijumi",
     "name": "美剧|磁力",
     "api": "csp_HBMeijuMiCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "dyg",
     "name": "电影港|磁力",
     "api": "csp_HBDianYingGCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "kqt",
     "name": "看球通|体育",
     "api": "csp_HBSportAiCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "kafei",
     "name": "咖啡|体育",
     "api": "csp_HBSportAiCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "guazi",
     "name": "瓜子|体育",
     "api": "csp_HBSportAiCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "feiqiu",
     "name": "飞球|体育",
     "api": "csp_HBSportAiCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -3552,7 +3946,8 @@
     "api": "csp_HBmengyaCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -3561,7 +3956,8 @@
     "api": "csp_HBhaokanCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -3570,16 +3966,18 @@
     "api": "script-or-http",
     "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "客户端现有路由：HttpSpiderProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
     "key": "qimao",
     "name": "七猫|短剧",
     "api": "csp_HBQimaoCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "小虎斑",
@@ -3588,7 +3986,8 @@
     "api": "csp_HBWeiguanCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -3597,7 +3996,8 @@
     "api": "csp_HBManJuCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -3606,16 +4006,18 @@
     "api": "csp_HBErGeCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "erge_beiwa",
     "name": "贝贝|儿歌",
     "api": "csp_HBErGeCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -3624,16 +4026,18 @@
     "api": "csp_HBErGeCAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "HB36DJ",
     "name": "摇滚|歌曲",
     "api": "csp_HB36DJCAT",
-    "status": "restricted",
+    "status": "native",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -3642,16 +4046,18 @@
     "api": "csp_HBDJ111CAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
     "key": "push_agent",
     "name": "手机|推送",
     "api": "csp_PushCAT",
-    "status": "alias",
+    "status": "tool",
     "pack": "xiaohuban-desktop",
-    "reason": "仓库类名映射到 csp_Push；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "小虎斑",
@@ -3660,7 +4066,8 @@
     "api": "csp_HBxLei8CAT",
     "status": "restricted",
     "pack": "xiaohuban-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
@@ -3669,16 +4076,18 @@
     "api": "csp_DouDouGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
     "key": "MDrive",
     "name": "🗂我的云盘┃配置",
     "api": "csp_MyDriveGuard",
-    "status": "native",
+    "status": "tool",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：MyDriveVodProvider；接口状态另见实测记录。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
@@ -3687,7 +4096,8 @@
     "api": "csp_WoGGGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -3696,7 +4106,8 @@
     "api": "csp_YGPGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：YgpVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
@@ -3705,25 +4116,28 @@
     "api": "csp_AllliveGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
     "key": "MTV1",
     "name": "🎙️易听┃音乐",
     "api": "csp_MusicGuard",
-    "status": "restricted",
+    "status": "external",
     "pack": "fantaitang",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "通过目录桥读取，播放需要客户端支持。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
     "key": "爱刷",
     "name": "♻️爱刷┃短视",
     "api": "csp_SsspGuard",
-    "status": "restricted",
+    "status": "external",
     "pack": "fantaitang",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "通过目录桥读取，播放需要客户端支持。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
@@ -3732,16 +4146,18 @@
     "api": "csp_SeedhubGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：SeedhubVodProvider；接口状态另见实测记录。"
+    "reason": "如遇站点验证，请在客户端完成验证后重试。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
     "key": "粤迷",
     "name": "🦊粤迷┃港剧",
     "api": "csp_MaiDuiDuiGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "fantaitang",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
@@ -3750,7 +4166,8 @@
     "api": "csp_HanquanGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：HanjuVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -3759,7 +4176,8 @@
     "api": "csp_T4Guard",
     "status": "restricted",
     "pack": "fantaitang",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
@@ -3768,7 +4186,8 @@
     "api": "csp_NewCzGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：ChangZhangVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -3777,7 +4196,8 @@
     "api": "csp_LibvioGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：LibvioVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -3786,7 +4206,8 @@
     "api": "csp_AppgzGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -3795,7 +4216,8 @@
     "api": "csp_BttwooGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：HtmlVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -3804,16 +4226,18 @@
     "api": "csp_HuashuGuard",
     "status": "restricted",
     "pack": "fantaitang",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
     "key": "糯米",
     "name": "🍓糯米┃秒播",
     "api": "csp_NmyswvGuard",
-    "status": "restricted",
+    "status": "external",
     "pack": "fantaitang",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "通过目录桥读取，播放需要客户端支持。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -3822,7 +4246,8 @@
     "api": "csp_JpysGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：JpysVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -3831,7 +4256,8 @@
     "api": "csp_T4Guard",
     "status": "restricted",
     "pack": "fantaitang",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
@@ -3840,7 +4266,8 @@
     "api": "csp_JumiTvGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：GimyVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -3849,7 +4276,8 @@
     "api": "csp_AppTTGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：ReboVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -3858,16 +4286,18 @@
     "api": "csp_FyGuard",
     "status": "restricted",
     "pack": "fantaitang",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
     "key": "荐片",
     "name": "🥝荐片┃多线",
     "api": "csp_JPJGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "fantaitang",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -3876,7 +4306,8 @@
     "api": "csp_PianDiGuard",
     "status": "restricted",
     "pack": "fantaitang",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
@@ -3885,7 +4316,8 @@
     "api": "csp_AiDjGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：ShortDramaVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -3894,16 +4326,18 @@
     "api": "csp_SixVGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：Xb6vVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
     "key": "Dm84",
     "name": "🚌巴士┃动漫",
     "api": "csp_Dm84Guard",
-    "status": "restricted",
+    "status": "external",
     "pack": "fantaitang",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "通过目录桥读取，播放需要客户端支持。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -3912,7 +4346,8 @@
     "api": "csp_KanqiuGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
@@ -3921,7 +4356,8 @@
     "api": "csp_DoubaoGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
@@ -3930,7 +4366,8 @@
     "api": "csp_LiveGzGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
@@ -3939,43 +4376,48 @@
     "api": "csp_BiliGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
     "key": "有声小说",
     "name": "🎧有声┃小说",
     "api": "csp_YueTingGuard",
-    "status": "restricted",
+    "status": "external",
     "pack": "fantaitang",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "通过目录桥读取，播放需要客户端支持。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
     "key": "Aid",
     "name": "🚑急救┃教学",
     "api": "csp_FirstAidGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "fantaitang",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
     "key": "虎牙js",
     "name": "🐯虎牙┃直播",
     "api": "script-or-http",
-    "status": "script",
+    "status": "external",
     "pack": "fantaitang",
-    "reason": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+    "reason": "通过脚本目录读取，播放需要客户端支持。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
     "key": "斗鱼js",
     "name": "🐟斗鱼┃直播",
     "api": "script-or-http",
-    "status": "script",
+    "status": "external",
     "pack": "fantaitang",
-    "reason": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+    "reason": "通过脚本目录读取，播放需要客户端支持。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -3984,7 +4426,8 @@
     "api": "csp_S_zpsGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：PanSouVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -3993,7 +4436,8 @@
     "api": "csp_S_zpsGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：PanSouVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -4002,7 +4446,8 @@
     "api": "csp_YpanSoGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：PanSearchVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -4011,7 +4456,8 @@
     "api": "csp_BpanSoGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：PanTaVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -4020,7 +4466,8 @@
     "api": "csp_KkSsGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：PanSearchVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -4029,7 +4476,8 @@
     "api": "csp_UuSsGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：PanSearchVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -4038,7 +4486,8 @@
     "api": "csp_BiliGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "饭太硬",
@@ -4047,16 +4496,18 @@
     "api": "csp_BiliGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
     "key": "dr_兔小贝",
     "name": "📚儿童┃启蒙",
     "api": "script-or-http",
-    "status": "script",
+    "status": "external",
     "pack": "fantaitang",
-    "reason": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+    "reason": "通过脚本目录读取，播放需要客户端支持。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
@@ -4065,7 +4516,8 @@
     "api": "csp_BiliGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
@@ -4074,7 +4526,8 @@
     "api": "csp_BiliGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
@@ -4083,7 +4536,8 @@
     "api": "csp_BiliGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
@@ -4092,16 +4546,18 @@
     "api": "csp_BiliGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
     "key": "push_agent",
     "name": "🛴手机┃推送",
     "api": "csp_PushGuard",
-    "status": "native",
+    "status": "tool",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：PushVodProvider；接口状态另见实测记录。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "饭太硬",
@@ -4110,7 +4566,8 @@
     "api": "csp_XPathGuard",
     "status": "native",
     "pack": "fantaitang",
-    "reason": "客户端现有路由：PushVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4119,34 +4576,38 @@
     "api": "csp_DoubanAmns",
     "status": "native",
     "pack": "aowu-desktop",
-    "reason": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "Y360",
     "name": "更新日期:【侏罗纪】",
     "api": "csp_Y360Amns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "MyConfig",
     "name": "⚙️┃配置┃中心",
     "api": "csp_AAConfigAmns",
-    "status": "restricted",
+    "status": "tool",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "MyAll",
     "name": "📂️┃资源┃中心",
     "api": "csp_MyAllAmns",
-    "status": "restricted",
+    "status": "tool",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4155,7 +4616,8 @@
     "api": "csp_HgdhAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4164,7 +4626,8 @@
     "api": "csp_XxxgAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4173,16 +4636,18 @@
     "api": "csp_XfdhAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "woWogg",
     "name": "🌟┃玩偶┃4 K",
     "api": "csp_WoggAmns",
-    "status": "alias",
+    "status": "rule",
     "pack": "aowu-desktop",
-    "reason": "仓库类名映射到 csp_Wogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+    "reason": "匹配适配包规则，实际可用性取决于上游接口。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
@@ -4191,7 +4656,8 @@
     "api": "csp_WobgAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4200,7 +4666,8 @@
     "api": "csp_AppPtbAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4209,7 +4676,8 @@
     "api": "csp_AppPtbAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4218,7 +4686,8 @@
     "api": "csp_AppV7Amns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4227,7 +4696,8 @@
     "api": "csp_AppV7Amns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4236,7 +4706,8 @@
     "api": "csp_AppV7Amns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4245,7 +4716,8 @@
     "api": "csp_AppV7Amns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4254,7 +4726,8 @@
     "api": "csp_AppV7Amns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4263,7 +4736,8 @@
     "api": "csp_AppV7Amns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4272,7 +4746,8 @@
     "api": "csp_AppV7Amns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4281,7 +4756,8 @@
     "api": "csp_AppV7Amns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4290,7 +4766,8 @@
     "api": "csp_AppV7Amns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4299,34 +4776,38 @@
     "api": "csp_AppV7Amns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "PanHj",
     "name": "💎┃花卷┃4 K",
     "api": "csp_PanHjAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
     "key": "ddWobg",
     "name": "💎┃多多┃4 K",
     "api": "csp_WobgAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
     "key": "hbWobg",
     "name": "💎┃虎斑┃4 K",
     "api": "csp_WobgAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
@@ -4335,7 +4816,8 @@
     "api": "csp_WobgAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4344,16 +4826,18 @@
     "api": "csp_WobgAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "SeedHub",
     "name": "💎┃Sed┃4 K",
     "api": "csp_SeedHubAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "如遇站点验证，请在客户端完成验证后重试。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
@@ -4362,7 +4846,8 @@
     "api": "csp_GyingAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4371,16 +4856,18 @@
     "api": "csp_QiweiAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "Zhinan",
     "name": "💎┃原盘┃4 K",
     "api": "csp_ZhinanAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
@@ -4389,34 +4876,38 @@
     "api": "csp_SheQuydAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "SheQu123",
     "name": "💎┃123┃4 K",
     "api": "csp_SheQu123Amns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "SheQuwon",
     "name": "💎┃蜗牛┃4 K",
     "api": "csp_SheQuwonAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
     "key": "Hxq",
     "name": "🚀┃韩剧┃秒播",
     "api": "csp_HxqAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4425,16 +4916,18 @@
     "api": "csp_GuaziAmns",
     "status": "native",
     "pack": "aowu-desktop",
-    "reason": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
     "key": "JinPai",
     "name": "🚀┃金牌┃秒播",
     "api": "csp_JinPaiAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
@@ -4443,7 +4936,8 @@
     "api": "csp_NewGrV2Amns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4452,7 +4946,8 @@
     "api": "csp_DMlmmAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4461,7 +4956,8 @@
     "api": "csp_DMxifanAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4470,16 +4966,18 @@
     "api": "csp_DMoxAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "DMbus",
     "name": "🐱┃贝斯┃动漫",
     "api": "csp_DMbusAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
@@ -4488,34 +4986,38 @@
     "api": "csp_DMxiguaAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "DMmodu",
     "name": "🐱┃魔都┃动漫",
     "api": "csp_DMmoduAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
     "key": "Czzy",
     "name": "🛸┃厂长┃蓝光",
     "api": "csp_CzzyAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
     "key": "Libvio",
     "name": "🛸┃LBV┃蓝光",
     "api": "csp_LibvioAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
@@ -4524,7 +5026,8 @@
     "api": "csp_HgggAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4533,25 +5036,28 @@
     "api": "csp_HHkkAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "Hema",
     "name": "📽️┃盒马┃短剧",
     "api": "csp_HemaAmns",
-    "status": "restricted",
+    "status": "pending",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "该站点的目录会话尚待适配。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "Bddj",
     "name": "📽️┃拜拜┃短剧",
     "api": "csp_BddjAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
@@ -4560,16 +5066,18 @@
     "api": "csp_WgdjAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "Qmdj",
     "name": "📽️┃喵喵┃短剧",
     "api": "csp_QmdjAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
@@ -4578,16 +5086,18 @@
     "api": "csp_XydjAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "Rbys",
     "name": "🔆┃热播┃快速",
     "api": "csp_RbysAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
@@ -4596,34 +5106,38 @@
     "api": "csp_DubkAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "JPian",
     "name": "🔆┃荐片┃快速",
     "api": "csp_JPianAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
     "key": "AiBot",
     "name": "🔆┃爱看┃采集",
     "api": "csp_AiBotAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "AiGua",
     "name": "🌍┃爱瓜┃墙外",
     "api": "csp_AiGuaAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
@@ -4632,61 +5146,68 @@
     "api": "csp_YspAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "Olyy",
     "name": "🌍┃欧乐┃墙外",
     "api": "csp_OlyyAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
     "key": "Aiyf",
     "name": "🌍┃壹帆┃墙外",
     "api": "csp_AiyfAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
     "key": "Bilive",
     "name": "📡┃哔哩┃Live",
     "api": "csp_BiliveAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
     "key": "HuyaLive",
     "name": "📡┃虎牙┃Live",
     "api": "csp_HuyaLiveAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
     "key": "GuaziLive",
     "name": "🏆┃瓜子┃体育",
     "api": "csp_GuaziLiveAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "FeiqLive",
     "name": "🏆┃飞球┃体育",
     "api": "csp_FeiqLiveAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
@@ -4695,16 +5216,18 @@
     "api": "csp_BbkqLiveAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "KafLive",
     "name": "🏆┃咖啡┃体育",
     "api": "csp_KafLiveAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4713,7 +5236,8 @@
     "api": "csp_BiliAmns",
     "status": "native",
     "pack": "aowu-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
@@ -4722,7 +5246,8 @@
     "api": "csp_BiliAmns",
     "status": "native",
     "pack": "aowu-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4731,7 +5256,8 @@
     "api": "csp_BiliAmns",
     "status": "native",
     "pack": "aowu-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4740,7 +5266,8 @@
     "api": "csp_BiliAmns",
     "status": "native",
     "pack": "aowu-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4749,7 +5276,8 @@
     "api": "csp_BiliAmns",
     "status": "native",
     "pack": "aowu-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4758,7 +5286,8 @@
     "api": "csp_BiliAmns",
     "status": "native",
     "pack": "aowu-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4767,7 +5296,8 @@
     "api": "csp_BiliAmns",
     "status": "native",
     "pack": "aowu-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4776,16 +5306,18 @@
     "api": "csp_TSaowuAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "TSty",
     "name": "📖┃富强┃听书",
     "api": "csp_TStyAmns",
-    "status": "restricted",
+    "status": "pending",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "该站点的目录签名尚待适配。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4794,7 +5326,8 @@
     "api": "csp_TStzgAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4803,52 +5336,58 @@
     "api": "csp_CzyyAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "KuGou",
     "name": "🎸┃酷狗┃音乐",
     "api": "csp_KuGouAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "Kuwo",
     "name": "🎸┃酷听┃音乐",
     "api": "csp_KuwoAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "QTfm",
     "name": "🎸┃蜻蜓┃电台",
     "api": "csp_QTfmAmns",
-    "status": "restricted",
+    "status": "native",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "嗷呜",
     "key": "Store",
     "name": "🏪┃应用┃商店",
     "api": "csp_StoreAmns",
-    "status": "restricted",
+    "status": "tool",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "WPbzm",
     "name": "🏪┃壁纸┃商店",
     "api": "csp_WPbzmAmns",
-    "status": "restricted",
+    "status": "tool",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4857,7 +5396,8 @@
     "api": "csp_PSfishAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
@@ -4866,16 +5406,18 @@
     "api": "csp_PSdjuAmns",
     "status": "restricted",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖远程加载的安卓组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "嗷呜",
     "key": "push_agent",
     "name": "🛴┃推送┃播放",
     "api": "csp_PushAmns",
-    "status": "restricted",
+    "status": "tool",
     "pack": "aowu-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -4884,7 +5426,8 @@
     "api": "csp_NewDouBanGuard",
     "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -4893,43 +5436,48 @@
     "api": "csp_NewDouBanGuard",
     "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "Wexconfig",
     "name": "🐮配置┃中心🐮",
     "api": "csp_PanConfigGuard",
-    "status": "restricted",
+    "status": "tool",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "MyPan",
     "name": "🐮我的┃网盘🐮",
     "api": "csp_MyPanGuard",
-    "status": "restricted",
+    "status": "tool",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "花卷",
     "name": "💓花卷┃4K💓‍",
     "api": "csp_AiNewHuaJuanGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
     "key": "玩偶",
     "name": "💓‍玩偶┃4K💓‍",
     "api": "csp_AiNewWoggGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -4938,7 +5486,8 @@
     "api": "csp_AiNewGuanYingGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -4947,7 +5496,8 @@
     "api": "csp_AiQwMkvGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -4956,16 +5506,18 @@
     "api": "csp_AiNewPianKuGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "AiNewHuBan",
     "name": "💓虎斑┃4K💓",
     "api": "csp_AiNewHuBanGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -4974,16 +5526,18 @@
     "api": "csp_AiNewMuOuGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "AiNewDuoDuo",
     "name": "💓多多┃4K💓",
     "api": "csp_AiNewDuoDuoGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -4992,7 +5546,8 @@
     "api": "csp_AiNewKuaiYingGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5001,7 +5556,8 @@
     "api": "csp_AiNewLaBiGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5010,43 +5566,48 @@
     "api": "csp_AiNewJuTouGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "AiNewLibvio",
     "name": "💓立播┃4K💓",
     "api": "csp_AiNewLibvioGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
     "key": "原盘",
     "name": "💓‍原盘┃4K💓‍",
     "api": "csp_AiNewZhiNan4KGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
     "key": "蜗牛",
     "name": "💓‍蜗牛┃4K💓‍",
     "api": "csp_AiNewWoNiu4KGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
     "key": "AiPan1Me",
     "name": "💓盘迷┃4K💓",
     "api": "csp_AiPan1MeGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5055,16 +5616,18 @@
     "api": "csp_AiNewYiDong4KGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "WexHanXiaoQuan",
     "name": "💥韩剧┃秒播💥",
     "api": "csp_WexAiHanXiaoQuanGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5073,7 +5636,8 @@
     "api": "csp_WexAiGuaZiGuard",
     "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -5082,16 +5646,18 @@
     "api": "csp_WexAiGuLuGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "WexAiDuBoKu",
     "name": "💥独播┃秒播💥",
     "api": "csp_WexAiDuBoKuGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -5100,16 +5666,18 @@
     "api": "csp_WexAiYueYueGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "WexAiWenCai",
     "name": "💥文才┃秒播💥",
     "api": "csp_WexAiWenCaiGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -5118,16 +5686,18 @@
     "api": "csp_WexFengYe4KGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "賤賤",
     "name": "💥贱片┃秒播💥",
     "api": "csp_WexAiJianPianGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -5136,7 +5706,8 @@
     "api": "csp_WexAiPingGuoGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5145,7 +5716,8 @@
     "api": "csp_WexAiJuZhiGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5154,7 +5726,8 @@
     "api": "csp_WexAiJuXiaFanGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5163,7 +5736,8 @@
     "api": "csp_WexAppV7Guard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5172,7 +5746,8 @@
     "api": "csp_WexAppV7Guard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5181,7 +5756,8 @@
     "api": "csp_WexAppV7Guard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5190,7 +5766,8 @@
     "api": "csp_WexAppV7Guard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5199,7 +5776,8 @@
     "api": "csp_WexAppV7Guard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5208,7 +5786,8 @@
     "api": "csp_WexAppV7Guard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5217,16 +5796,18 @@
     "api": "csp_WexAiYiYsGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "WexAiReBo",
     "name": "💥热播┃秒播💥",
     "api": "csp_WexAiReBoGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -5235,52 +5816,58 @@
     "api": "csp_WexAiBoBoGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "WexAiIkanBot",
     "name": "🎇爱看┃采集🎇",
     "api": "csp_WexAiIkanBotGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "LiveAiHuYa",
     "name": "🐯‍虎牙┃直播🐯‍",
     "api": "csp_LiveAiHuYaGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
     "key": "LiveAiDouYu",
     "name": "🐳斗鱼┃直播🐳",
     "api": "csp_LiveAiDouYuGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
     "key": "LiveAiBiLi",
     "name": "🅱️哔哩┃直播🅱️",
     "api": "csp_LiveAiBiLiGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
     "key": "ManJuAiHongGuo",
     "name": "🍉漫短┃小红🍉",
     "api": "csp_ManJuAiHongGuoGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5289,7 +5876,8 @@
     "api": "csp_ManJuAiHuoLongGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5298,7 +5886,8 @@
     "api": "csp_ManJuAiQiMaoGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5307,16 +5896,18 @@
     "api": "csp_ManJuAiXiFanGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "ManJuAiHeMa",
     "name": "🍉漫短┃小马🍉",
     "api": "csp_ManJuAiHeMaGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5325,7 +5916,8 @@
     "api": "csp_DuanJuAiHaoKanGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5334,7 +5926,8 @@
     "api": "csp_DuanJuAiQiMiaoGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5343,7 +5936,8 @@
     "api": "csp_DuanJuAiXingYaGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5352,7 +5946,8 @@
     "api": "csp_DuanJuAiWeiGuanGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5361,16 +5956,18 @@
     "api": "csp_AnimeAiGongHeGuoGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "AnimeXiFan",
     "name": "🤡稀饭┃动漫🤡",
     "api": "csp_AnimeXiFanGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5379,16 +5976,18 @@
     "api": "csp_AnimeCiYuanChengGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "AnimeAiMoDu",
     "name": "🤡魔都┃动漫🤡",
     "api": "csp_AnimeAiMoDuGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -5397,7 +5996,8 @@
     "api": "csp_BookHongGuoGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5406,7 +6006,8 @@
     "api": "csp_BookHeMaGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5415,7 +6016,8 @@
     "api": "csp_BookAiYueTingGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5424,7 +6026,8 @@
     "api": "csp_BookAi23TingShuGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5433,16 +6036,18 @@
     "api": "csp_ChildrenAiBaoBaoGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "ChildrenAiBeiWa",
     "name": "👼贝贝┃儿歌👼",
     "api": "csp_ChildrenAiBeiWaGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -5451,16 +6056,18 @@
     "api": "csp_ChildrenAiTuTuGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "MusicAiTangDou",
     "name": "💃跳舞┃教学💃",
     "api": "csp_MusicAiTangDouGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -5469,16 +6076,18 @@
     "api": "csp_MusicAiLiYuanGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "MusicAiQingTing",
     "name": "🎼蜻蜓┃电台🎼",
     "api": "csp_MusicAiQingTingGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -5487,7 +6096,8 @@
     "api": "csp_MusicAiIKtvGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5496,88 +6106,98 @@
     "api": "csp_MusicAiKuWoaGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "MusicAi163",
     "name": "🎼易听┃音乐🎼",
     "api": "csp_MusicAi163Guard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
     "key": "MusicAiKuWo",
     "name": "🎼酷听┃音乐🎼",
     "api": "csp_MusicAiKuWoGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "MusicAiLunHui",
     "name": "🎼轮回┃舞曲🎼",
     "api": "csp_MusicAiLunHuiGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "SportAiFeiQiu",
     "name": "🌐飞球┃体育🌐",
     "api": "csp_SportAiFeiQiuGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
     "key": "SportAiGuaZi",
     "name": "🌐瓜子┃体育🌐",
     "api": "csp_SportAiGuaZiGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "SportAiKanQiuTong",
     "name": "🌐球通┃体育🌐",
     "api": "csp_SportAiKanQiuTongGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "SportAiKanqiu",
     "name": "🌐八八┃体育🌐",
     "api": "csp_SportAiKanqiuGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "SportAiKaFei",
     "name": "🌐咖啡┃体育🌐",
     "api": "csp_SportAiKaFeiGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "SportAiWwe",
     "name": "🌐WWE┃体育🌐",
     "api": "csp_SportAiWweGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -5586,61 +6206,68 @@
     "api": "csp_FakeAi115ShareGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "Emby",
     "name": "💓Emby┃4K💓",
     "api": "csp_EmbyGuard",
-    "status": "restricted",
+    "status": "tool",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "Emby001",
     "name": "💓Emby001┃4K💓",
     "api": "csp_EmbyDiyGuard",
-    "status": "restricted",
+    "status": "tool",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "AList",
     "name": "👁️Alist┃DIY👁️",
     "api": "csp_AListGuard",
-    "status": "restricted",
+    "status": "tool",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "webdav",
     "name": "👁️WebDav┃DIY👁️",
     "api": "csp_WebDAVGuard",
-    "status": "restricted",
+    "status": "tool",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "DiyVod",
     "name": "👁Vod┃DIY👁️",
     "api": "csp_DiyVodGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "biliys",
     "name": "🅱哔哩┃影视🅱",
     "api": "csp_BiliYsGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -5649,7 +6276,8 @@
     "api": "csp_BiliGuard",
     "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -5658,7 +6286,8 @@
     "api": "csp_BiliGuard",
     "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -5667,7 +6296,8 @@
     "api": "csp_BiliGuard",
     "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -5676,7 +6306,8 @@
     "api": "csp_BiliGuard",
     "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5685,7 +6316,8 @@
     "api": "csp_BiliGuard",
     "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5694,7 +6326,8 @@
     "api": "csp_BiliGuard",
     "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5703,7 +6336,8 @@
     "api": "csp_BiliGuard",
     "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5712,16 +6346,18 @@
     "api": "csp_SoAiHaiYinGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "SoAiPanSoo",
     "name": "🎠九七┃综合🎠",
     "api": "csp_SoAiPanSooGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
@@ -5730,16 +6366,18 @@
     "api": "csp_SoAiAiPanSoGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "SoKaKa",
     "name": "🎠卡卡┃综合🎠",
     "api": "csp_SoKaKaGuard",
-    "status": "restricted",
+    "status": "native",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "使用客户端内置目录。可用线路以站点实际返回为准。",
+    "searchByDefault": true
   },
   {
     "repository": "王二小",
@@ -5748,15 +6386,17 @@
     "api": "csp_SoAiQuanPanGuard",
     "status": "restricted",
     "pack": "wangerxiao-desktop",
-    "reason": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+    "reason": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。",
+    "searchByDefault": false
   },
   {
     "repository": "王二小",
     "key": "push_agent",
     "name": "推送",
     "api": "csp_PushGuard",
-    "status": "native",
+    "status": "tool",
     "pack": "wangerxiao-desktop",
-    "reason": "客户端现有路由：PushVodProvider；接口状态另见实测记录。"
+    "reason": "工具入口，按功能打开对应页面。",
+    "searchByDefault": false
   }
 ]

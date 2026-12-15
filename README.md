@@ -4,23 +4,25 @@
 
 客户端从 [`manifest.json`](manifest.json) 拉取索引，导入仓库时按主机、指纹或站点签名自动匹配、经 SHA-256 校验后热启用对应适配包。**每个仓库一个独立 ZIP**，支持在线自动更新与本地离线导入。
 
-## 1.0.3 更新
+## 1.0.4 更新
 
-与流光影院 2.2.2-beta.6 内置资源一致。肥猫 2 条、潇洒 12 条、小虎斑 22 条、嗷呜 9 条、王二小 3 条站点记录有调整，含路由说明变化。摸鱼与饭太硬同步版本，规则保持不变。包中不包含新可执行文件，原有脚本未变。
+与流光影院 3.0.1 随附的七个 ZIP 一致。按仓库身份和站点键逐行复核，更新说明和覆盖表。保留原有的站点顺序、仓库别名、26 条可执行规则、规则复用标识和脚本。具体协议支持随客户端更新。
 
-覆盖表记录生成时的目录映射，客户端 C# 播放实现优先。不能由条目状态推断某部影片可播放。八站的会话、签名与线路限制见 [主程序实测](https://github.com/binchen6/Liuguang-Cinema/blob/v2.2.2-beta.6/docs/项目经验/复验/native-eight-2026-12-12.md)。
+- 640 条记录中，319 条匹配客户端内置目录，30 条匹配适配包，77 条使用目录桥，39 条为工具，2 条待补 AMNS 协议，173 条仍有安卓运行环境或密文配置限制。
+- 3.0.1 默认有 263 条具备检索资格。覆盖表新增 `searchByDefault`，表示复核时的客户端设置。关闭外部适配器时，另有 60 条目录桥入口显示原因。站点开放状态、登录、区域和上游更新都可能影响实际结果。
+- 先前受限的 221 条入口中，48 条恢复了至少一项能力。请参阅[首轮记录](https://github.com/binchen6/Liuguang-Cinema/blob/v3.0.1/docs/项目经验/复验/七仓221行复核-2026-12-15.md)与[逐站复核](https://github.com/binchen6/Liuguang-Cinema/blob/v3.0.1/docs/项目经验/复验/七仓197行复核-2026-12-15.md)。目录、详情和实际播放分开验收。
 
-## 当前官方索引（v1.0.3 · 七仓 640 条规则）
+## 当前官方索引（v1.0.4 · 七仓 640 条记录）
 
 | 包 ID | 适配仓库 | 版本 | 条目 | 入口 / 识别方式 |
 | :--- | :--- | :---: | ---: | :--- |
-| `feimao-desktop` | 肥猫 | `1.0.3` | 41 | `肥猫.net` + 指纹/签名 |
-| `moyu-desktop` | 摸鱼 | `1.0.3` | 104 | `www.y456y.com` + 指纹/签名（`aliases.y456y` 兼容旧 ID） |
-| `xiaosa-desktop` | 潇洒 | `1.0.3` | 116 | 共享主机，按指纹/站点签名匹配 |
-| `xiaohuban-desktop` | 小虎斑 | `1.0.3` | 146 | `hb.小虎斑.site` + 指纹/签名 |
-| `fantaitang` | 饭太硬 | `1.0.3` | 50 | `饭太硬.cc` / `饭太硬.net` / `fty.888484.xyz` + 指纹/签名 |
-| `aowu-desktop` | 嗷呜 | `1.0.3` | 85 | `itv666.cc` + 指纹/签名 |
-| `wangerxiao-desktop` | 王二小 | `1.0.3` | 98 | `new.王二小放牛娃.top` + 指纹/签名 |
+| `feimao-desktop` | 肥猫 | `1.0.4` | 41 | `肥猫.net` + 指纹/签名 |
+| `moyu-desktop` | 摸鱼 | `1.0.4` | 104 | `www.y456y.com` + 指纹/签名（`aliases.y456y` 兼容旧 ID） |
+| `xiaosa-desktop` | 潇洒 | `1.0.4` | 116 | 共享主机，按指纹/站点签名匹配 |
+| `xiaohuban-desktop` | 小虎斑 | `1.0.4` | 146 | `hb.小虎斑.site` + 指纹/签名 |
+| `fantaitang` | 饭太硬 | `1.0.4` | 50 | `饭太硬.cc` / `饭太硬.net` / `fty.888484.xyz` + 指纹/签名 |
+| `aowu-desktop` | 嗷呜 | `1.0.4` | 85 | `itv666.cc` + 指纹/签名 |
+| `wangerxiao-desktop` | 王二小 | `1.0.4` | 98 | `new.王二小放牛娃.top` + 指纹/签名 |
 
 - 逐站分类见 [`docs/reference-site-coverage.json`](docs/reference-site-coverage.json)。**条目数包含受限说明卡，不代表全站可播放**。
 - 历史 `packs/y456y` 源码与 [`v1.0.0`](https://github.com/binchen6/Liuguang-RepoPacks/releases/tag/v1.0.0) 附件永久保留，旧客户端链接继续可用。
@@ -33,7 +35,7 @@
 
 | 优先级 | 客户端已有能力（`2.2.2+`） | 判定与处理 |
 | :--- | :--- | :--- |
-| **1. 原生（23 个）** | 玩偶/网盘(`Wogg`)、原站 HTML(`Html`)、B站(`Bili`，含 WBI+`buvid3`)、厂长(`Czsapp`)、豆瓣(`Douban`)、预告片(`Ygp`)、新6V(`Xb6v`)、立播(`Libvio`)、金牌/文采(`Jpys`)、瓜子(`Guazi`/含 `csp_Gz360`)、剧迷(`Gimy`)、韩剧/韩圈(`Hanju`)、热播(`Rebo`/`AppRJ`/`AppTT`)、SeedHub、短剧(`ShortDrama`)、盘搜(`PanSou`)、盘Ta(`PanTa`)、PanSearch、看球(`Kanqiu`)、推送(`Push`)、我的网盘(`MyDrive`)、T4/`desktopApi`(`HttpSpider`)、GetApp/QiJi 原生 AES(`AndroidApp`) | **直接命中则不进包**；仅类名不同但接口同构时，用包内 `alias` 映射（如 `csp_HBAppQiCAT → csp_AppQi`）。 |
+| **1. 原生（示例）** | 玩偶/网盘(`Wogg`)、原站 HTML(`Html`)、B站(`Bili`，含 WBI+`buvid3`)、厂长(`Czsapp`)、豆瓣(`Douban`)、预告片(`Ygp`)、新6V(`Xb6v`)、立播(`Libvio`)、金牌/文采(`Jpys`)、瓜子(`Guazi`/含 `csp_Gz360`)、剧迷(`Gimy`)、韩剧/韩圈(`Hanju`)、热播(`Rebo`/`AppRJ`/`AppTT`)、SeedHub、短剧(`ShortDrama`)、盘搜(`PanSou`)、盘Ta(`PanTa`)、PanSearch、看球(`Kanqiu`)、推送(`Push`)、我的网盘(`MyDrive`)、T4/`desktopApi`(`HttpSpider`)、GetApp/QiJi 原生 AES(`AndroidApp`) | **直接命中则不进包**；仅类名不同但接口同构时，用包内 `alias` 映射（如 `csp_HBAppQiCAT → csp_AppQi`）。 |
 | **2. 通用引擎** | 标准 CMS (`type: 0/1`)、T4 (`type: 4`)、`UniversalProtocol`(AList/AppYs/Emby/WebDAV)、`UniversalAutoHtml`、Jint `drpy2`（支持 base64-zlib 与重命名运行时）与 CatVod JS、内置 Python 3.14、内置 Java 17 DEX 引擎（支持常见 AES DEX 解包、`JvmFrameRepair`、`SpiderApi` 与 8 项原生加密桥接） | **开箱即用则不进包**。注意：远程仓禁止访问本地 `file://`，脚本与 JAR 保持原仓引用。 |
 | **3. 仓库适配包** | 差异稳定局限于该仓库，且原生/通用实测无法直接处理 | 按下表选最轻规则类型进包：`alias` > `cms` > `bili-preset` > `extensions.protocol` > `js` > `info`。 |
 

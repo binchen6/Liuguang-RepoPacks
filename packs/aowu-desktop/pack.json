@@ -1,8 +1,8 @@
 {
   "id": "aowu-desktop",
   "name": "嗷呜仓库适配包",
-  "version": "1.0.3",
-  "description": "按仓库独立导入；按仓库身份兼容备用网址，重复规则比较并复用。包含受限说明，不代表全站可播放。",
+  "version": "1.0.4",
+  "description": "按仓库身份匹配规则，优先使用客户端可用接口。受限条目保留原因，不参与检索。",
   "restrictToRepository": true,
   "matchHosts": [
     "itv666.cc"
@@ -106,595 +106,595 @@
       "api": "csp_DoubanAmns",
       "kind": "info",
       "title": "🔥┃豆瓣┃推荐",
-      "message": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Y360",
       "api": "csp_Y360Amns",
       "kind": "info",
       "title": "更新日期:【侏罗纪】",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "MyConfig",
       "api": "csp_AAConfigAmns",
       "kind": "info",
       "title": "⚙️┃配置┃中心",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "工具入口，按功能打开对应页面。"
     },
     {
       "key": "MyAll",
       "api": "csp_MyAllAmns",
       "kind": "info",
       "title": "📂️┃资源┃中心",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "工具入口，按功能打开对应页面。"
     },
     {
       "key": "Hgdh",
       "api": "csp_HgdhAmns",
       "kind": "info",
       "title": "🔥┃短剧┃推荐",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "Xxxg",
       "api": "csp_XxxgAmns",
       "kind": "info",
       "title": "🔥┃经典┃推荐",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "Xfdh",
       "api": "csp_XfdhAmns",
       "kind": "info",
       "title": "🔥┃下饭┃推荐",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "woWogg",
       "api": "csp_WoggAmns",
       "kind": "info",
       "title": "🌟┃玩偶┃4 K",
-      "message": "仓库类名映射到 csp_Wogg；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "匹配适配包规则，实际可用性取决于上游接口。"
     },
     {
       "key": "moWobg",
       "api": "csp_WobgAmns",
       "kind": "info",
       "title": "🌟┃木偶┃4 K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "AppPtbJuzhi",
       "api": "csp_AppPtbAmns",
       "kind": "info",
       "title": "🍿┃橘汁┃4 K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "AppPtbXpguo",
       "api": "csp_AppPtbAmns",
       "kind": "info",
       "title": "🍿┃雪梨┃4 K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "AppV7Dsx",
       "api": "csp_AppV7Amns",
       "kind": "info",
       "title": "📦┃师兄┃APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "AppV7Fz",
       "api": "csp_AppV7Amns",
       "kind": "info",
       "title": "📦┃浮舟┃APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "AppV7Xy",
       "api": "csp_AppV7Amns",
       "kind": "info",
       "title": "📦┃星野┃APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "AppV7Zjdr",
       "api": "csp_AppV7Amns",
       "kind": "info",
       "title": "📦┃织锦┃APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "AppV7Xyz",
       "api": "csp_AppV7Amns",
       "kind": "info",
       "title": "📦┃玄珠┃APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "AppV7Xnm",
       "api": "csp_AppV7Amns",
       "kind": "info",
       "title": "📦┃衔梦┃APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "AppV7Mtq",
       "api": "csp_AppV7Amns",
       "kind": "info",
       "title": "📦┃鸣泉┃APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "AppV7Llq",
       "api": "csp_AppV7Amns",
       "kind": "info",
       "title": "📦┃琳琅┃APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "AppV7Xsz",
       "api": "csp_AppV7Amns",
       "kind": "info",
       "title": "📦┃衔石┃APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "AppV7Xhr",
       "api": "csp_AppV7Amns",
       "kind": "info",
       "title": "📦┃星海┃APP",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "PanHj",
       "api": "csp_PanHjAmns",
       "kind": "info",
       "title": "💎┃花卷┃4 K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "ddWobg",
       "api": "csp_WobgAmns",
       "kind": "info",
       "title": "💎┃多多┃4 K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "hbWobg",
       "api": "csp_WobgAmns",
       "kind": "info",
       "title": "💎┃虎斑┃4 K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "lbWobg",
       "api": "csp_WobgAmns",
       "kind": "info",
       "title": "💎┃蜡笔┃4 K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "sdWobg",
       "api": "csp_WobgAmns",
       "kind": "info",
       "title": "💎️┃闪电┃4 K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "SeedHub",
       "api": "csp_SeedHubAmns",
       "kind": "info",
       "title": "💎┃Sed┃4 K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "如遇站点验证，请在客户端完成验证后重试。"
     },
     {
       "key": "Gying",
       "api": "csp_GyingAmns",
       "kind": "info",
       "title": "💎┃观影┃4 K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "Qiwei",
       "api": "csp_QiweiAmns",
       "kind": "info",
       "title": "💎┃七味┃4 K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "Zhinan",
       "api": "csp_ZhinanAmns",
       "kind": "info",
       "title": "💎┃原盘┃4 K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "SheQuyd",
       "api": "csp_SheQuydAmns",
       "kind": "info",
       "title": "💎┃逸动┃4 K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "SheQu123",
       "api": "csp_SheQu123Amns",
       "kind": "info",
       "title": "💎┃123┃4 K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "SheQuwon",
       "api": "csp_SheQuwonAmns",
       "kind": "info",
       "title": "💎┃蜗牛┃4 K",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Hxq",
       "api": "csp_HxqAmns",
       "kind": "info",
       "title": "🚀┃韩剧┃秒播",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Guazi",
       "api": "csp_GuaziAmns",
       "kind": "info",
       "title": "🚀┃瓜子┃秒播",
-      "message": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "JinPai",
       "api": "csp_JinPaiAmns",
       "kind": "info",
       "title": "🚀┃金牌┃秒播",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "NewGrV2",
       "api": "csp_NewGrV2Amns",
       "kind": "info",
       "title": "🚀┃冬天┃秒播",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "DMlmm",
       "api": "csp_DMlmmAmns",
       "kind": "info",
       "title": "🐱┃嗷嗚┃动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "DMxifan",
       "api": "csp_DMxifanAmns",
       "kind": "info",
       "title": "🐱┃新帆┃动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "DMox",
       "api": "csp_DMoxAmns",
       "kind": "info",
       "title": "🐱┃牛来┃动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "DMbus",
       "api": "csp_DMbusAmns",
       "kind": "info",
       "title": "🐱┃贝斯┃动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "DMxigua",
       "api": "csp_DMxiguaAmns",
       "kind": "info",
       "title": "🐱┃冬瓜┃动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "DMmodu",
       "api": "csp_DMmoduAmns",
       "kind": "info",
       "title": "🐱┃魔都┃动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Czzy",
       "api": "csp_CzzyAmns",
       "kind": "info",
       "title": "🛸┃厂长┃蓝光",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Libvio",
       "api": "csp_LibvioAmns",
       "kind": "info",
       "title": "🛸┃LBV┃蓝光",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "DjHggg",
       "api": "csp_HgggAmns",
       "kind": "info",
       "title": "📽️┃嗷嗚┃短剧",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "HHkk",
       "api": "csp_HHkkAmns",
       "kind": "info",
       "title": "📽️┃豪堪┃短剧",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "Hema",
       "api": "csp_HemaAmns",
       "kind": "info",
       "title": "📽️┃盒马┃短剧",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "该站点的目录会话尚待适配。"
     },
     {
       "key": "Bddj",
       "api": "csp_BddjAmns",
       "kind": "info",
       "title": "📽️┃拜拜┃短剧",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Wgdj",
       "api": "csp_WgdjAmns",
       "kind": "info",
       "title": "📽️┃围观┃短剧",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "Qmdj",
       "api": "csp_QmdjAmns",
       "kind": "info",
       "title": "📽️┃喵喵┃短剧",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Xydj",
       "api": "csp_XydjAmns",
       "kind": "info",
       "title": "📽️┃星星┃短剧",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "Rbys",
       "api": "csp_RbysAmns",
       "kind": "info",
       "title": "🔆┃热播┃快速",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Dubk",
       "api": "csp_DubkAmns",
       "kind": "info",
       "title": "🔆┃杜北┃快速",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "JPian",
       "api": "csp_JPianAmns",
       "kind": "info",
       "title": "🔆┃荐片┃快速",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "AiBot",
       "api": "csp_AiBotAmns",
       "kind": "info",
       "title": "🔆┃爱看┃采集",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "AiGua",
       "api": "csp_AiGuaAmns",
       "kind": "info",
       "title": "🌍┃爱瓜┃墙外",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Ysp",
       "api": "csp_YspAmns",
       "kind": "info",
       "title": "🌍┃U视┃墙外",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "Olyy",
       "api": "csp_OlyyAmns",
       "kind": "info",
       "title": "🌍┃欧乐┃墙外",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Aiyf",
       "api": "csp_AiyfAmns",
       "kind": "info",
       "title": "🌍┃壹帆┃墙外",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Bilive",
       "api": "csp_BiliveAmns",
       "kind": "info",
       "title": "📡┃哔哩┃Live",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "HuyaLive",
       "api": "csp_HuyaLiveAmns",
       "kind": "info",
       "title": "📡┃虎牙┃Live",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "GuaziLive",
       "api": "csp_GuaziLiveAmns",
       "kind": "info",
       "title": "🏆┃瓜子┃体育",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "FeiqLive",
       "api": "csp_FeiqLiveAmns",
       "kind": "info",
       "title": "🏆┃飞球┃体育",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "BbkqLive",
       "api": "csp_BbkqLiveAmns",
       "kind": "info",
       "title": "🏆┃叭叭┃体育",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "KafLive",
       "api": "csp_KafLiveAmns",
       "kind": "info",
       "title": "🏆┃咖啡┃体育",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "BiliHeji",
       "api": "csp_BiliAmns",
       "kind": "info",
       "title": "🎉┃合集┃哔哩",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "BiliGequ",
       "api": "csp_BiliAmns",
       "kind": "info",
       "title": "🎉┃歌曲┃哔哩",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "BiliXiqu",
       "api": "csp_BiliAmns",
       "kind": "info",
       "title": "🎉┃戏曲┃哔哩",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "BiliSer",
       "api": "csp_BiliAmns",
       "kind": "info",
       "title": "📚┃少儿┃教育",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "BiliXxue",
       "api": "csp_BiliAmns",
       "kind": "info",
       "title": "📚┃小学┃教育",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "BiliCzong",
       "api": "csp_BiliAmns",
       "kind": "info",
       "title": "📚┃初中┃教育",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "BiliGzong",
       "api": "csp_BiliAmns",
       "kind": "info",
       "title": "📚┃高中┃教育",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "TSaowu",
       "api": "csp_TSaowuAmns",
       "kind": "info",
       "title": "📖┃嗷嗚┃听书",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "TSty",
       "api": "csp_TStyAmns",
       "kind": "info",
       "title": "📖┃富强┃听书",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "该站点的目录签名尚待适配。"
     },
     {
       "key": "TStzg",
       "api": "csp_TStzgAmns",
       "kind": "info",
       "title": "📖┃文明┃听书",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "Czyy",
       "api": "csp_CzyyAmns",
       "kind": "info",
       "title": "🎸┃橙子┃音乐",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "KuGou",
       "api": "csp_KuGouAmns",
       "kind": "info",
       "title": "🎸┃酷狗┃音乐",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Kuwo",
       "api": "csp_KuwoAmns",
       "kind": "info",
       "title": "🎸┃酷听┃音乐",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "QTfm",
       "api": "csp_QTfmAmns",
       "kind": "info",
       "title": "🎸┃蜻蜓┃电台",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Store",
       "api": "csp_StoreAmns",
       "kind": "info",
       "title": "🏪┃应用┃商店",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "工具入口，按功能打开对应页面。"
     },
     {
       "key": "WPbzm",
       "api": "csp_WPbzmAmns",
       "kind": "info",
       "title": "🏪┃壁纸┃商店",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "工具入口，按功能打开对应页面。"
     },
     {
       "key": "PSfish",
       "api": "csp_PSfishAmns",
       "kind": "info",
       "title": "🔍┃飞鱼┃盘搜",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "PSdju",
       "api": "csp_PSdjuAmns",
       "kind": "info",
       "title": "🔍┃觅寻┃盘搜",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖远程加载的安卓组件，暂缺可用的桌面规则。"
     },
     {
       "key": "push_agent",
       "api": "csp_PushAmns",
       "kind": "info",
       "title": "🛴┃推送┃播放",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "工具入口，按功能打开对应页面。"
     }
   ],
   "extensions": {

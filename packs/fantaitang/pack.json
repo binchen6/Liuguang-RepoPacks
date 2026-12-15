@@ -1,8 +1,8 @@
 {
   "id": "fantaitang",
   "name": "饭太硬桌面适配包",
-  "version": "1.0.3",
-  "description": "按仓库独立导入；按仓库身份兼容备用网址，重复规则比较并复用。包含受限说明，不代表全站可播放。",
+  "version": "1.0.4",
+  "description": "按仓库身份匹配规则，优先使用客户端可用接口。受限条目保留原因，不参与检索。",
   "restrictToRepository": true,
   "matchHosts": [
     "饭太硬.cc",
@@ -76,347 +76,347 @@
       "api": "csp_DouDouGuard",
       "kind": "info",
       "title": "片单┃ <Fix瓜子>",
-      "message": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "MDrive",
       "api": "csp_MyDriveGuard",
       "kind": "info",
       "title": "🗂我的云盘┃配置",
-      "message": "客户端现有路由：MyDriveVodProvider；接口状态另见实测记录。"
+      "message": "工具入口，按功能打开对应页面。"
     },
     {
       "key": "玩偶",
       "api": "csp_WoGGGuard",
       "kind": "info",
       "title": "👽玩偶哥哥┃4K弹幕",
-      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "YGP",
       "api": "csp_YGPGuard",
       "kind": "info",
       "title": "🚀荐影┃预告片",
-      "message": "客户端现有路由：YgpVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "alllive",
       "api": "csp_AllliveGuard",
       "kind": "info",
       "title": "🎮一直播┃直播",
-      "message": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "MTV1",
       "api": "csp_MusicGuard",
       "kind": "info",
       "title": "🎙️易听┃音乐",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "通过目录桥读取，播放需要客户端支持。"
     },
     {
       "key": "爱刷",
       "api": "csp_SsspGuard",
       "kind": "info",
       "title": "♻️爱刷┃短视",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "通过目录桥读取，播放需要客户端支持。"
     },
     {
       "key": "seed",
       "api": "csp_SeedhubGuard",
       "kind": "info",
       "title": "💡聚剧┃四盘",
-      "message": "客户端现有路由：SeedhubVodProvider；接口状态另见实测记录。"
+      "message": "如遇站点验证，请在客户端完成验证后重试。"
     },
     {
       "key": "粤迷",
       "api": "csp_MaiDuiDuiGuard",
       "kind": "info",
       "title": "🦊粤迷┃港剧",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "韩剧",
       "api": "csp_HanquanGuard",
       "kind": "info",
       "title": "🐱韩迷┃外剧",
-      "message": "客户端现有路由：HanjuVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "光影",
       "api": "csp_T4Guard",
       "kind": "info",
       "title": "🌞光影┃不卡",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "厂长",
       "api": "csp_NewCzGuard",
       "kind": "info",
       "title": "📔厂长┃不卡",
-      "message": "客户端现有路由：ChangZhangVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "立播",
       "api": "csp_LibvioGuard",
       "kind": "info",
       "title": "🌟立播┃不卡",
-      "message": "客户端现有路由：LibvioVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "瓜子",
       "api": "csp_AppgzGuard",
       "kind": "info",
       "title": "👀瓜子┃不卡",
-      "message": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "比特",
       "api": "csp_BttwooGuard",
       "kind": "info",
       "title": "🍄比特┃不卡",
-      "message": "客户端现有路由：HtmlVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "花生",
       "api": "csp_HuashuGuard",
       "kind": "info",
       "title": "🥜花生┃不卡",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "糯米",
       "api": "csp_NmyswvGuard",
       "kind": "info",
       "title": "🍓糯米┃秒播",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "通过目录桥读取，播放需要客户端支持。"
     },
     {
       "key": "文采",
       "api": "csp_JpysGuard",
       "kind": "info",
       "title": "💮文采┃秒播",
-      "message": "客户端现有路由：JpysVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "奶酪",
       "api": "csp_T4Guard",
       "kind": "info",
       "title": "🧀奶酪┃秒播",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "剧迷",
       "api": "csp_JumiTvGuard",
       "kind": "info",
       "title": "🍊橘猫┃多线",
-      "message": "客户端现有路由：GimyVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "热播",
       "api": "csp_AppTTGuard",
       "kind": "info",
       "title": "📺热播┃多线",
-      "message": "客户端现有路由：ReboVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "风云",
       "api": "csp_FyGuard",
       "kind": "info",
       "title": "☁️风云┃多线",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "荐片",
       "api": "csp_JPJGuard",
       "kind": "info",
       "title": "🥝荐片┃多线",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "皮蛋",
       "api": "csp_PianDiGuard",
       "kind": "info",
       "title": "🏝皮蛋┃多线",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "AiDj",
       "api": "csp_AiDjGuard",
       "kind": "info",
       "title": "❤️AI剧┃弹幕",
-      "message": "客户端现有路由：ShortDramaVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "新6V",
       "api": "csp_SixVGuard",
       "kind": "info",
       "title": "🧲新6V┃磁力",
-      "message": "客户端现有路由：Xb6vVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Dm84",
       "api": "csp_Dm84Guard",
       "kind": "info",
       "title": "🚌巴士┃动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "通过目录桥读取，播放需要客户端支持。"
     },
     {
       "key": "看球",
       "api": "csp_KanqiuGuard",
       "kind": "info",
       "title": "⚽八八┃看球",
-      "message": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "多多",
       "api": "csp_DoubaoGuard",
       "kind": "info",
       "title": "🏀多多┃回放",
-      "message": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "吃瓜",
       "api": "csp_LiveGzGuard",
       "kind": "info",
       "title": "🏐吃瓜┃看球",
-      "message": "客户端现有路由：KanqiuVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "MTV",
       "api": "csp_BiliGuard",
       "kind": "info",
       "title": "🎶明星┃MV",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "有声小说",
       "api": "csp_YueTingGuard",
       "kind": "info",
       "title": "🎧有声┃小说",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "通过目录桥读取，播放需要客户端支持。"
     },
     {
       "key": "Aid",
       "api": "csp_FirstAidGuard",
       "kind": "info",
       "title": "🚑急救┃教学",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "虎牙js",
       "kind": "info",
       "title": "🐯虎牙┃直播",
-      "message": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+      "message": "通过脚本目录读取，播放需要客户端支持。"
     },
     {
       "key": "斗鱼js",
       "kind": "info",
       "title": "🐟斗鱼┃直播",
-      "message": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+      "message": "通过脚本目录读取，播放需要客户端支持。"
     },
     {
       "key": "ZPan",
       "api": "csp_S_zpsGuard",
       "kind": "info",
       "title": "🎈盘搜┃四盘",
-      "message": "客户端现有路由：PanSouVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "JPan",
       "api": "csp_S_zpsGuard",
       "kind": "info",
       "title": "🦋易搜┃四盘",
-      "message": "客户端现有路由：PanSouVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "YpanSo",
       "api": "csp_YpanSoGuard",
       "kind": "info",
       "title": "🐌盘她┃夸父",
-      "message": "客户端现有路由：PanSearchVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "BpanSo",
       "api": "csp_BpanSoGuard",
       "kind": "info",
       "title": "🐞盘他┃嘟嘟",
-      "message": "客户端现有路由：PanTaVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "抠搜",
       "api": "csp_KkSsGuard",
       "kind": "info",
       "title": "🌶️抠抠┃搜搜",
-      "message": "客户端现有路由：PanSearchVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "UC",
       "api": "csp_UuSsGuard",
       "kind": "info",
       "title": "🌈优汐┃搜搜",
-      "message": "客户端现有路由：PanSearchVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Bili",
       "api": "csp_BiliGuard",
       "kind": "info",
       "title": "🅱哔哔合集┃弹幕",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "Biliych",
       "api": "csp_BiliGuard",
       "kind": "info",
       "title": "🅱哔哔演唱会┃弹幕",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "dr_兔小贝",
       "kind": "info",
       "title": "📚儿童┃启蒙",
-      "message": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+      "message": "通过脚本目录读取，播放需要客户端支持。"
     },
     {
       "key": "少儿教育",
       "api": "csp_BiliGuard",
       "kind": "info",
       "title": "📚少儿┃教育",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "小学课堂",
       "api": "csp_BiliGuard",
       "kind": "info",
       "title": "📚小学┃课堂",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "初中课堂",
       "api": "csp_BiliGuard",
       "kind": "info",
       "title": "📚初中┃课堂",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "高中教育",
       "api": "csp_BiliGuard",
       "kind": "info",
       "title": "📚高中┃课堂",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "push_agent",
       "api": "csp_PushGuard",
       "kind": "info",
       "title": "🛴手机┃推送",
-      "message": "客户端现有路由：PushVodProvider；接口状态另见实测记录。"
+      "message": "工具入口，按功能打开对应页面。"
     },
     {
       "key": "cc",
       "api": "csp_XPathGuard",
       "kind": "info",
       "title": "请勿信视频中任何广告",
-      "message": "客户端现有路由：PushVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     }
   ]
 }

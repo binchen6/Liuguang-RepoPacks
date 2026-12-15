@@ -1,8 +1,8 @@
 {
   "id": "xiaohuban-desktop",
   "name": "小虎斑仓库适配包",
-  "version": "1.0.3",
-  "description": "按仓库独立导入；按仓库身份兼容备用网址，重复规则比较并复用。包含受限说明，不代表全站可播放。",
+  "version": "1.0.4",
+  "description": "按仓库身份匹配规则，优先使用客户端可用接口。受限条目保留原因，不参与检索。",
   "restrictToRepository": true,
   "matchHosts": [
     "hb.小虎斑.site"
@@ -167,1015 +167,1015 @@
       "api": "csp_DoubanCAT",
       "kind": "info",
       "title": "导航|万事顺遂",
-      "message": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "提醒",
       "api": "csp_Douban2",
       "kind": "info",
       "title": "仅用作学习交流使用，请于24小时之内进行清除",
-      "message": "客户端现有路由：DoubanVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "测试",
       "api": "csp_MarketCAT",
       "kind": "info",
       "title": "应用|更新",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "工具入口，按功能打开对应页面。"
     },
     {
       "key": "设置",
       "api": "csp_ConfigCAT",
       "kind": "info",
       "title": "网弹|设置",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "工具入口，按功能打开对应页面。"
     },
     {
       "key": "我的网盘",
       "api": "csp_MyCloudCAT",
       "kind": "info",
       "title": "我的|网盘",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "工具入口，按功能打开对应页面。"
     },
     {
       "key": "pansou",
       "kind": "info",
       "title": "盘搜|集合",
-      "message": "客户端现有路由：HttpSpiderProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "biliys",
       "api": "csp_HBBiliYSCAT",
       "kind": "info",
       "title": "B站|影视",
-      "message": "仓库类名映射到 csp_Bili；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "匹配适配包规则，实际可用性取决于上游接口。"
     },
     {
       "key": "bili",
       "api": "csp_BiliCAT",
       "kind": "info",
       "title": "B站|点播",
-      "message": "客户端现有路由：BilibiliVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "acfun",
       "api": "csp_HBACFunCAT",
       "kind": "info",
       "title": "A站|点播",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "livehuya",
       "api": "csp_HBLiveAiCAT",
       "kind": "info",
       "title": "虎牙|直播",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "livedouyu",
       "api": "csp_HBLiveAiCAT",
       "kind": "info",
       "title": "斗鱼|直播",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "livebili",
       "api": "csp_HBLiveAiCAT",
       "kind": "info",
       "title": "哔哩|直播",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "huya",
       "api": "csp_HBOttLiveCAT",
       "kind": "info",
       "title": "虎丫|直播",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "douyu",
       "api": "csp_HBOttLiveCAT",
       "kind": "info",
       "title": "逗鱼|直播",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "yy",
       "api": "csp_HBOttLiveCAT",
       "kind": "info",
       "title": "YY|直播",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "网盘虎斑",
       "api": "csp_MoggCAT",
       "kind": "info",
       "title": "虎斑|4k网盘",
-      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "傻样",
       "api": "csp_MoggCAT",
       "kind": "info",
       "title": "傻样|4k网盘",
-      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "玩偶哥哥",
       "api": "csp_WoggCAT",
       "kind": "info",
       "title": "玩偶|4k网盘",
-      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "P123",
       "api": "csp_MoggCAT",
       "kind": "info",
       "title": "木偶|4k网盘",
-      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "蜡笔",
       "api": "csp_MoggCAT",
       "kind": "info",
       "title": "蜡笔|4k网盘",
-      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "多多",
       "api": "csp_MoggCAT",
       "kind": "info",
       "title": "多多|4k网盘",
-      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "ou多",
       "api": "csp_MoggCAT",
       "kind": "info",
       "title": "讴歌|4k网盘",
-      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "八零",
       "api": "csp_MoggCAT",
       "kind": "info",
       "title": "八零|4k网盘",
-      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "二小",
       "api": "csp_MoggCAT",
       "kind": "info",
       "title": "二小|4k网盘",
-      "message": "客户端现有路由：WoggNativeProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "yuemi",
       "api": "csp_HBMaiDuiDuiCAT",
       "kind": "info",
       "title": "粤迷|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "miaokan",
       "api": "csp_HBmiaoKanCAT",
       "kind": "info",
       "title": "秒看|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "mahu",
       "api": "csp_HBApp3QCAT",
       "kind": "info",
       "title": "马猴|软件",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "bubu",
       "api": "csp_HBYunDuoCAT",
       "kind": "info",
       "title": "布布|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "tiantang",
       "api": "csp_HBAppDramaCAT",
       "kind": "info",
       "title": "天堂|软件",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "pingguo",
       "api": "csp_HBAppDramaCAT",
       "kind": "info",
       "title": "苹果|软件",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "huayi",
       "api": "csp_HBAppDramaCAT",
       "kind": "info",
       "title": "华谊|软件",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "juzhi",
       "api": "csp_HBAppDramaCAT",
       "kind": "info",
       "title": "橘汁|软件",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "lanying",
       "api": "csp_HBAppQiCAT",
       "kind": "info",
       "title": "蓝鹰|软件",
-      "message": "仓库类名映射到 csp_AppQi；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "lanniao",
       "api": "csp_HBAppQiCAT",
       "kind": "info",
       "title": "蓝鸟|软件",
-      "message": "仓库类名映射到 csp_AppQi；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "hanquan",
       "api": "csp_HBHanQuanCAT",
       "kind": "info",
       "title": "韩圈|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "juquan",
       "api": "csp_HBApp99CAT",
       "kind": "info",
       "title": "剧圈|软件",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "banri",
       "api": "csp_HBApp99CAT",
       "kind": "info",
       "title": "半日|软件",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "hema",
       "api": "csp_HBHeMaCAT",
       "kind": "info",
       "title": "河马|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "juzi",
       "api": "csp_HBJuZhiCAT",
       "kind": "info",
       "title": "橘子|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "luoxue",
       "api": "csp_HBLuoXueCAT",
       "kind": "info",
       "title": "落雪|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "HBJuDao",
       "api": "csp_HBJuDaoCAT",
       "kind": "info",
       "title": "东厂|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "HBBaoHuo",
       "api": "csp_HBBaoHuoCAT",
       "kind": "info",
       "title": "火火|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "shixiong",
       "api": "csp_HBShiXiongCAT",
       "kind": "info",
       "title": "师兄|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "HBYiQi",
       "api": "csp_HBYiQiCAT",
       "kind": "info",
       "title": "一起|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "独播",
       "api": "csp_DubokuCAT",
       "kind": "info",
       "title": "独播|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "HBGuaZi",
       "api": "csp_HBGuaZiCAT",
       "kind": "info",
       "title": "瓜子|软件",
-      "message": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "葵花",
       "api": "csp_HBGuaZiCAT",
       "kind": "info",
       "title": "葵花|软件",
-      "message": "客户端现有路由：GuaziVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "灵虎",
       "api": "csp_HBgetappCAT",
       "kind": "info",
       "title": "灵虎|软件",
-      "message": "仓库类名映射到 csp_AppGet；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "天天",
       "api": "csp_HBtiantianv3CAT",
       "kind": "info",
       "title": "天天|软件",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "fanqie",
       "api": "csp_HBFanQieCAT",
       "kind": "info",
       "title": "番茄|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "juxiafan",
       "api": "csp_HBJXFCAT",
       "kind": "info",
       "title": "剧下|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "nangua",
       "api": "csp_HBLanLanCAT",
       "kind": "info",
       "title": "南瓜|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "jianpian",
       "api": "csp_JianpianCAT",
       "kind": "info",
       "title": "荐片|软件",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "xingying",
       "api": "csp_HBXingYingCAT",
       "kind": "info",
       "title": "星影|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "xsx",
       "api": "csp_HBXinShiXunCAT",
       "kind": "info",
       "title": "视讯|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "mino",
       "api": "csp_HBMiNOCAT",
       "kind": "info",
       "title": "秒播|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "dongpian",
       "api": "csp_HBDongPianCAT",
       "kind": "info",
       "title": "懂片|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "dubei",
       "api": "csp_HBDubkCAT",
       "kind": "info",
       "title": "杜北|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "hetun",
       "api": "csp_HBAppDramaCAT",
       "kind": "info",
       "title": "河豚|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "kanju",
       "api": "csp_HBKanJuAICAT",
       "kind": "info",
       "title": "看剧|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "xinyun",
       "api": "csp_HBXinYunCAT",
       "kind": "info",
       "title": "新云|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "yunbo",
       "api": "csp_HBAppYBCAT",
       "kind": "info",
       "title": "云播|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "weilai",
       "api": "csp_HBAppWLCAT",
       "kind": "info",
       "title": "未来|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "appv7dsx",
       "api": "csp_HBAppV7CAT",
       "kind": "info",
       "title": "大师|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "appv7fz",
       "api": "csp_HBAppV7CAT",
       "kind": "info",
       "title": "粉猪|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "appv7zjdr",
       "api": "csp_HBAppV7CAT",
       "kind": "info",
       "title": "追剧|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "appv7xyz",
       "api": "csp_HBAppV7CAT",
       "kind": "info",
       "title": "柚子|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "appv7mtq",
       "api": "csp_HBAppV7CAT",
       "kind": "info",
       "title": "太奇|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "appv7llq",
       "api": "csp_HBAppV7CAT",
       "kind": "info",
       "title": "零七|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "appv7xhr",
       "api": "csp_HBAppV7CAT",
       "kind": "info",
       "title": "黄人|软件",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "王子",
       "api": "csp_HBgetappCAT",
       "kind": "info",
       "title": "王子|软件",
-      "message": "仓库类名映射到 csp_AppGet；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "茉莉Get",
       "api": "csp_HBgetappCAT",
       "kind": "info",
       "title": "茉莉|软件",
-      "message": "仓库类名映射到 csp_AppGet；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "hemabook",
       "api": "csp_HBAudioBookCAT",
       "kind": "info",
       "title": "河马|听书",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "hongguo",
       "api": "csp_HBHongGuoCAT",
       "kind": "info",
       "title": "红果|听书",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "yueting",
       "api": "csp_HBYouTingCAT",
       "kind": "info",
       "title": "悦听|听书",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "sikv",
       "api": "csp_HB4KMovieCAT",
       "kind": "info",
       "title": "四K|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "seesee",
       "api": "csp_HBseeSeeCAT",
       "kind": "info",
       "title": "看客|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "changzhang",
       "api": "csp_ChangZhangCAT",
       "kind": "info",
       "title": "厂长|网站",
-      "message": "仓库类名映射到 csp_Czsapp；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "匹配适配包规则，实际可用性取决于上游接口。"
     },
     {
       "key": "HBMaiTian",
       "api": "csp_HBMaiTianCAT",
       "kind": "info",
       "title": "美美|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "HBDYYZ",
       "api": "csp_HBDYYZCAT",
       "kind": "info",
       "title": "驿站|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "鼻涕",
       "api": "csp_WexbttwoCAT",
       "kind": "info",
       "title": "大鼻涕|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "d'd",
       "api": "csp_HBPQCAT",
       "kind": "info",
       "title": "修罗|网站",
-      "message": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "旺旺",
       "api": "csp_HBwwggCAT",
       "kind": "info",
       "title": "旺旺|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "4Kav",
       "api": "csp_HB4kavCAT",
       "kind": "info",
       "title": "4Kav|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "jarcai",
       "api": "csp_WcaiCAT",
       "kind": "info",
       "title": "文才|网站",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "追追",
       "api": "csp_WcaiCAT",
       "kind": "info",
       "title": "追追|网站",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "360",
       "api": "csp_HBcms10CAT",
       "kind": "info",
       "title": "360|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "暴风",
       "api": "csp_HBcms10CAT",
       "kind": "info",
       "title": "暴风|网站",
-      "message": "客户端现有路由：HttpSpiderProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "maoyan",
       "api": "csp_HBcms10CAT",
       "kind": "info",
       "title": "摩崖|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "天堂采集",
       "api": "csp_HBcms10CAT",
       "kind": "info",
       "title": "天堂采集|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "234XBPQ",
       "api": "csp_HBPQCAT",
       "kind": "info",
       "title": "234|网站",
-      "message": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "三九",
       "api": "csp_HBPQCAT",
       "kind": "info",
       "title": "三九|网站",
-      "message": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "三四",
       "api": "csp_HBPQCAT",
       "kind": "info",
       "title": "三四|网站",
-      "message": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "雪糕",
       "api": "csp_HBPQCAT",
       "kind": "info",
       "title": "雪糕|网站",
-      "message": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "永乐",
       "api": "csp_HBPQCAT",
       "kind": "info",
       "title": "永乐|网站",
-      "message": "客户端现有路由：XbpqVodProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "hanjudada",
       "api": "csp_HBHanJuDaCAT",
       "kind": "info",
       "title": "韩剧|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "雷静",
       "api": "csp_HBleiJingCAT",
       "kind": "info",
       "title": "雷静|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "小猫",
       "api": "csp_HBcms10CAT",
       "kind": "info",
       "title": "小猫|网站",
-      "message": "客户端现有路由：HttpSpiderProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "tenteng",
       "kind": "info",
       "title": "落日|网站",
-      "message": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+      "message": "通过脚本目录读取，播放需要客户端支持。"
     },
     {
       "key": "youyou",
       "kind": "info",
       "title": "日出|网站",
-      "message": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+      "message": "通过脚本目录读取，播放需要客户端支持。"
     },
     {
       "key": "qiqi",
       "kind": "info",
       "title": "晚霞|网站",
-      "message": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+      "message": "通过脚本目录读取，播放需要客户端支持。"
     },
     {
       "key": "mangmang",
       "kind": "info",
       "title": "朝阳|网站",
-      "message": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+      "message": "通过脚本目录读取，播放需要客户端支持。"
     },
     {
       "key": "馆源",
       "api": "csp_HB360CAT",
       "kind": "info",
       "title": "馆源|网站",
-      "message": "仓库类名映射到 csp_Kan360；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "匹配适配包规则，实际可用性取决于上游接口。"
     },
     {
       "key": "kaixin",
       "api": "csp_HBZhenLangCAT",
       "kind": "info",
       "title": "开心|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "土豆",
       "api": "csp_HBtdouCAT",
       "kind": "info",
       "title": "土豆|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "体育",
       "api": "csp_KanqiuCAT",
       "kind": "info",
       "title": "体育|网站",
-      "message": "仓库类名映射到 csp_Kanqiu；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "匹配适配包规则，实际可用性取决于上游接口。"
     },
     {
       "key": "HBXingKong4K",
       "api": "csp_HBTangDouCAT",
       "kind": "info",
       "title": "糖豆|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "静月",
       "kind": "info",
       "title": "养生|网站",
-      "message": "使用原仓库脚本及客户端通用运行时；不重新分发 JAR 或账号参数。"
+      "message": "通过脚本目录读取，播放需要客户端支持。"
     },
     {
       "key": "firstaid",
       "api": "csp_FirstAidCAT",
       "kind": "info",
       "title": "急救|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "如意",
       "api": "csp_HBcms10CAT",
       "kind": "info",
       "title": "如意|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "shangyue",
       "api": "csp_HBAnimeTsukimiCAT",
       "kind": "info",
       "title": "赏月|动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "xifan",
       "api": "csp_HBxifanCAT",
       "kind": "info",
       "title": "稀饭|动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "dmmiku",
       "api": "csp_YsjCAT",
       "kind": "info",
       "title": "异世界|动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "huazi",
       "api": "csp_HBAnimeHuaziCAT",
       "kind": "info",
       "title": "花子|动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "giri",
       "api": "csp_HBAnimeGiriCAT",
       "kind": "info",
       "title": "吉里|动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "HBFiveDm",
       "api": "csp_HBFiveDmCAT",
       "kind": "info",
       "title": "五漫|动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "巴士",
       "api": "csp_Dm84CAT",
       "kind": "info",
       "title": "巴士|动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "通过目录桥读取，播放需要客户端支持。"
     },
     {
       "key": "jcy",
       "api": "csp_HBJCYCAT",
       "kind": "info",
       "title": "囧次|动漫",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "aki",
       "api": "csp_HBAkiAnimeCAT",
       "kind": "info",
       "title": "Aki动漫|动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "kkk",
       "api": "csp_HB4KAnimeCAT",
       "kind": "info",
       "title": "KKK|动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "manguo",
       "api": "csp_HBAnimeGHGCAT",
       "kind": "info",
       "title": "漫国|动漫",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "rjtv",
       "api": "csp_HBReJuTVCAT",
       "kind": "info",
       "title": "热剧|日韩",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "qiwei",
       "api": "csp_HBQiWeiCAT",
       "kind": "info",
       "title": "七味|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "wbbb",
       "api": "csp_HBWaBiBaBuCAT",
       "kind": "info",
       "title": "歪比|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "nfgc",
       "api": "csp_HBNfgcCAT",
       "kind": "info",
       "title": "奈飞|网站",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "saohuo",
       "api": "csp_HBSaoHuoCAT",
       "kind": "info",
       "title": "骚火|网站",
-      "message": "交由客户端通用 CMS/HTML 发现；未逐站确认首页和播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "磁力",
       "api": "csp_Xb6vCAT",
       "kind": "info",
       "title": "6V|磁力",
-      "message": "仓库类名映射到 csp_Xb6v；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "匹配适配包规则，实际可用性取决于上游接口。"
     },
     {
       "key": "meijumi",
       "api": "csp_HBMeijuMiCAT",
       "kind": "info",
       "title": "美剧|磁力",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "dyg",
       "api": "csp_HBDianYingGCAT",
       "kind": "info",
       "title": "电影港|磁力",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "kqt",
       "api": "csp_HBSportAiCAT",
       "kind": "info",
       "title": "看球通|体育",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "kafei",
       "api": "csp_HBSportAiCAT",
       "kind": "info",
       "title": "咖啡|体育",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "guazi",
       "api": "csp_HBSportAiCAT",
       "kind": "info",
       "title": "瓜子|体育",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "feiqiu",
       "api": "csp_HBSportAiCAT",
       "kind": "info",
       "title": "飞球|体育",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "xingya",
       "api": "csp_HBmengyaCAT",
       "kind": "info",
       "title": "星芽|短剧",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "haokan",
       "api": "csp_HBhaokanCAT",
       "kind": "info",
       "title": "好看|短剧",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "全网",
       "kind": "info",
       "title": "全网|短剧",
-      "message": "客户端现有路由：HttpSpiderProvider；接口状态另见实测记录。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "qimao",
       "api": "csp_HBQimaoCAT",
       "kind": "info",
       "title": "七猫|短剧",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "weiguan",
       "api": "csp_HBWeiguanCAT",
       "kind": "info",
       "title": "围观|短剧",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "manju",
       "api": "csp_HBManJuCAT",
       "kind": "info",
       "title": "七猫漫|短剧",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "erge_baobao",
       "api": "csp_HBErGeCAT",
       "kind": "info",
       "title": "宝宝|儿歌",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "erge_beiwa",
       "api": "csp_HBErGeCAT",
       "kind": "info",
       "title": "贝贝|儿歌",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "erge_tutu",
       "api": "csp_HBErGeCAT",
       "kind": "info",
       "title": "兔兔|儿歌",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "HB36DJ",
       "api": "csp_HB36DJCAT",
       "kind": "info",
       "title": "摇滚|歌曲",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "使用客户端内置目录。可用线路以站点实际返回为准。"
     },
     {
       "key": "dj111",
       "api": "csp_HBDJ111CAT",
       "kind": "info",
       "title": "歌曲|歌曲",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     },
     {
       "key": "push_agent",
       "api": "csp_PushCAT",
       "kind": "info",
       "title": "手机|推送",
-      "message": "仓库类名映射到 csp_Push；保留当前仓库 ext 与会话，尚需逐站实播。"
+      "message": "工具入口，按功能打开对应页面。"
     },
     {
       "key": "专用",
       "api": "csp_HBxLei8CAT",
       "kind": "info",
       "title": "测试|测试",
-      "message": "尚无经验证的桌面协议或可移植实现；仅提供状态说明，未确认播放。"
+      "message": "依赖安卓 ARM 原生组件，暂缺可用的桌面规则。"
     }
   ],
   "extensions": {
